@@ -165,6 +165,7 @@ export const STRINGS_EN = {
   pricingFaqTitle: "Questions about plans and billing",
   tableFeatureLabel: "Feature",
   legalFaqTitle: "Questions about this policy",
+  guideFaqTitle: "Questions about habit accountability",
 
   // Free-limit moments (a pricing link, never a checkout control)
   limitFreeGroups: "The free plan holds 1 active group.",

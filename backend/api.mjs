@@ -14,7 +14,7 @@ const SESSION_COOKIE = "ght_session";
 
 const hex = (buffer) => [...new Uint8Array(buffer)].map((b) => b.toString(16).padStart(2, "0")).join("");
 const newId = (prefix) => prefix + "_" + hex(crypto.getRandomValues(new Uint8Array(12)));
-const newToken = () => hex(crypto.getRandomValues(new Uint8Array(24)));
+const newToken = () => hex(crypto.getRandomValues(new Uint8Array(32)));
 const joinCode = () => { const bytes = crypto.getRandomValues(new Uint8Array(6)); return [...bytes].map((b) => ALPHABET[b % ALPHABET.length]).join(""); };
 async function sha256(text) { return hex(await crypto.subtle.digest("SHA-256", new TextEncoder().encode(text))); }
 const nowIso = () => new Date().toISOString();
