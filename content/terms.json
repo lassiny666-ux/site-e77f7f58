@@ -1,0 +1,47 @@
+{
+  "title": "Terms of Service – Group Habit Tracker",
+  "description": "The terms for using Group Habit Tracker: acceptable use, the warranty boundary, liability, termination, and the site's independence.",
+  "h1": "Terms of Service",
+  "heroText": "These terms govern your use of Group Habit Tracker.",
+  "ctas": [],
+  "sections": [
+    {
+      "id": "use",
+      "title": "Acceptable use",
+      "body": "Use the site to run real challenges with real people. Do not use it to harass members, upload unlawful content, or attempt to break the site or other accounts. Group leaders manage members within the site's tools; they do not govern members' conduct outside it."
+    },
+    {
+      "id": "warranty",
+      "title": "Warranty boundary",
+      "body": "The service is provided as it is. It does not guarantee that a habit sticks, that a group stays active, or that any particular result follows from using the tool."
+    },
+    {
+      "id": "liability",
+      "title": "Liability",
+      "body": "To the extent the law allows, the site is not liable for indirect or consequential loss arising from use of the service or from data entered into it."
+    },
+    {
+      "id": "termination",
+      "title": "Termination",
+      "body": "You can close your account at any time. The site can suspend an account that breaks these terms. Cancelled subscriptions keep access to the end of the paid period, as described on the [pricing page](/pricing/)."
+    },
+    {
+      "id": "independence",
+      "title": "Independence",
+      "body": "Group Habit Tracker is an independent site run by its owner. It is not affiliated with, endorsed by, or connected to any other habit or fitness product it may mention."
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@type": "Article",
+    "headline": "Terms of Service – Group Habit Tracker",
+    "author": {
+      "@type": "Organization",
+      "name": "Group Habit Tracker"
+    },
+    "publisher": {
+      "@type": "Organization",
+      "name": "Group Habit Tracker"
+    }
+  }
+}

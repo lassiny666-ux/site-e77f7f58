@@ -1,0 +1,78 @@
+// The four legal documents (privacy, terms, cookies, refund) are one document
+// class in this site's design: a plain, readable page in the site's system —
+// the same chrome, palette and type as every page, prose at the reading
+// measure, sections in the content array's order (map, never by id), the FAQ
+// after them, and one closing action back to the tool. The kit's reading
+// Section carries the "On this page" rail once three or more of them exist.
+
+import { Section, Faq, Closing, inline } from "@/components/Layout";
+import { STRINGS_EN } from "@/lib/ui-strings";
+
+export type LegalItem = { title?: string; body?: string };
+export type LegalSection = {
+  id?: string;
+  title?: string;
+  body?: string;
+  items?: LegalItem[];
+};
+export type LegalContent = {
+  h1?: string;
+  heroText?: string;
+  ctas?: Array<{ label: string; href: string; primary?: boolean }>;
+  sections?: LegalSection[];
+  faq?: Array<{ question: string; answer: string }>;
+  schema?: Record<string, unknown>;
+};
+
+const strings = STRINGS_EN;
+
+export function LegalDoc({ content }: { content: LegalContent }) {
+  return (
+    <>
+      <main id="main">
+        <div className="ss-container ght-doc-head">
+          <h1>{content.h1}</h1>
+          {content.heroText ? <p className="ght-doc-intro">{inline(content.heroText)}</p> : null}
+          {content.ctas?.length ? (
+            <p className="ght-doc-ctas">
+              {content.ctas.map((cta) => (
+                <a key={cta.href} className="ss-quiet" href={cta.href}>
+                  {cta.label}
+                </a>
+              ))}
+            </p>
+          ) : null}
+        </div>
+        {(content.sections ?? []).map((section, index) => (
+          <Section key={section.id ?? index} id={section.id} title={section.title}>
+            {section.body ? inline(section.body) : null}
+            {section.items?.length ? (
+              <ul className="ght-doc-list">
+                {section.items.map((item) => (
+                  <li key={item.title}>
+                    <strong>{item.title}</strong>
+                    <span>{inline(item.body ?? "")}</span>
+                  </li>
+                ))}
+              </ul>
+            ) : null}
+          </Section>
+        ))}
+        {content.faq?.length ? (
+          <Section id="faq" title={strings.legalFaqTitle}>
+            <Faq items={content.faq} />
+          </Section>
+        ) : null}
+        <Closing
+          title={strings.closingTitle}
+          line={strings.closingLine}
+          action={
+            <a className="ss-primary ght-closing-cta" href="/#tool">
+              {strings.create}
+            </a>
+          }
+        />
+      </main>
+    </>
+  );
+}

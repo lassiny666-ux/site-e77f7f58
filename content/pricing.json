@@ -1,0 +1,214 @@
+{
+  "title": "Pricing – Group Habit Tracker",
+  "description": "Free for one group and one full cycle. Pro at $7 a month for five groups and long cycles; Team at $19 for up to 20 groups and 100 members.",
+  "h1": "Group Habit Tracker pricing",
+  "heroText": "Plans for the organizer who starts group challenges: a class leader, a friend-group initiator, a community manager. Members never pay; only the organizer's account is billed.",
+  "ctas": [
+    {
+      "label": "Start free",
+      "href": "/",
+      "primary": true
+    },
+    {
+      "label": "Compare plans",
+      "href": "#plans",
+      "primary": false
+    }
+  ],
+  "sections": [
+    {
+      "id": "plans",
+      "title": "Plans",
+      "body": "Pick by the number of groups you run at once. Every paid plan unlocks all four cycle lengths.",
+      "items": [
+        {
+          "title": "Free — $0",
+          "body": "For a first challenge with one group. 1 active group, 10 members per group, week and month cycles, the latest cycle kept in the archive. Create a group with invite link and join code, daily check-in, the full group progress board. [Start free](/)."
+        },
+        {
+          "title": "Pro — $1 for your first month, then $7/mo",
+          "body": "Regular price $7/mo, struck through at checkout for new customers. For organizers running several classes or communities at once: 5 active groups, 25 members each, quarter and year cycles, full archive history with CSV export, and email check-in reminders for the whole group. This is the plan most organizers take."
+        },
+        {
+          "title": "Pro yearly — $5.83/mo",
+          "body": "Same everything as Pro, billed $70 yearly. Save 17% against paying monthly."
+        },
+        {
+          "title": "Team — $19/mo",
+          "body": "For community managers with several organizers under them: 20 active groups, 100 members per group, per-member stats report export and a leader console for batch member management."
+        },
+        {
+          "title": "Team yearly — $15.83/mo",
+          "body": "Same everything as Team, billed $190 yearly. Save 17% against paying monthly."
+        }
+      ]
+    },
+    {
+      "id": "comparison",
+      "title": "What separates the plans",
+      "body": "Each row is a limit that actually differs between the plans.",
+      "table": {
+        "caption": "Plan limits side by side",
+        "columns": [
+          "Free",
+          "Pro",
+          "Team"
+        ],
+        "rows": [
+          {
+            "cells": [
+              "Active groups",
+              "1",
+              "5",
+              "20"
+            ],
+            "status": "working",
+            "recordKey": "active-groups",
+            "observedAt": "2026-12-13"
+          },
+          {
+            "cells": [
+              "Members per group",
+              "10",
+              "25",
+              "100"
+            ],
+            "status": "working",
+            "recordKey": "members-per-group",
+            "observedAt": "2026-12-13"
+          },
+          {
+            "cells": [
+              "Cycle lengths",
+              "Week & month",
+              "Week to year",
+              "Week to year"
+            ],
+            "status": "working",
+            "recordKey": "cycle-lengths",
+            "observedAt": "2026-12-13"
+          },
+          {
+            "cells": [
+              "Archive kept",
+              "Latest cycle",
+              "Full history",
+              "Full history"
+            ],
+            "status": "working",
+            "recordKey": "archive-retention",
+            "observedAt": "2026-12-13"
+          },
+          {
+            "cells": [
+              "CSV export",
+              "—",
+              "✓",
+              "✓"
+            ],
+            "status": "working",
+            "recordKey": "csv-export",
+            "observedAt": "2026-12-13"
+          },
+          {
+            "cells": [
+              "Email reminders",
+              "—",
+              "✓",
+              "✓"
+            ],
+            "status": "working",
+            "recordKey": "email-reminders",
+            "observedAt": "2026-12-13"
+          },
+          {
+            "cells": [
+              "Member reports",
+              "—",
+              "—",
+              "✓"
+            ],
+            "status": "working",
+            "recordKey": "member-reports",
+            "observedAt": "2026-12-13"
+          }
+        ],
+        "lastCheckedAt": "2026-12-13"
+      }
+    },
+    {
+      "id": "cta",
+      "title": "Start with one group",
+      "body": "Create a group now — free, no card needed."
+    }
+  ],
+  "faq": [
+    {
+      "question": "When am I charged?",
+      "answer": "At checkout, and then automatically on the schedule you picked — monthly or yearly. The checkout states what today's charge is, the renewal price and any tax before you confirm."
+    },
+    {
+      "question": "What happens when I cancel?",
+      "answer": "Your plan stays active until the end of the period you paid for, then your account continues on the Free plan. Groups you already run stay open; the Free limits apply the next time you create a group or invite past them."
+    },
+    {
+      "question": "How do refunds work?",
+      "answer": "Refunds follow the [refund and cancellation policy](/refund/). If a charge looks wrong, [message us](/contact/) with the date and the amount and we will sort it out."
+    },
+    {
+      "question": "How can I pay?",
+      "answer": "Card, Apple Pay, Google Pay and Link, through Stripe's hosted checkout. The checkout page carries this site's name and the full billing terms."
+    },
+    {
+      "question": "Do members pay anything?",
+      "answer": "No. Joining, daily check-ins and seeing the group board are free on every plan. A subscription covers the organizer's extra groups, longer cycles, history and exports."
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "SoftwareApplication",
+        "name": "Group Habit Tracker",
+        "description": "Group habit challenge plans: free for one group, Pro at $7/mo, Team at $19/mo."
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "When am I charged?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "At checkout, then automatically on the monthly or yearly schedule you picked."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What happens when I cancel?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The plan stays active until the end of the paid period, then the account continues on the Free plan."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How do refunds work?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Refunds follow the refund and cancellation policy linked on this page."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How can I pay?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Card, Apple Pay, Google Pay and Link, through Stripe's hosted checkout."
+            }
+          }
+        ]
+      }
+    ]
+  }
+}

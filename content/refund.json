@@ -1,0 +1,73 @@
+{
+  "title": "Refund Policy – Group Habit Tracker",
+  "description": "How refunds work for paid plans on Group Habit Tracker: how to cancel, when a cancellation takes effect, and how to ask for a refund.",
+  "h1": "Refund Policy",
+  "heroText": "",
+  "ctas": [
+    {
+      "label": "See pricing",
+      "href": "/pricing/",
+      "primary": false
+    }
+  ],
+  "sections": [
+    {
+      "id": "cancelling",
+      "title": "Cancelling a paid plan",
+      "body": "You can cancel a Pro or Team plan at any time. Cancellation stops the next charge and keeps your access until the end of the period you already paid for, so you do not lose days you have paid for."
+    },
+    {
+      "id": "asking-for-a-refund",
+      "title": "Asking for a refund",
+      "body": "If a charge went out by mistake, or a plan does not work for your group habit challenge, write to us through the form on the [contact page](/contact/). Include the email you paid with, the date of the charge, and the plan you were on. We review every request and reply with a decision, usually within a few days."
+    },
+    {
+      "id": "what-you-get",
+      "title": "What your payment covers",
+      "body": "A paid plan covers running active groups, and their members see each other's daily check in progress on the leaderboard. Cycles can run as a weekly challenge, a monthly one, a quarterly challenge or an annual one, and organizers can set optional hidden rewards that stay hidden until a cycle closes. Privacy control stays yours: each member manages only their own content, and a leader handles members and archiving. Refunds are about billing mistakes and plans that did not deliver this, not about results your group did not keep up with."
+    },
+    {
+      "id": "one-place-for-rules",
+      "title": "Prices, limits and terms",
+      "body": "Plan prices, group and member limits, and the rest of the terms live where buyers decide with them: the [pricing page](/pricing/) and the [Terms of Service](/terms/). This page only covers what happens after a charge.",
+      "items": [
+        {
+          "title": "Where the prices live",
+          "body": "Every current price and the first-month intro offer are listed on the pricing page, kept up to date there."
+        },
+        {
+          "title": "Where the terms live",
+          "body": "What a subscription renews and what happens to group data on cancellation are covered in the Terms of Service."
+        }
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "question": "Can I get a refund after the first month?",
+      "answer": "Yes, if the charge was wrong or the plan did not work as described. Write through the contact form with the payment email, the charge date and your plan, and we review it. Refunds are not given for cycles your group simply did not complete."
+    },
+    {
+      "question": "What happens to my groups when I cancel?",
+      "answer": "You keep access until the end of the paid period. After that, your groups wind down under the rules in the Terms of Service, and the groups' past cycles stay visible to their members where those members still have access."
+    },
+    {
+      "question": "Do you refund the annual plan?",
+      "answer": "Annual plans are charged once. If you ask for a refund within a reasonable time after a mistaken charge, we review it the same way as monthly ones. Write through the contact form with the charge date and plan."
+    },
+    {
+      "question": "How do I cancel instead of asking for a refund?",
+      "answer": "Cancel from your account settings any time. Cancelling takes effect at the end of the period you paid for, and no further charge goes out. If you cannot find the option, the contact form reaches a person."
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@type": "WebPage",
+    "name": "Refund Policy",
+    "isPartOf": {
+      "@type": "WebSite",
+      "name": "Group Habit Tracker",
+      "url": "https://site.example/"
+    }
+  }
+}
