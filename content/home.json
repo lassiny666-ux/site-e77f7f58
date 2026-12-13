@@ -1,0 +1,132 @@
+{
+  "title": "Group Habit Tracker – Create a Group Habit Challenge Online",
+  "description": "Start a group habit tracker free: create a challenge, share one invite link, check in daily and see everyone's progress. No app to install.",
+  "h1": "Group Habit Tracker",
+  "heroText": "Group Habit Tracker turns a challenge with friends, classmates or teammates into one shared habit room. Name the group, pick a monthly challenge or an annual challenge — any cycle length from a week to a year — and send one invite link — everyone joins in the browser, nothing to install. Members check in daily, the whole group sees every plan and progress, and each person edits only their own. Free to start: one group, up to 10 members.",
+  "ctas": [
+    {
+      "label": "Create your group",
+      "href": "/",
+      "primary": true
+    },
+    {
+      "label": "See plans",
+      "href": "/pricing/",
+      "primary": false
+    }
+  ],
+  "sections": [
+    {
+      "id": "tool",
+      "title": "Create a group habit challenge",
+      "body": "The first screen is the tool. A new group needs three things from you, and it hands back the invite link and join code your members use.",
+      "items": [
+        {
+          "title": "A name",
+          "body": "Whatever your group will recognise — \"Morning run club\", \"No-phone dinners\", anything."
+        },
+        {
+          "title": "A cycle",
+          "body": "One round lasts a week, a month, a quarter or a year, so the challenge fits the habit."
+        },
+        {
+          "title": "Rules, and optional hidden stakes",
+          "body": "Write your rules in plain words. You can also preset a reward or a forfeit that stays sealed from members until the cycle ends."
+        }
+      ]
+    },
+    {
+      "id": "how-it-works",
+      "title": "How a cycle runs",
+      "body": "Four steps, from an empty room to a finished round your group can look back on.",
+      "steps": [
+        {
+          "title": "Create the challenge",
+          "body": "Name the group, choose the cycle length and write the rules. Hidden stakes, if you set any, stay sealed until the end."
+        },
+        {
+          "title": "Invite your people",
+          "body": "Share the invite link or the join code. Members join in the browser on any phone or laptop, and joining costs nothing."
+        },
+        {
+          "title": "Check in daily",
+          "body": "Each member taps to check in on the habits they picked. Habit streaks fill the group board, so an accountability partner sees a missed day the same morning it happens."
+        },
+        {
+          "title": "Close the cycle",
+          "body": "When the cycle ends it archives itself into a read-only record with each member's completion rate and the hidden stakes revealed. Past cycles stay available, and the leader opens the next round with the same members."
+        }
+      ]
+    },
+    {
+      "id": "faq",
+      "title": "Questions before you start",
+      "body": "The four things people ask before they create their first group."
+    }
+  ],
+  "faq": [
+    {
+      "question": "Do my group members have to pay?",
+      "answer": "Never. Anyone who joins through your invite link checks in for free, on every plan. Only the organizer's account is ever billed, and only when they need more than the free plan gives — more groups, longer cycles or full archive history. [See the plans](/pricing/)."
+    },
+    {
+      "question": "Who can see and edit what?",
+      "answer": "Every member sees all members' habit plans and this cycle's check-in progress, streaks included. You edit only your own entries. The group leader has no edit rights over your content either: they manage members and archive finished cycles, nothing else."
+    },
+    {
+      "question": "Is my group private?",
+      "answer": "Your group is visible only to people who hold the invite link or the join code. Nothing is listed publicly anywhere on the site. Questions about data and privacy? The [privacy policy](/privacy/) spells out what is stored."
+    },
+    {
+      "question": "What happens when a cycle ends?",
+      "answer": "The cycle closes into a read-only archive with each member's completion rate, so past cycles stay comparable round over round. The leader archives the round and starts the next one with the same members. Anything look wrong in your group? [Write to us](/contact/)."
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "SoftwareApplication",
+        "name": "Group Habit Tracker",
+        "description": "A web-based group habit tracker: create a group habit challenge, invite members with one link, check in daily and archive each cycle."
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Do my group members have to pay?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Anyone who joins through your invite link checks in for free, on every plan. Only the organizer's account is ever billed."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Who can see and edit what?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Every member sees all plans and check-in progress; you edit only your own entries. The leader manages members and archives cycles."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Is my group private?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Your group is visible only to people who hold the invite link or join code. Nothing is listed publicly."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What happens when a cycle ends?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The cycle closes into a read-only archive with each member's completion rate, and the leader starts the next round."
+            }
+          }
+        ]
+      }
+    ]
+  }
+}

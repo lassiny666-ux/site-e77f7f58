@@ -1,0 +1,51 @@
+{
+  "title": "Privacy Policy – Group Habit Tracker",
+  "description": "What Group Habit Tracker stores: your group and check-in data, your account email, payments held by the provider. No advertising or tracking cookies.",
+  "h1": "Privacy Policy",
+  "heroText": "This policy covers the data Group Habit Tracker holds and what happens to it.",
+  "ctas": [],
+  "sections": [
+    {
+      "id": "data",
+      "title": "Data we handle",
+      "body": "Three kinds, nothing else.",
+      "items": [
+        {
+          "title": "Your group and check-in content",
+          "body": "Group names, habit plans, daily check-ins and cycle archives, as you and your members enter them. Processed to run the tool you asked for."
+        },
+        {
+          "title": "Account email",
+          "body": "Collected at sign-in, used for sign-in, purchases, receipts and notices. Kept while the account is open, deleted on request."
+        },
+        {
+          "title": "Payment details",
+          "body": "Taken at checkout by the hosted payment provider and never stored by this site."
+        }
+      ]
+    },
+    {
+      "id": "processors",
+      "title": "Processors",
+      "body": "The site runs on its hosting platform; sign-in runs through its sign-in provider; payments run through the hosted payment provider, which states any tax at checkout. No other party receives your data."
+    },
+    {
+      "id": "rights",
+      "title": "Your rights and contact",
+      "body": "You can ask for a copy of your data, a correction, or deletion of your account and its data. Write through the [contact form](/contact/); requests are answered from there. Cookie use is described in the [cookie notice](/cookies/)."
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@type": "Article",
+    "headline": "Privacy Policy – Group Habit Tracker",
+    "author": {
+      "@type": "Organization",
+      "name": "Group Habit Tracker"
+    },
+    "publisher": {
+      "@type": "Organization",
+      "name": "Group Habit Tracker"
+    }
+  }
+}

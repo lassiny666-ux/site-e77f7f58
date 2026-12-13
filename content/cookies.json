@@ -1,0 +1,37 @@
+{
+  "title": "Cookie Notice – Group Habit Tracker",
+  "description": "Group Habit Tracker sets only the cookies sign-in and checkout need. No advertising or tracking cookies, so there is no consent banner.",
+  "h1": "Cookie Notice",
+  "heroText": "This site keeps cookies to the minimum the service needs.",
+  "ctas": [],
+  "sections": [
+    {
+      "id": "cookies-used",
+      "title": "Cookies we use",
+      "body": "Only the cookies sign-in and checkout require to work. There are no advertising cookies and no tracking cookies of any kind."
+    },
+    {
+      "id": "consent",
+      "title": "Consent",
+      "body": "Because no non-essential cookies are set, no consent banner is needed. The service works with this minimum."
+    },
+    {
+      "id": "withdrawal",
+      "title": "Changing your choice",
+      "body": "You can clear this site's cookies in your browser at any time. Sign-in and checkout will set them again the next time you use those features. Data handling is described in the [privacy policy](/privacy/)."
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@type": "Article",
+    "headline": "Cookie Notice – Group Habit Tracker",
+    "author": {
+      "@type": "Organization",
+      "name": "Group Habit Tracker"
+    },
+    "publisher": {
+      "@type": "Organization",
+      "name": "Group Habit Tracker"
+    }
+  }
+}

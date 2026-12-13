@@ -1,0 +1,56 @@
+{
+  "title": "Contact Group Habit Tracker",
+  "description": "Write to Group Habit Tracker about a wrong result, a missing feature, billing or your data. The message form on this page reaches the owner directly.",
+  "h1": "Contact",
+  "heroText": "Group Habit Tracker is an independent site run by its owner. The form below reaches that owner directly — every message is read.",
+  "ctas": [
+    {
+      "label": "Back to the tool",
+      "href": "/",
+      "primary": false
+    }
+  ],
+  "sections": [
+    {
+      "id": "what-to-write",
+      "title": "What to write about",
+      "body": "One message per issue, with the details that make it answerable.",
+      "items": [
+        {
+          "title": "A result that looks wrong",
+          "body": "Tell us the group name, the input you gave and the result you expected, so the record can be checked."
+        },
+        {
+          "title": "A missing feature",
+          "body": "Say what you tried to do and where you got stuck. Requests shape what gets built next."
+        },
+        {
+          "title": "Billing or a plan question",
+          "body": "Include the date and the amount of the charge. [The plans](/pricing/) state every price and limit."
+        },
+        {
+          "title": "Privacy or deletion",
+          "body": "Ask for your data or account to be deleted and say which email you sign in with."
+        }
+      ]
+    },
+    {
+      "id": "limits",
+      "title": "What we cannot help with",
+      "body": "We cannot referee disputes between group members beyond the tools on the site, and we cannot help with other habit apps or services. Anything about your own account, groups or data here, the form answers."
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@type": "Article",
+    "headline": "Contact Group Habit Tracker",
+    "author": {
+      "@type": "Organization",
+      "name": "Group Habit Tracker"
+    },
+    "publisher": {
+      "@type": "Organization",
+      "name": "Group Habit Tracker"
+    }
+  }
+}

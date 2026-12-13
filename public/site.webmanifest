@@ -1,0 +1,16 @@
+{
+  "name": "Group Habit Tracker",
+  "short_name": "Group Habit Tracker",
+  "description": "Create a group habit challenge in your browser. Invite friends with one link, check in daily on week, month, quarter or year cycles, and archive every round.",
+  "start_url": "/",
+  "display": "browser",
+  "background_color": "#f4f7f5",
+  "theme_color": "#f4f7f5",
+  "icons": [
+    {
+      "src": "/favicon.svg",
+      "type": "image/svg+xml",
+      "sizes": "any"
+    }
+  ]
+}

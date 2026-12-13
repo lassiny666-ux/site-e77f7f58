@@ -1,0 +1,1043 @@
+{
+  "title": "Group Habit Tracker – Create a Group Habit Challenge Online",
+  "description": "Create a group habit challenge in your browser. Invite friends with one link, check in daily on week, month, quarter or year cycles, and archive every round.",
+  "brandName": "Group Habit Tracker",
+  "domain": "site-e77f7f58.shipsite-preview.dev",
+  "language": "en",
+  "locales": [],
+  "routes": [
+  {
+    "path": "/",
+    "contentKey": "home",
+    "title": "Group Habit Tracker – Create a Group Habit Challenge Online",
+    "description": "Start a group habit tracker free: create a challenge, share one invite link, check in daily and see everyone's progress. No app to install.",
+    "index": true,
+    "canonical": "/",
+    "navLabel": "Home",
+    "role": "home",
+    "routeArchetype": "home_tool",
+    "indexPolicy": "index",
+    "routeCompositionRequired": true,
+    "compositionIdOrTemplateFamily": "route:/",
+    "coverageMode": "direct_screen",
+    "representativeScreenId": null,
+    "designIrHash": "b5e0e88f4fec9528909b48ff4579d3a4e8795ba573ab50b55ee284c402fd0c95",
+    "requiredStates": [
+      "empty",
+      "selected_or_uploaded",
+      "processing",
+      "success",
+      "validation_error",
+      "runtime_error",
+      "reset"
+    ],
+    "requiredActions": [
+      "select_or_upload",
+      "preview_source",
+      "start_or_confirm_processing",
+      "preview_result",
+      "download",
+      "replace_or_reset"
+    ],
+    "copyContractRef": "copy:d1434a979eda96bb2bfd0f92bc3964943605b3775217d44d6b9abbd021472409",
+    "verdict": "not_applicable",
+    "publicExposure": true,
+    "lastModified": "2026-12-13"
+  },
+  {
+    "path": "/pricing/",
+    "contentKey": "pricing",
+    "title": "Pricing – Group Habit Tracker",
+    "description": "Free for one group and one full cycle. Pro at $7 a month for five groups and long cycles; Team at $19 for up to 20 groups and 100 members.",
+    "index": true,
+    "canonical": "/pricing/",
+    "navLabel": "Pricing",
+    "role": "pricing",
+    "routeArchetype": "pricing",
+    "indexPolicy": "index",
+    "routeCompositionRequired": true,
+    "compositionIdOrTemplateFamily": "route:/pricing/",
+    "coverageMode": "direct_screen",
+    "representativeScreenId": null,
+    "designIrHash": "409979de14e3a14f88742b367b8c655213a69c3c94f626619358fd48a930d60e",
+    "requiredStates": [
+      "plans_ready",
+      "checkout_unavailable_or_removed"
+    ],
+    "requiredActions": [
+      "inspect_plan_limits",
+      "select_plan_or_contact"
+    ],
+    "copyContractRef": "copy:02864ed5bd611af2ebb5800f245d1c1f6400a874b6f64894f8dee1f639a3ca2a",
+    "verdict": "not_applicable",
+    "publicExposure": true,
+    "lastModified": "2026-12-13"
+  },
+  {
+    "path": "/contact/",
+    "contentKey": "contact",
+    "title": "Contact Group Habit Tracker",
+    "description": "Write to Group Habit Tracker about a wrong result, a missing feature, billing or your data. The message form on this page reaches the owner directly.",
+    "index": true,
+    "canonical": "/contact/",
+    "navLabel": "Contact",
+    "role": "contact",
+    "routeArchetype": "article_guide",
+    "indexPolicy": "index",
+    "routeCompositionRequired": true,
+    "compositionIdOrTemplateFamily": "route:/contact/",
+    "coverageMode": "inherited_template",
+    "representativeScreenId": null,
+    "designIrHash": "e46bfc78b70104893a1926206fe9554bfb314c5cd81846c57687b1d5112bfc68",
+    "requiredStates": [
+      "ready"
+    ],
+    "requiredActions": [
+      "navigate_context",
+      "follow_contextual_cta"
+    ],
+    "copyContractRef": "copy:12fe95f41742e0734ee34bea38779f9333c92ce3760f5995008efa958b5ab52f",
+    "verdict": "not_applicable",
+    "publicExposure": true,
+    "lastModified": "2026-12-13"
+  },
+  {
+    "path": "/privacy/",
+    "contentKey": "privacy",
+    "title": "Privacy Policy – Group Habit Tracker",
+    "description": "What Group Habit Tracker stores: your group and check-in data, your account email, payments held by the provider. No advertising or tracking cookies.",
+    "index": true,
+    "canonical": "/privacy/",
+    "navLabel": "Privacy",
+    "role": "legal",
+    "routeArchetype": "legal",
+    "indexPolicy": "index",
+    "routeCompositionRequired": true,
+    "compositionIdOrTemplateFamily": "route:/privacy/",
+    "coverageMode": "inherited_template",
+    "representativeScreenId": null,
+    "designIrHash": "2209cfa6b18eb875c4482bc7e5cd1f916d2e930dbcf35507949394fe2f032b7d",
+    "requiredStates": [
+      "ready"
+    ],
+    "requiredActions": [
+      "navigate_document",
+      "return_to_product"
+    ],
+    "copyContractRef": "copy:d5c84984ab2a062e52e14caa07b27c4efdf18b10faa0538f8a2973ae98263cc6",
+    "verdict": "not_applicable",
+    "publicExposure": true,
+    "lastModified": "2026-12-13"
+  },
+  {
+    "path": "/terms/",
+    "contentKey": "terms",
+    "title": "Terms of Service – Group Habit Tracker",
+    "description": "The terms for using Group Habit Tracker: acceptable use, the warranty boundary, liability, termination, and the site's independence.",
+    "index": true,
+    "canonical": "/terms/",
+    "navLabel": "Terms",
+    "role": "legal",
+    "routeArchetype": "legal",
+    "indexPolicy": "index",
+    "routeCompositionRequired": true,
+    "compositionIdOrTemplateFamily": "route:/terms/",
+    "coverageMode": "inherited_template",
+    "representativeScreenId": null,
+    "designIrHash": "f265ba2b7924ee22bcd2aaa83b0364fefaec761fe172d0b20dbc76a0e5a5b957",
+    "requiredStates": [
+      "ready"
+    ],
+    "requiredActions": [
+      "navigate_document",
+      "return_to_product"
+    ],
+    "copyContractRef": "copy:0d93a9fc899332ca4bcd09cf2de26abf5ef51735563652ae0f52230b0625795d",
+    "verdict": "not_applicable",
+    "publicExposure": true,
+    "lastModified": "2026-12-13"
+  },
+  {
+    "path": "/cookies/",
+    "contentKey": "cookies",
+    "title": "Cookie Notice – Group Habit Tracker",
+    "description": "Group Habit Tracker sets only the cookies sign-in and checkout need. No advertising or tracking cookies, so there is no consent banner.",
+    "index": true,
+    "canonical": "/cookies/",
+    "navLabel": "Cookie Notice – Group Habit Tracker",
+    "routeArchetype": "legal",
+    "indexPolicy": "index",
+    "routeCompositionRequired": true,
+    "compositionIdOrTemplateFamily": "route:/cookies/",
+    "coverageMode": "inherited_template",
+    "representativeScreenId": null,
+    "designIrHash": "f99757feee885e504f3f5607d31c47441db09ecf274280a1096cb9aa7a553108",
+    "requiredStates": [
+      "ready"
+    ],
+    "requiredActions": [
+      "navigate_document",
+      "return_to_product"
+    ],
+    "copyContractRef": "copy:c70f1b1483813248da317885affb737fc2ad81e3ff79487b9805c4fd28699b69",
+    "verdict": "not_applicable",
+    "publicExposure": true,
+    "lastModified": "2026-12-13"
+  },
+  {
+    "path": "/refund/",
+    "contentKey": "refund",
+    "title": "Refund Policy – Group Habit Tracker",
+    "description": "How refunds work for paid plans on Group Habit Tracker: how to cancel, when a cancellation takes effect, and how to ask for a refund.",
+    "index": true,
+    "canonical": "/refund/",
+    "navLabel": "Refund Policy – Group Habit Tracker",
+    "routeArchetype": "legal",
+    "indexPolicy": "index",
+    "routeCompositionRequired": true,
+    "compositionIdOrTemplateFamily": "route:/refund/",
+    "coverageMode": "inherited_template",
+    "representativeScreenId": null,
+    "designIrHash": "84d149f7ab3b6897a6244f62bb53fccf1d56a2fe6b6f143e6b43ad9ed809bef3",
+    "requiredStates": [
+      "ready"
+    ],
+    "requiredActions": [
+      "navigate_document",
+      "return_to_product"
+    ],
+    "copyContractRef": "copy:996c1adaf5f59ab69401a07bca1fc717035b9ccebfe54c82a204c6d32bb2124d",
+    "verdict": "not_applicable",
+    "publicExposure": true,
+    "lastModified": "2026-12-13"
+  }
+],
+  "nav": [
+  {
+    "label": "Home",
+    "href": "/"
+  },
+  {
+    "label": "Pricing",
+    "href": "/pricing/"
+  }
+],
+  "navGroups": [],
+  "navMore": [],
+  "design": {
+  "background": "#f4f7f5",
+  "surface": "#ffffff",
+  "text": "#15322b",
+  "accent": "#0b6b5b",
+  "font": "system-ui, sans-serif"
+},
+  "visual": {
+  "layoutArchetype": "one centered tool card on a quiet ground; content pages read",
+  "navigationModel": "header with brand left, three grouped links and the account",
+  "heroComposition": "one compact headline line, then the tool card filling the wi",
+  "radiusFamily": "soft rounded (14px cards, 9px controls); inner corners one s",
+  "buttonGeometry": "48px min-height, 9px radius, flat solid fill, no shadow or g",
+  "surfaceTreatment": "cards are a white fill one tone step from the mist-paper gro",
+  "backgroundTexture": "none — a flat cool paper ground; the check-in wall motif car",
+  "dataDisplay": "the check-in grid: rows of day cells, filled cells in teal w",
+  "iconLanguage": "small rounded-square cell glyphs drawn from the check-in gri",
+  "sectionSequence": [
+    "tool",
+    "how-it-works",
+    "faq",
+    "closing-back-to-the-tool"
+  ],
+  "density": "comfortable",
+  "motion": "subtle",
+  "motionMotifs": [
+    "the invite card enters with a short 220ms fade-and-rise when",
+    "a filled day cell stamps in at 160ms ease",
+    "the primary button darkens one step on hover and presses dow"
+  ],
+  "typeScale": 1.32,
+  "headingWeight": 600,
+  "headingCase": "none",
+  "contentMeasure": 72,
+  "maxWidth": 1160,
+  "colors": {
+    "background": "#f4f7f5",
+    "surface": "#ffffff",
+    "text": "#15322b",
+    "accent": "#0b6b5b",
+    "secondary": "#e8a21a",
+    "gradient": {
+      "angle": 150,
+      "from": "#d8e6e3",
+      "to": "#aecdc7"
+    },
+    "font": "'Public Sans', ui-sans-serif, system-ui, sans-serif",
+    "headingFont": "'Sora', ui-sans-serif, system-ui, sans-serif"
+  },
+  "variantDefaults": {
+    "hero": "one compact line in the display face; no eyebrow, badge or s",
+    "cards": "white surface, quiet border, one accent rule on the recommen"
+  },
+  "aestheticDirection": "",
+  "customDialect": {
+    "space": {
+      "related": 1,
+      "group": 1.15,
+      "section": 1.2
+    },
+    "displayFloorBoost": 1.05,
+    "textureOpacity": 0,
+    "motion": {
+      "duration": 0.9,
+      "distance": 0.8,
+      "ease": "cubic-bezier(0.3,0,0.2,1)"
+    }
+  },
+  "firstScreenBrief": "",
+  "brandVoice": {
+    "headline": "One link, the whole group in.",
+    "lede": "Name the challenge, share one invite link, and everyone checks in from the browser — no app."
+  },
+  "signatureObject": "",
+  "subjectInventory": []
+},
+  "composition": {
+  "root": {
+    "type": "shell",
+    "children": [
+      {
+        "type": "nav"
+      },
+      {
+        "type": "group",
+        "source": "tool",
+        "children": [
+          {
+            "type": "hero",
+            "variant": "compact title line reading as the tool's name",
+            "emphasis": "lead"
+          },
+          {
+            "type": "tool",
+            "variant": "one large white card: fields left, invite result appearing i",
+            "capability": "create-group-challenge"
+          }
+        ]
+      },
+      {
+        "type": "group",
+        "source": "how-it-works",
+        "children": [
+          {
+            "type": "row",
+            "children": [
+              {
+                "type": "steps",
+                "variant": "four numbered steps with the check-in wall drawn in code as",
+                "source": "how-it-works",
+                "span": 7
+              },
+              {
+                "type": "media",
+                "variant": "the streak-wall figure, rounded card, captioned",
+                "source": "how-it-works",
+                "span": 5
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "type": "group",
+        "source": "faq",
+        "children": [
+          {
+            "type": "faq",
+            "variant": "collapsed questions opening to answers",
+            "source": "faq"
+          }
+        ]
+      },
+      {
+        "type": "actions",
+        "variant": "one closing action using the tool's own verb",
+        "label": "Create your group"
+      },
+      {
+        "type": "footer"
+      }
+    ]
+  }
+},
+  "routeCompositions": {
+  "/pricing/": {
+    "root": {
+      "type": "shell",
+      "children": [
+        {
+          "type": "nav"
+        },
+        {
+          "type": "group",
+          "source": "plans",
+          "children": [
+            {
+              "type": "hero",
+              "variant": "short headline with a monthly/annual billing toggle beside i",
+              "emphasis": "lead"
+            },
+            {
+              "type": "cards",
+              "variant": "three plan cards side by side — Free, Pro (recommended, acce",
+              "source": "plans"
+            },
+            {
+              "type": "table",
+              "variant": "feature comparison table, recommended column tinted, mobileP",
+              "source": "comparison"
+            }
+          ]
+        },
+        {
+          "type": "group",
+          "source": "cta",
+          "children": [
+            {
+              "type": "actions",
+              "source": "cta",
+              "label": "Start free"
+            }
+          ]
+        },
+        {
+          "type": "footer"
+        }
+      ]
+    }
+  },
+  "/contact/": {
+    "root": {
+      "type": "shell",
+      "children": [
+        {
+          "type": "nav"
+        },
+        {
+          "type": "group",
+          "source": "what-to-write",
+          "children": [
+            {
+              "type": "prose",
+              "source": "what-to-write",
+              "span": 8
+            }
+          ]
+        },
+        {
+          "type": "group",
+          "source": "limits",
+          "children": [
+            {
+              "type": "prose",
+              "source": "limits",
+              "span": 8
+            }
+          ]
+        },
+        {
+          "type": "footer"
+        }
+      ]
+    }
+  },
+  "/privacy/": {
+    "root": {
+      "type": "shell",
+      "children": [
+        {
+          "type": "nav"
+        },
+        {
+          "type": "group",
+          "source": "data",
+          "children": [
+            {
+              "type": "prose",
+              "source": "data"
+            }
+          ]
+        },
+        {
+          "type": "group",
+          "source": "processors",
+          "children": [
+            {
+              "type": "prose",
+              "source": "processors"
+            }
+          ]
+        },
+        {
+          "type": "group",
+          "source": "rights",
+          "children": [
+            {
+              "type": "prose",
+              "source": "rights"
+            }
+          ]
+        },
+        {
+          "type": "footer"
+        }
+      ]
+    }
+  },
+  "/terms/": {
+    "root": {
+      "type": "shell",
+      "children": [
+        {
+          "type": "nav"
+        },
+        {
+          "type": "group",
+          "source": "use",
+          "children": [
+            {
+              "type": "prose",
+              "source": "use"
+            }
+          ]
+        },
+        {
+          "type": "group",
+          "source": "warranty",
+          "children": [
+            {
+              "type": "prose",
+              "source": "warranty"
+            }
+          ]
+        },
+        {
+          "type": "group",
+          "source": "liability",
+          "children": [
+            {
+              "type": "prose",
+              "source": "liability"
+            }
+          ]
+        },
+        {
+          "type": "group",
+          "source": "termination",
+          "children": [
+            {
+              "type": "prose",
+              "source": "termination"
+            }
+          ]
+        },
+        {
+          "type": "group",
+          "source": "independence",
+          "children": [
+            {
+              "type": "prose",
+              "source": "independence"
+            }
+          ]
+        },
+        {
+          "type": "footer"
+        }
+      ]
+    }
+  },
+  "/cookies/": {
+    "root": {
+      "type": "shell",
+      "children": [
+        {
+          "type": "nav"
+        },
+        {
+          "type": "group",
+          "source": "cookies-used",
+          "children": [
+            {
+              "type": "prose",
+              "source": "cookies-used"
+            }
+          ]
+        },
+        {
+          "type": "group",
+          "source": "consent",
+          "children": [
+            {
+              "type": "prose",
+              "source": "consent"
+            }
+          ]
+        },
+        {
+          "type": "group",
+          "source": "withdrawal",
+          "children": [
+            {
+              "type": "prose",
+              "source": "withdrawal"
+            }
+          ]
+        },
+        {
+          "type": "footer"
+        }
+      ]
+    }
+  },
+  "/refund/": {
+    "root": {
+      "type": "shell",
+      "children": [
+        {
+          "type": "nav"
+        },
+        {
+          "type": "group",
+          "source": "cancelling",
+          "children": [
+            {
+              "type": "prose",
+              "source": "cancelling"
+            }
+          ]
+        },
+        {
+          "type": "group",
+          "source": "asking-for-a-refund",
+          "children": [
+            {
+              "type": "prose",
+              "source": "asking-for-a-refund"
+            }
+          ]
+        },
+        {
+          "type": "group",
+          "source": "what-you-get",
+          "children": [
+            {
+              "type": "prose",
+              "source": "what-you-get"
+            }
+          ]
+        },
+        {
+          "type": "group",
+          "source": "one-place-for-rules",
+          "children": [
+            {
+              "type": "prose",
+              "source": "one-place-for-rules"
+            }
+          ]
+        },
+        {
+          "type": "footer"
+        }
+      ]
+    }
+  },
+  "/": {
+    "root": {
+      "type": "shell",
+      "children": [
+        {
+          "type": "nav"
+        },
+        {
+          "type": "group",
+          "source": "tool",
+          "children": [
+            {
+              "type": "hero",
+              "variant": "compact title line reading as the tool's name",
+              "emphasis": "lead"
+            },
+            {
+              "type": "tool",
+              "variant": "one large white card: fields left, invite result appearing i",
+              "capability": "create-group-challenge"
+            }
+          ]
+        },
+        {
+          "type": "group",
+          "source": "how-it-works",
+          "children": [
+            {
+              "type": "row",
+              "children": [
+                {
+                  "type": "steps",
+                  "variant": "four numbered steps with the check-in wall drawn in code as",
+                  "source": "how-it-works",
+                  "span": 7
+                },
+                {
+                  "type": "media",
+                  "variant": "the streak-wall figure, rounded card, captioned",
+                  "source": "how-it-works",
+                  "span": 5
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "group",
+          "source": "faq",
+          "children": [
+            {
+              "type": "faq",
+              "variant": "collapsed questions opening to answers",
+              "source": "faq"
+            }
+          ]
+        },
+        {
+          "type": "actions",
+          "variant": "one closing action using the tool's own verb",
+          "label": "Create your group"
+        },
+        {
+          "type": "footer"
+        }
+      ]
+    }
+  }
+},
+  "capabilities": [],
+  "toolSpecs": [
+  {
+    "id": "create-group-challenge",
+    "title": "Create a group habit challenge",
+    "jtbd": "Create a group habit challenge: the organizer names the group, picks a cycle length (week, month, quarter or year), sets rules and optional hidden stakes, and the tool creates the group with an invite link and a join code.",
+    "inputs": [
+      {
+        "id": "group-name",
+        "kind": "text",
+        "label": "Group name",
+        "placeholder": "Morning run club",
+        "required": true
+      },
+      {
+        "id": "cycle-length",
+        "kind": "select",
+        "label": "Cycle length",
+        "required": true,
+        "options": [
+          {
+            "value": "week",
+            "label": "Week"
+          },
+          {
+            "value": "month",
+            "label": "Month"
+          },
+          {
+            "value": "quarter",
+            "label": "Quarter"
+          },
+          {
+            "value": "year",
+            "label": "Year"
+          }
+        ]
+      },
+      {
+        "id": "group-rules",
+        "kind": "text",
+        "label": "Rules",
+        "placeholder": "Run 3 times a week",
+        "required": true
+      },
+      {
+        "id": "hidden-stakes",
+        "kind": "text",
+        "label": "Hidden stakes (optional)",
+        "placeholder": "Loser buys everyone coffee"
+      }
+    ],
+    "output": {
+      "label": "Result"
+    },
+    "acceptance": [
+      {
+        "id": "monthly-group-with-stakes",
+        "given": {
+          "group-name": "Morning run club",
+          "cycle-length": "month",
+          "group-rules": "Run 3 times a week",
+          "hidden-stakes": "Loser buys everyone coffee"
+        },
+        "expect": [
+          {
+            "kind": "non-empty"
+          },
+          {
+            "kind": "contains",
+            "value": "Morning run club"
+          },
+          {
+            "kind": "contains",
+            "value": "Join code"
+          },
+          {
+            "kind": "contains",
+            "value": "Invite link"
+          },
+          {
+            "kind": "contains",
+            "value": "Month"
+          },
+          {
+            "kind": "not-contains",
+            "value": "Loser buys everyone coffee"
+          }
+        ]
+      },
+      {
+        "id": "weekly-group-no-stakes",
+        "given": {
+          "group-name": "Spanish verbs",
+          "cycle-length": "week",
+          "group-rules": "20 minutes of practice every day"
+        },
+        "expect": [
+          {
+            "kind": "non-empty"
+          },
+          {
+            "kind": "contains",
+            "value": "Spanish verbs"
+          },
+          {
+            "kind": "contains",
+            "value": "Week"
+          },
+          {
+            "kind": "contains",
+            "value": "Join code"
+          }
+        ]
+      },
+      {
+        "id": "missing-name-idle",
+        "given": {
+          "cycle-length": "month"
+        },
+        "expect": [
+          {
+            "kind": "contains",
+            "value": "Group name"
+          }
+        ]
+      }
+    ],
+    "execution": "server",
+    "privacy": "upload-ephemeral",
+    "privacyNote": "Runs on the site's own backend (accounts keep the group alive); no external model or provider is called."
+  }
+],
+  "runtimeRequirements": {"requiresCapability":true,"requiredCapabilityOperations":[],"toolPromises":["Create a group habit challenge: the organizer names the group, picks a cycle length (week, month, quarter or year), sets rules and optional hidden stakes, and the tool creates the group with an invite link and a join code."],"requiresAuth":true,"requiresBilling":false},
+  "publicSalesAllowed": false,
+  "freeFirstLaunch": {"reason":"no_domain","deferred":["own_domain","google_sign_in","payment_platform"]},
+  "runtimePrivacy": {"analytics":"aggregate","requiresConsent":false},
+  "demandSelectionHash": "0bab1a5e96e560dfd1b9009f3cf55c896c1b4ef4e9ca721b6ac8c266a9afabdf",
+  "assetPlan": [
+  {
+    "path": "/images/entities/active-groups.svg",
+    "subject": "Active groups",
+    "purpose": "",
+    "alt": "Active groups",
+    "source": "ai-generated-original",
+    "sourcePage": null,
+    "license": "ai-generated-original",
+    "attribution": "",
+    "kind": "decorative",
+    "role": "entity-icon",
+    "route": null,
+    "sectionId": null,
+    "recordKey": "active-groups",
+    "generatedSvg": null,
+    "generationPrompt": null,
+    "fallbackQuery": null
+  },
+  {
+    "path": "/images/entities/members-per-group.svg",
+    "subject": "Members per group",
+    "purpose": "",
+    "alt": "Members per group",
+    "source": "ai-generated-original",
+    "sourcePage": null,
+    "license": "ai-generated-original",
+    "attribution": "",
+    "kind": "decorative",
+    "role": "entity-icon",
+    "route": null,
+    "sectionId": null,
+    "recordKey": "members-per-group",
+    "generatedSvg": null,
+    "generationPrompt": null,
+    "fallbackQuery": null
+  },
+  {
+    "path": "/images/entities/cycle-lengths.svg",
+    "subject": "Cycle lengths",
+    "purpose": "",
+    "alt": "Cycle lengths",
+    "source": "ai-generated-original",
+    "sourcePage": null,
+    "license": "ai-generated-original",
+    "attribution": "",
+    "kind": "decorative",
+    "role": "entity-icon",
+    "route": null,
+    "sectionId": null,
+    "recordKey": "cycle-lengths",
+    "generatedSvg": null,
+    "generationPrompt": null,
+    "fallbackQuery": null
+  },
+  {
+    "path": "/images/entities/archive-retention.svg",
+    "subject": "Archive kept",
+    "purpose": "",
+    "alt": "Archive kept",
+    "source": "ai-generated-original",
+    "sourcePage": null,
+    "license": "ai-generated-original",
+    "attribution": "",
+    "kind": "decorative",
+    "role": "entity-icon",
+    "route": null,
+    "sectionId": null,
+    "recordKey": "archive-retention",
+    "generatedSvg": null,
+    "generationPrompt": null,
+    "fallbackQuery": null
+  },
+  {
+    "path": "/images/entities/csv-export.svg",
+    "subject": "CSV export",
+    "purpose": "",
+    "alt": "CSV export",
+    "source": "ai-generated-original",
+    "sourcePage": null,
+    "license": "ai-generated-original",
+    "attribution": "",
+    "kind": "decorative",
+    "role": "entity-icon",
+    "route": null,
+    "sectionId": null,
+    "recordKey": "csv-export",
+    "generatedSvg": null,
+    "generationPrompt": null,
+    "fallbackQuery": null
+  },
+  {
+    "path": "/images/entities/email-reminders.svg",
+    "subject": "Email reminders",
+    "purpose": "",
+    "alt": "Email reminders",
+    "source": "ai-generated-original",
+    "sourcePage": null,
+    "license": "ai-generated-original",
+    "attribution": "",
+    "kind": "decorative",
+    "role": "entity-icon",
+    "route": null,
+    "sectionId": null,
+    "recordKey": "email-reminders",
+    "generatedSvg": null,
+    "generationPrompt": null,
+    "fallbackQuery": null
+  },
+  {
+    "path": "/images/entities/member-reports.svg",
+    "subject": "Member reports",
+    "purpose": "",
+    "alt": "Member reports",
+    "source": "ai-generated-original",
+    "sourcePage": null,
+    "license": "ai-generated-original",
+    "attribution": "",
+    "kind": "decorative",
+    "role": "entity-icon",
+    "route": null,
+    "sectionId": null,
+    "recordKey": "member-reports",
+    "generatedSvg": null,
+    "generationPrompt": null,
+    "fallbackQuery": null
+  }
+],
+  "recipeCss": ":root{--background:#F4F7F5;--surface:#FFFFFF;--surface-alt:#E7EFEB;--text:#15322B;--text-quiet:#4A635B;--accent:#0B6B5B;--accent-soft:#DCEAE5;--stamp:#E8A21A;--line:#C9D8D2;--on-accent:#FFFFFF;--radius:14px;--radius-small:9px;--font-heading:'Sora',ui-sans-serif,system-ui,sans-serif;--font-body:'Public Sans',ui-sans-serif,system-ui,sans-serif;}html{background:var(--background);color:var(--text);font-family:var(--font-body);line-height:1.6;}h1,h2,h3{font-family:var(--font-heading);font-weight:600;letter-spacing:-0.015em;line-height:1.15;text-wrap:balance;}a{color:var(--accent);}::selection{background:var(--accent-soft);}.ss-primary{background:var(--accent);color:var(--on-accent);border:2px solid var(--accent);border-radius:var(--radius-small);font-family:var(--font-heading);font-weight:600;min-height:48px;padding:12px 26px;transition:background 180ms ease,transform 180ms ease;}.ss-primary:hover{background:#09584B;}.ss-primary:active{background:#074A3F;transform:translateY(1px);}.ss-primary:focus-visible{outline:3px solid var(--stamp);outline-offset:2px;}.ss-primary[aria-disabled='true']{background:var(--accent-soft);border-color:var(--accent-soft);color:var(--accent);cursor:not-allowed;}.ss-secondary{background:transparent;color:var(--accent);border:2px solid var(--accent);border-radius:var(--radius-small);min-height:48px;}.ss-secondary:hover{background:var(--accent-soft);}.ss-tool{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);}.ss-field-label{font-family:var(--font-heading);font-weight:500;}.ss-field-control,.ss-drop{border:1.5px solid var(--line);border-radius:var(--radius-small);background:var(--surface);transition:border-color 160ms ease,background 160ms ease;}.ss-field-control:hover,.ss-drop:hover{border-color:var(--accent);}.ss-field-control:focus-visible,.ss-drop:focus-visible{border-color:var(--accent);outline:3px solid var(--accent-soft);outline-offset:1px;}.ss-drop.dragover{background:var(--accent-soft);border-color:var(--accent);}input,select,textarea,button{font-family:inherit;font-size:1rem;}input[type='checkbox'],input[type='radio']{accent-color:var(--accent);}@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;}}",
+  "qualityContractVersion": "site-factory-v2.1@2.1.0",
+  "runtimeCapabilityTruth": {
+  "executableCapabilityIds": [
+    "create-group-challenge"
+  ],
+  "authE2E": false,
+  "billingE2E": false,
+  "backendMode": "WORKER_REQUIRED"
+},
+  "fontLinks": ["https://fonts.googleapis.com/css2?family=Public+Sans:wght@400;700&display=swap","https://fonts.googleapis.com/css2?family=Sora:wght@400;700&display=swap"],
+  "ogImage": null,
+  "brandLogo": "/brand/logo.svg",
+  "footerGroups": [
+  {
+    "title": "Product",
+    "links": [
+      {
+        "label": "Home",
+        "href": "/"
+      },
+      {
+        "label": "Pricing",
+        "href": "/pricing/"
+      },
+      {
+        "label": "Contact",
+        "href": "/contact/"
+      }
+    ]
+  },
+  {
+    "title": "Legal",
+    "links": [
+      {
+        "label": "Privacy Policy",
+        "href": "/privacy/"
+      },
+      {
+        "label": "Terms of Service",
+        "href": "/terms/"
+      },
+      {
+        "label": "Cookie Notice",
+        "href": "/cookies/"
+      },
+      {
+        "label": "Refund Policy",
+        "href": "/refund/"
+      }
+    ]
+  }
+],
+  "footerNote": "Group Habit Tracker is an independent site run by its owner. It is not affiliated with Habitica, HabitShare/HabitRix or Stridekick. Paid plans are recurring subscriptions; cancel anytime — see the Refund Policy."
+}

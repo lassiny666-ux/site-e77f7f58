@@ -1,0 +1,12 @@
+{
+  "available": [
+    "/images/entities/active-groups.svg",
+    "/images/entities/members-per-group.svg",
+    "/images/entities/cycle-lengths.svg",
+    "/images/entities/archive-retention.svg",
+    "/images/entities/csv-export.svg",
+    "/images/entities/email-reminders.svg",
+    "/images/entities/member-reports.svg"
+  ],
+  "missing": []
+}
