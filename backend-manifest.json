@@ -1,0 +1,66 @@
+{
+  "contract": "shipsite.backend-manifest.v1",
+  "backendMode": "WORKER_REQUIRED",
+  "authEnabled": true,
+  "notes": "Auth here is the site's own device claim token + session cookie (no external provider at runtime): signed-out script calls get 401, which the auth probes expect with authEnabled true. Google sign-in stays dormant (409 / redirect) until the owner's keys are on the Worker.",
+  "routes": [
+    { "path": "/api/health", "method": "GET", "implementation": "handler", "samples": [null], "responseKeys": ["ok", "service"] },
+    { "path": "/api/auth/config", "method": "GET", "implementation": "handler", "samples": [null], "responseKeys": ["provider", "configured", "sign_in_ready"] },
+    { "path": "/api/auth/google/start", "method": "GET", "implementation": "handler", "samples": [null] },
+    { "path": "/api/auth/google/callback", "method": "GET", "implementation": "handler", "samples": [null] },
+    { "path": "/api/auth/me", "method": "GET", "auth": true },
+    { "path": "/api/auth/logout", "method": "POST", "implementation": "handler", "samples": [null], "responseKeys": ["ok"] },
+    { "path": "/api/groups", "method": "GET", "auth": true },
+    {
+      "path": "/api/groups",
+      "method": "POST",
+      "implementation": "handler",
+      "samples": [{ "describe": "creates a group and issues the claim identity", "request": { "body": { "name": "Smoke Sample Group", "cycle_length": "week", "member_name": "Smoke Tester", "rules": "Check in every day.", "hidden_stakes": "Loser buys coffee." } } }],
+      "responseKeys": ["group", "join_code", "invite_link", "cycle", "user", "token"]
+    },
+    {
+      "path": "/api/groups/join",
+      "method": "POST",
+      "implementation": "handler",
+      "samples": [{ "describe": "a code no group uses answers 404", "request": { "body": { "code": "ZZZ999", "member_name": "Smoke Tester" } } }]
+    },
+    {
+      "path": "/api/groups/join-preview",
+      "method": "GET",
+      "implementation": "handler",
+      "samples": [{ "describe": "a code no group uses answers 404", "request": { "query": { "code": "ZZZ999" } } }]
+    },
+    { "path": "/api/groups/:id", "method": "GET", "implementation": "handler", "samples": [{ "request": { "params": { "id": "g_smoke" } } }] },
+    { "path": "/api/groups/:id/archive", "method": "POST", "implementation": "handler", "samples": [{ "request": { "params": { "id": "g_smoke" } } }] },
+    { "path": "/api/groups/:id/cycles", "method": "POST", "implementation": "handler", "samples": [{ "request": { "params": { "id": "g_smoke" }, "body": { "cycle_length": "week" } } }] },
+    { "path": "/api/groups/:id/archives", "method": "GET", "implementation": "handler", "samples": [{ "request": { "params": { "id": "g_smoke" } } }] },
+    { "path": "/api/groups/:id/archives/:n/export", "method": "GET", "implementation": "handler", "samples": [{ "request": { "params": { "id": "g_smoke", "n": "1" } } }] },
+    { "path": "/api/groups/:id/members/:memberId", "method": "DELETE", "implementation": "handler", "samples": [{ "request": { "params": { "id": "g_smoke", "memberId": "u_smoke" } } }] },
+    { "path": "/api/groups/:id/members/:memberId", "method": "PATCH", "implementation": "handler", "samples": [{ "request": { "params": { "id": "g_smoke", "memberId": "u_smoke" }, "body": { "role": "leader" } } }] },
+    { "path": "/api/groups/:id/plans", "method": "POST", "implementation": "handler", "samples": [{ "request": { "params": { "id": "g_smoke" }, "body": { "title": "Smoke habit" } } }] },
+    { "path": "/api/groups/:id/plans/:planId", "method": "PATCH", "implementation": "handler", "samples": [{ "request": { "params": { "id": "g_smoke", "planId": "pln_smoke" }, "body": { "title": "Smoke habit" } } }] },
+    { "path": "/api/groups/:id/plans/:planId", "method": "DELETE", "implementation": "handler", "samples": [{ "request": { "params": { "id": "g_smoke", "planId": "pln_smoke" } } }] },
+    { "path": "/api/groups/:id/plans/:planId/reveal", "method": "POST", "implementation": "handler", "samples": [{ "request": { "params": { "id": "g_smoke", "planId": "pln_smoke" } } }] },
+    { "path": "/api/checkins", "method": "POST", "auth": true },
+    { "path": "/api/pay/plan", "method": "GET", "implementation": "handler", "samples": [null], "responseKeys": ["provider", "mode", "currency", "entry_offer", "plans"] },
+    { "path": "/api/pay/status", "method": "GET", "implementation": "handler", "samples": [null], "responseKeys": ["keysBound", "mode", "provider", "project", "products"] },
+    { "path": "/api/pay/checkout", "method": "POST", "implementation": "handler", "samples": [{ "describe": "keys not bound yet answers the owner-setup 503", "request": { "body": { "plan": "pro" } } }] },
+    { "path": "/api/pay/checkout", "method": "GET", "implementation": "handler", "samples": [{ "request": { "query": { "plan": "pro" } } }] },
+    { "path": "/api/pay/return", "method": "GET", "implementation": "handler", "samples": [null] },
+    { "path": "/api/pay/webhook", "method": "POST", "implementation": "handler", "samples": [{ "request": { "body": { "type": "checkout.session.completed" } } }] },
+    {
+      "path": "/api/_site/contact",
+      "method": "POST",
+      "implementation": "handler",
+      "samples": [{ "describe": "stores a message and returns its id", "request": { "body": { "email": "smoke@example.com", "message": "Backend smoke sample message.", "path": "/contact/" } } }],
+      "responseKeys": ["ok", "id"]
+    },
+    {
+      "path": "/api/_site/events",
+      "method": "POST",
+      "implementation": "handler",
+      "samples": [{ "describe": "records one aggregate event", "request": { "body": { "name": "task_start", "path": "/", "props": {} } } }],
+      "responseKeys": ["ok"]
+    }
+  ]
+}

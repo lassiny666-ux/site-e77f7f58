@@ -1,54 +1,208 @@
-// The words the site's own code writes, in every language the site serves.
-//
-// Page copy lives in content/*.json. Everything else a visitor reads comes
-// from here: a tool's labels, buttons, placeholders, progress and result
-// states, error messages and their fixes, aria-labels, the header's and the
-// footer's own words. A component never writes a sentence inline.
-//
-// How a page uses it: the page (a server component) knows its language
-// (the resolved locale's code, or siteConfig.language) and passes
-// `uiStringsFor(language)` to its "use client" tool as a prop; the tool
-// renders `t.someKey`. This module imports nothing, so a client component
-// that does import it ships only these strings, never lib/site-config.json.
-// A new language is then a data change: add its entry below and its pages
-// under /{code}/, and no component changes.
-//
-// The site's to write and extend: the starter ships it empty.
+// The site's words for its interface. Every label, state, error and status
+// line a visitor sees in the chrome or a tool is looked up here by key —
+// no component writes interface copy as a literal. The page passes
+// uiStringsFor(language) to its client tools as props; a client component
+// never imports lib/site-config. The site publishes in English only, so
+// uiStringsFor maps any language code onto the English set.
 
-/** Every string the site's code uses, in the primary language. */
-const primary = {
-  // toolStart: "Start",
-  // toolErrorTooLarge: "This file is over {limit}. Trim it or pick a smaller one.",
-} satisfies Record<string, string>;
+export const STRINGS_EN = {
+  // Chrome
+  skipToContent: "Skip to content",
+  menu: "Menu",
+  headerCta: "Create a group",
+  footerProduct: "Product",
+  footerSupport: "Support",
+  footerLegal: "Legal",
+  footerNote: "Group Habit Tracker keeps every group in the browser — no app to install, nothing to set up.",
+  copyright: "© {year} Group Habit Tracker",
 
-export type UiStringKey = keyof typeof primary;
-export type UiStrings = Record<UiStringKey, string>;
+  // Home tool — create a group challenge
+  toolLabel: "Create a group habit challenge",
+  groupName: "Group name",
+  groupNamePlaceholder: "e.g. Morning run club",
+  cycleLength: "Cycle length",
+  cycleWeek: "Week",
+  cycleMonth: "Month",
+  cycleQuarter: "Quarter",
+  cycleYear: "Year",
+  rules: "House rules",
+  rulesPlaceholder: "What counts as done, what a missed day costs…",
+  stakes: "Hidden stakes",
+  stakesPlaceholder: "A reward and a forfeit — sealed until the round ends",
+  stakesHint: "Sealed until the round ends — the group only sees that you set them.",
+  create: "Create your group",
+  needGroupName: "Add a group name",
+  needGroupRules: "Add house rules",
+  closingTitle: "Start round one today",
+  closingLine: "Name the group, pick the cycle, and the invite link is ready to paste into the group chat.",
+  figureCaption: "An example month on the wall: each square is a day, filled means checked in, the amber ring is today.",
+  creating: "Creating your group…",
+  errName: "Group name is missing — name the group to create it.",
+  errRules: "House rules are missing — write one line the group agrees on.",
+  errNetwork: "The site could not reach the server. Check your connection and try again.",
+  resultTitle: "Invite your group",
+  resultLead: "Your group is live. Send one friend this link — everything runs in the browser, nothing to install.",
+  joinCodeLabel: "Join code",
+  inviteLinkLabel: "Invite link",
+  copy: "Copy",
+  copied: "Copied",
+  copyFailed: "Copy failed — select the link and copy it by hand.",
+  openGroup: "Open your group",
+  startAnother: "Start another group",
+  sealedNote: "Hidden stakes are sealed. They unlock when the round ends.",
+  cycleDay: "Day {day} of {total}",
+  browserHolds: "This browser holds your group. Save the claim code in your group page to reach it from another device.",
 
-/** Each secondary language, keyed by its locale code ("es", "pt"). Written
- * for that market, not translated word for word: its examples, units and
- * genres are the ones its visitors know. A key left out shows the primary
- * text, which QA reports on that locale's pages. */
-const translations: Record<string, Partial<UiStrings>> = {
-};
+  // Group workspace
+  loadingGroup: "Loading your group…",
+  groupNotFound: "This group is private or the code is wrong. Check the invite link with the leader.",
+  joinTitle: "Join this group",
+  joinLead: "You were invited to “{name}”. Pick the name the group will see, then join.",
+  yourName: "Your name",
+  namePlaceholder: "How the group sees you",
+  join: "Join the group",
+  joining: "Joining…",
+  needName: "Your name is missing — the group sees it on the wall.",
+  plansTitle: "This round's plans",
+  plansLead: "Every member's habits for round {n}, side by side. You edit only your own.",
+  addPlan: "Add your plan",
+  editPlan: "Edit",
+  deletePlan: "Delete",
+  planHabit: "Habit",
+  planHabitPlaceholder: "e.g. Run 3 times a week",
+  planHow: "How it works",
+  planHowPlaceholder: "What counts as done, in one line",
+  planReward: "Reward if kept",
+  planPenalty: "Penalty if missed",
+  planRewardPlaceholder: "e.g. The group's coffee is on me",
+  planPenaltyPlaceholder: "e.g. I buy the group's coffee",
+  allowSelfUnlock: "I may unlock my own stakes before the round ends",
+  savePlan: "Save plan",
+  saving: "Saving…",
+  cancel: "Cancel",
+  exampleBadge: "Example plan — sample data",
+  exampleUse: "Use this example",
+  emptyPlans: "No plans yet. Add the first one, or invite the group in.",
+  sealBadge: "Sealed",
+  unlockedBadge: "Unlocked early",
+  revealMine: "Peek at my stakes",
+  stakeSealedText: "Written before the round started — hidden from everyone (you too) until it ends.",
+  checkinToday: "Check in today",
+  checkedIn: "Checked in",
+  checkinNoteLabel: "Today's note",
+  checkinNotePlaceholder: "One line about today — optional",
+  alreadyChecked: "You already checked in today.",
+  wallLabel: "Check-in wall",
+  wallLegend: "Each square is a day: filled means checked in.",
+  progress: "{done}/{total} days",
+  leaderTitle: "Leader tools",
+  membersTitle: "Members",
+  removeMember: "Remove",
+  makeLeader: "Make leader",
+  archiveRound: "Archive round {n}",
+  archiveHint: "The round is over. Archiving locks it read-only, reveals every stake, and keeps it in History.",
+  newRound: "Open the next round",
+  newRoundType: "Round length",
+  newRoundStart: "Starts on",
+  startRound: "Open round",
+  inviteTitle: "Invite",
+  inviteLead: "Anyone with this link joins the group in their browser — nothing to install.",
+  history: "History",
+  historyLead: "Past rounds, read-only. The stakes stay revealed.",
+  filterGroup: "Group",
+  filterMonth: "Month",
+  filterType: "Cycle type",
+  filterAll: "All",
+  openArchive: "Open",
+  backToGroups: "All groups",
+  archivedBadge: "Archived",
+  activeBadge: "Active",
+  exportCsv: "Export CSV",
+  claimTitle: "Your claim",
+  claimNote: "This browser holds your groups. Save the claim code to restore them on another device.",
+  claimCode: "Claim code",
+  claimEmail: "Email for recovery",
+  claimSave: "Save claim",
+  claimSaved: "Claim saved — this browser and your email both reach your groups.",
+  claimRestored: "Claim restored — your groups are back.",
+  claimRestore: "Restore a claim",
+  identityTitle: "Your groups",
+  myGroups: "My groups",
+  noGroups: "No groups yet. Create your first one from the home page.",
+  createFirst: "Create a group",
+  leaveGroup: "Leave group",
+  confirmLeave: "Leave this group? Your plans stay until the leader archives the round.",
+  toastSaved: "Saved",
+  toastChecked: "Checked in",
+  toastCopied: "Copied",
+  toastLeft: "You left the group",
+  errGeneric: "That did not work. Try again in a moment.",
+  memberYou: "you",
+  leaderBadge: "Leader",
+  memberBadge: "Member",
+  memberCount: "{count} members",
+  daysLeft: "{days} days left",
+  dayXofY: "Day {day} of {total}",
+  roundEnded: "Round ended — waiting for the leader to archive",
+  endsOn: "Ends {date}",
+  startedOn: "Started {date}",
+  completion: "{rate}% done",
 
-/** The strings of one language, the primary text filling any key it lacks. */
-export function uiStringsFor(language: string): UiStrings {
-  const code = (language || "").trim().toLowerCase();
-  const own = translations[code] ?? translations[code.split("-")[0]] ?? {};
-  return { ...primary, ...own } as UiStrings;
+  // Contact form
+  contactMessage: "Your message",
+  contactEmail: "Your email",
+  contactSend: "Send message",
+  contactSending: "Sending…",
+  contactOk: "Thanks — your message is saved. Replies come from the operator by email.",
+  contactFail: "The message could not be saved. Try again in a moment.",
+  contactName: "Your name (optional)",
+  contactEmailInvalid: "That email does not look right — check it and try again.",
+  contactMessageRequired: "Write a line or two — the form needs a message to send.",
+
+  // Pricing (free-first launch: plans are shown, checkout is not connected yet)
+  planComingSoon: "Payments are not connected yet — nothing to buy today. The free plan covers the full core loop.",
+  planStartFree: "Start free",
+  pricingFaqTitle: "Questions about plans and billing",
+  tableFeatureLabel: "Feature",
+  legalFaqTitle: "Questions about this policy",
+
+  // Free-limit moments (a pricing link, never a checkout control)
+  limitFreeGroups: "The free plan holds 1 active group.",
+  limitProGroups: "Pro holds 5 active groups at once and keeps the full history.",
+  seePricing: "See Pricing",
+
+  // Groups workspace additions
+  loadingGroups: "Loading your groups…",
+  viewExample: "See an example group",
+  exampleGroupBadge: "Example group — sample data",
+  planNone: "No plan this round.",
+  roundLabel: "Round {n}",
+  checkedDays: "{count} days checked in",
+  bestStreak: "Best streak: {days}",
+  hiddenArchives: "{count} older rounds sit outside the free history window — Pro keeps every round.",
+  limitProCsv: "Pro exports a round's check-in history as CSV.",
+  limitProCycles: "Pro runs quarter and year cycles.",
+  limitProMembers: "Pro groups hold up to 25 members.",
+  errRoundNotEnded: "The round has not ended yet — archiving unlocks the day after it ends.",
+  archiveEmpty: "No archived rounds yet. When a round ends it lands here, read-only.",
+  confirmRemove: "Remove {name} from this group?",
+  noActiveRound: "No round is open — the leader opens the next one.",
+  newRoundEndsOn: "Ends on {date} — worked out from the start date.",
+  restorePlaceholder: "Paste a claim code",
+  joinFallback: "You were invited with code {code}.",
+  backToCurrent: "Back to the current round",
+} as const;
+
+export type UiStrings = { readonly [K in keyof typeof STRINGS_EN]: string };
+
+const SETS: Record<string, UiStrings> = { en: STRINGS_EN };
+
+export function uiStringsFor(language?: string): UiStrings {
+  const base = (language ?? "en").toLowerCase().split("-")[0];
+  return SETS[base] ?? STRINGS_EN;
 }
 
-/** Fill "{name}" slots: formatMessage(t.toolErrorTooLarge, { limit: "50 MB" }). */
-export function formatMessage(template: string, values: Record<string, string | number>): string {
-  return template.replace(/\{(\w+)\}/g, (slot, name: string) => (name in values ? String(values[name]) : slot));
-}
-
-/** A number as this language writes it (1,234.5 or 1.234,5). */
-export function formatNumber(value: number, language: string, options?: Intl.NumberFormatOptions): string {
-  return new Intl.NumberFormat(language || "en", options).format(value);
-}
-
-/** A price in its own currency, as this language writes it (R$ 29,90, 9,99 €). */
-export function formatPrice(amount: number, currency: string, language: string): string {
-  return new Intl.NumberFormat(language || "en", { style: "currency", currency }).format(amount);
+export function formatMessage(template: string, vars?: Record<string, string | number>): string {
+  if (!vars) return template;
+  return template.replace(/\{(\w+)\}/g, (match, key: string) => (key in vars ? String(vars[key]) : match));
 }

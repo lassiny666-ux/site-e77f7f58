@@ -7,8 +7,8 @@
   },
   "scripts": {
     "dev": "next dev",
-    "predev": "node scripts/copy-pdf-assets.mjs && node scripts/prepare-media-assets.mjs && node scripts/emit-static-assets.mjs",
-    "prebuild": "node scripts/copy-pdf-assets.mjs && node scripts/prepare-media-assets.mjs && node scripts/optimize-images.mjs && node scripts/emit-static-assets.mjs",
+    "predev": "node scripts/copy-pdf-assets.mjs && node scripts/prepare-media-assets.mjs && node scripts/emit-static-assets.mjs && node scripts/emit-funnel-runtime.mjs",
+    "prebuild": "node scripts/copy-pdf-assets.mjs && node scripts/prepare-media-assets.mjs && node scripts/optimize-images.mjs && node scripts/emit-static-assets.mjs && node scripts/emit-funnel-runtime.mjs",
     "build": "next build",
     "postbuild": "node scripts/flatten-rsc-payloads.mjs && node scripts/generate-csp-manifest.mjs",
     "deploy": "opennextjs-cloudflare build && wrangler deploy",
@@ -16,6 +16,8 @@
     "cf-preview": "opennextjs-cloudflare preview"
   },
   "dependencies": {
+    "@fontsource/public-sans": "^5.3.1",
+    "@fontsource/sora": "^5.3.1",
     "@opennextjs/cloudflare": "1.20.16",
     "fflate": "0.8.3",
     "next": "16.4.5",

@@ -1,37 +1,25 @@
 {
-  "title": "Cookie Notice – Group Habit Tracker",
-  "description": "Group Habit Tracker sets only the cookies sign-in and checkout need. No advertising or tracking cookies, so there is no consent banner.",
-  "h1": "Cookie Notice",
-  "heroText": "This site keeps cookies to the minimum the service needs.",
+  "title": "Cookie Policy — Group Habit Tracker",
+  "description": "Cookie Policy for Group Habit Tracker: data practices, commitments, and how to reach the operator.",
+  "h1": "Cookie Policy",
+  "heroText": "This page states the cookie policy for Group Habit Tracker. Practices change only after this page is updated.",
   "ctas": [],
   "sections": [
     {
-      "id": "cookies-used",
-      "title": "Cookies we use",
-      "body": "Only the cookies sign-in and checkout require to work. There are no advertising cookies and no tracking cookies of any kind."
+      "id": "cookies",
+      "title": "Cookies",
+      "body": "This site uses no non-essential cookies, so no consent banner is required. If analytics or advertising cookies are ever introduced, this policy will be updated first and consent collected as described. To learn which pages help visitors, the live site counts page views and clicks in aggregate. These counts use no cookies, no visitor or session identifier and no storage on your device; individual counts are not linked to each other or to you, and browsers that send Do Not Track or Global Privacy Control are not counted."
     },
     {
-      "id": "consent",
-      "title": "Consent",
-      "body": "Because no non-essential cookies are set, no consent banner is needed. The service works with this minimum."
-    },
-    {
-      "id": "withdrawal",
-      "title": "Changing your choice",
-      "body": "You can clear this site's cookies in your browser at any time. Sign-in and checkout will set them again the next time you use those features. Data handling is described in the [privacy policy](/privacy/)."
+      "id": "non-affiliation",
+      "title": "Non-Affiliation",
+      "body": "This site is an independent, unofficial reference and is not affiliated with, sponsored by, or endorsed by any product or trademark holder it describes. All trademarks belong to their respective owners."
     }
   ],
   "schema": {
     "@context": "https://schema.org",
-    "@type": "Article",
-    "headline": "Cookie Notice – Group Habit Tracker",
-    "author": {
-      "@type": "Organization",
-      "name": "Group Habit Tracker"
-    },
-    "publisher": {
-      "@type": "Organization",
-      "name": "Group Habit Tracker"
-    }
+    "@type": "WebPage",
+    "name": "Cookie Policy",
+    "dateModified": "2026-12-13"
   }
 }
