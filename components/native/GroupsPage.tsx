@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 
 import { SiteFooter, SiteHeader } from "@/components/site/SiteChrome";
+import { siteConfig } from "@/lib/site-config";
 import { uiStringsFor } from "@/lib/ui-strings";
 
 import { GroupsWorkspace } from "./GroupsWorkspace";
@@ -14,11 +15,13 @@ export const metadata: Metadata = {
 export default function GroupsPage() {
   return (
     <>
-      <SiteHeader path="/groups/" />
+      <SiteHeader config={siteConfig} currentPath="/groups/" />
       <main id="main" className="gw-page">
-        <GroupsWorkspace strings={uiStringsFor()} />
+        <div className="ss-container gw-shell">
+          <GroupsWorkspace strings={uiStringsFor()} />
+        </div>
       </main>
-      <SiteFooter />
+      <SiteFooter config={siteConfig} />
     </>
   );
 }

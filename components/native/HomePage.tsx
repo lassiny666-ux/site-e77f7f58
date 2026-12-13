@@ -5,6 +5,7 @@
 
 import { HeroTool, Section, Points, Faq, Closing, inline } from "@/components/Layout";
 import { SiteHeader, SiteFooter } from "@/components/site/SiteChrome";
+import { siteConfig } from "@/lib/site-config";
 import { STRINGS_EN, type UiStrings } from "@/lib/ui-strings";
 import { GroupChallengeTool } from "./GroupChallengeTool";
 import type { NativeRouteProps } from "./registry";
@@ -46,7 +47,7 @@ export default function HomePage({ route, content }: NativeRouteProps) {
   const home = content as unknown as HomeContent;
   return (
     <>
-      <SiteHeader path={route.path} />
+      <SiteHeader config={siteConfig} currentPath={route.path} />
       <main id="main">
         <HeroTool id="tool" title={home.h1} intro={inline(home.heroText)}>
           <GroupChallengeTool strings={strings} />
@@ -92,7 +93,7 @@ export default function HomePage({ route, content }: NativeRouteProps) {
           action={<a className="ss-primary" href="#tool">{strings.create}</a>}
         />
       </main>
-      <SiteFooter />
+      <SiteFooter config={siteConfig} />
     </>
   );
 }

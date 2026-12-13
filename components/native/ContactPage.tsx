@@ -6,6 +6,7 @@
 
 import { Section, inline } from "@/components/Layout";
 import { SiteHeader, SiteFooter } from "@/components/site/SiteChrome";
+import { siteConfig } from "@/lib/site-config";
 import { STRINGS_EN } from "@/lib/ui-strings";
 import { ContactForm } from "./ContactForm";
 import type { NativeRouteProps } from "./registry";
@@ -30,7 +31,7 @@ export default function ContactPage({ route, content }: NativeRouteProps) {
 
   return (
     <>
-      <SiteHeader path={route.path} />
+      <SiteHeader config={siteConfig} currentPath={route.path} />
       <main id="main">
         <section className="ss-lines contact-hero" aria-labelledby="contact-title">
           <div className="ss-hero-head">
@@ -75,7 +76,7 @@ export default function ContactPage({ route, content }: NativeRouteProps) {
           </Section>
         ) : null}
       </main>
-      <SiteFooter />
+      <SiteFooter config={siteConfig} />
     </>
   );
 }

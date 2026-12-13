@@ -10,12 +10,9 @@
       "primary": true
     },
     {
-      "label": "Get Pro",
-      "href": "/",
-      "primary": false,
-      "action": "checkout",
-      "product": "pro",
-      "provider": "stripe"
+      "label": "Compare plans",
+      "href": "#plans",
+      "primary": false
     }
   ],
   "sections": [
@@ -142,7 +139,7 @@
     {
       "id": "cta",
       "title": "Start with one group",
-      "body": "Create a group now — free, no card needed. Secure checkout with Stripe on paid plans, cancel anytime."
+      "body": "Create a group now — free, no card needed."
     }
   ],
   "faq": [

@@ -17,27 +17,27 @@
       "body": "One message per issue, with the details that make it answerable.",
       "items": [
         {
-          "title": "A result that looks wrong",
-          "body": "Tell us the group name, the input you gave and the result you expected, so the record can be checked."
+          "title": "A board that looks wrong",
+          "body": "Tell us the group name, the day that looks wrong and what you expected, so the record can be checked against your check-ins."
         },
         {
           "title": "A missing feature",
           "body": "Say what you tried to do and where you got stuck. Requests shape what gets built next."
         },
         {
-          "title": "Billing or a plan question",
-          "body": "Include the date and the amount of the charge. [The plans](/pricing/) state every price and limit."
+          "title": "Plans or billing",
+          "body": "Paid plans are not on sale yet — questions about [the plans](/pricing/) are still welcome. When checkout opens, include the date and the amount of any charge."
         },
         {
           "title": "Privacy or deletion",
-          "body": "Ask for your data or account to be deleted and say which email you sign in with."
+          "body": "Ask for your data to be deleted and include the claim code from My groups (or a group's join code), so your groups can be found without an email address."
         }
       ]
     },
     {
       "id": "limits",
       "title": "What we cannot help with",
-      "body": "We cannot referee disputes between group members beyond the tools on the site, and we cannot help with other habit apps or services. Anything about your own account, groups or data here, the form answers."
+      "body": "We cannot referee disputes between group members beyond the tools on the site, and we cannot help with other habit apps or services. Anything about your own groups, plans or data here, the form answers."
     }
   ],
   "schema": {

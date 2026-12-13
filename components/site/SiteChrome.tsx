@@ -1,19 +1,25 @@
-// The site's chrome: the header and footer every page renders, in the site's
-// own design. Words come from lib/ui-strings.ts by key; the links, the brand
-// logo and the footer groups come from lib/site-config (config.nav,
-// config.brandLogo, config.footerGroups), with aria-current marking the page
-// you are on. This version launches free first (done-criteria: no sign-in and
-// no checkout offered), so the header's right end is just the one header
-// action, which jumps to the tool.
+"use client";
 
+// The site's chrome: the header and footer every page renders, in the site's
+// own design. Words come from lib/ui-strings.ts by key. The links, the brand
+// logo and the footer groups arrive through the `config` prop each page passes
+// (config.nav, config.brandLogo, config.footerGroups) — this file never
+// imports lib/site-config at runtime, so the client bundle carries none of it.
+// aria-current marks the page you are on: usePathname by itself, or the
+// page's own currentPath where it knows better. This version launches free
+// first (done-criteria: no sign-in and no checkout offered), so the header's
+// right end is just the one header action, which jumps to the tool.
+
+import { usePathname } from "next/navigation";
 import { Header, Footer, Brand } from "@/components/Layout";
 import { STRINGS_EN, formatMessage } from "@/lib/ui-strings";
-import { siteConfig } from "@/lib/site-config";
+import type { SiteConfig } from "@/lib/site-config";
 
 const strings = STRINGS_EN;
-const config = siteConfig;
 
-export function SiteHeader({ path }: { path?: string }) {
+export function SiteHeader({ config, currentPath }: { config: SiteConfig; currentPath?: string }) {
+  const pathname = usePathname();
+  const path = currentPath ?? pathname;
   const links = (config.nav ?? []).map((item) => (
     <a key={item.href} href={item.href} aria-current={item.href === path ? "page" : undefined}>
       {item.label}
@@ -32,7 +38,7 @@ export function SiteHeader({ path }: { path?: string }) {
   );
 }
 
-export function SiteFooter() {
+export function SiteFooter({ config }: { config: SiteConfig }) {
   return (
     <Footer
       smallprint={

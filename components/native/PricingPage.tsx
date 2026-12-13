@@ -13,6 +13,7 @@
 
 import { Section, Faq, Plans, PlanCard, inline } from "@/components/Layout";
 import { SiteHeader, SiteFooter } from "@/components/site/SiteChrome";
+import { siteConfig } from "@/lib/site-config";
 import { STRINGS_EN } from "@/lib/ui-strings";
 import type { NativeRouteProps } from "./registry";
 
@@ -87,7 +88,7 @@ export default function PricingPage({ route, content }: NativeRouteProps) {
 
   return (
     <>
-      <SiteHeader path={route.path} />
+      <SiteHeader config={siteConfig} currentPath={route.path} />
       <main id="main">
         <section className="ss-lines pricing-hero" aria-labelledby="pricing-title">
           <div className="ss-hero-head">
@@ -204,7 +205,7 @@ export default function PricingPage({ route, content }: NativeRouteProps) {
 
         {copy.faq?.length ? <Section id="faq" title="Questions about billing"><Faq items={copy.faq} /></Section> : null}
       </main>
-      <SiteFooter />
+      <SiteFooter config={siteConfig} />
     </>
   );
 }

@@ -19,7 +19,7 @@
     {
       "id": "tool",
       "title": "Create a group habit challenge",
-      "body": "The first screen is the tool. A new group needs three things from you, and it hands back the invite link and join code your members use.",
+      "body": "The first screen is the tool. A new group needs three things from you, and it hands back the join code and invite link your members use — plus a day counter that starts at Day 1 the moment the cycle opens.",
       "items": [
         {
           "title": "A name",
@@ -27,11 +27,11 @@
         },
         {
           "title": "A cycle",
-          "body": "One round lasts a week, a month, a quarter or a year, so the challenge fits the habit."
+          "body": "Pick a week, a month, a quarter or a year for one round; the tool works out the end date from the length you choose."
         },
         {
           "title": "Rules, and optional hidden stakes",
-          "body": "Write your rules in plain words. You can also preset a reward or a forfeit that stays sealed from members until the cycle ends."
+          "body": "Write your rules in plain words. You can also preset a reward or a forfeit that stays sealed from every member — you included — until the cycle ends."
         }
       ]
     },
@@ -49,12 +49,12 @@
           "body": "Share the invite link or the join code. Members join in the browser on any phone or laptop, and joining costs nothing."
         },
         {
-          "title": "Check in daily",
-          "body": "Each member taps to check in on the habits they picked. Habit streaks fill the group board, so an accountability partner sees a missed day the same morning it happens."
+          "title": "Add plans, check in daily",
+          "body": "Each member writes their own plan entries — what they will do, with an optional hidden reward and forfeit on each — then taps to check in each day, a progress note included. Streaks and the day grid fill the group wall, so an accountability partner sees a missed day the same morning."
         },
         {
           "title": "Close the cycle",
-          "body": "When the cycle ends it archives itself into a read-only record with each member's completion rate and the hidden stakes revealed. Past cycles stay available, and the leader opens the next round with the same members."
+          "body": "When the round ends the leader archives it into a read-only record: each member's check-ins stay, every hidden reward and forfeit unlocks at once, and past rounds stay searchable by month and cycle type. The leader opens the next round with the same members."
         }
       ]
     },
@@ -79,7 +79,7 @@
     },
     {
       "question": "What happens when a cycle ends?",
-      "answer": "The cycle closes into a read-only archive with each member's completion rate, so past cycles stay comparable round over round. The leader archives the round and starts the next one with the same members. Anything look wrong in your group? [Write to us](/contact/)."
+      "answer": "The cycle closes into a read-only archive with each member's check-ins kept, and every hidden reward and forfeit unlocks at once — yours included, unless you chose to keep them personal. The leader archives the round and starts the next one with the same members. Anything look wrong in your group? [Write to us](/contact/)."
     }
   ],
   "schema": {
