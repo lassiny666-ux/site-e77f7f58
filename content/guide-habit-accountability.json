@@ -1,0 +1,160 @@
+{
+  "title": "Habit Accountability: How Group Tracking Keeps You Consistent",
+  "description": "Why habit accountability works, how a shared habit tracker keeps a group consistent, and how weekly cycles, hidden rewards and past-cycle archives make it stick.",
+  "h1": "Habit Accountability: How Group Tracking Keeps You Consistent",
+  "heroText": "A habit kept alone is a promise to yourself — easy to quietly break. A habit kept in a group is a promise other people can see. This guide shows why that difference keeps people consistent, and how to set up a group habit challenge with weekly cycles, hidden stakes and a record of every round.",
+  "ctas": [
+    {
+      "label": "Create a group challenge",
+      "href": "/",
+      "primary": true
+    }
+  ],
+  "sections": [
+    {
+      "id": "why-accountability-works",
+      "title": "Why accountability makes habits stick",
+      "body": "The hardest part of any habit isn't doing the thing — it's doing it on the days nobody would notice if you didn't. Accountability closes that gap. When your progress is visible to people who know you, skipping stops being a private decision and becomes a visible one, and that small social cost is often enough to tip the day in favor of showing up.",
+      "items": [
+        {
+          "title": "Being seen turns intention into commitment",
+          "body": "Telling yourself \"I'll read every night this week\" costs nothing to abandon. Saying the same thing to a group — and checking in where they can all see it — attaches your name to it. You're no longer tracking a habit; you're keeping your word."
+        },
+        {
+          "title": "A check-in everyone can view keeps the streak honest",
+          "body": "A private streak is easy to fudge and easier to quietly drop. A daily check-in the whole group can view makes the streak a shared fact, and the group's quiet expectation that it continues does the work that willpower alone doesn't."
+        },
+        {
+          "title": "Watching others keeps you in the game",
+          "body": "Accountability runs both ways. Seeing a groupmate check in on a day you'd rather skip pulls you along; your check-in does the same for them. The habit stops depending on any one person's motivation."
+        }
+      ]
+    },
+    {
+      "id": "how-shared-tracking-works",
+      "title": "How a shared habit tracker works for a group",
+      "body": "A shared tracker takes the same idea — everyone sees everyone — and removes the usual friction of running it by hand in a chat thread or a spreadsheet. Here's what the group actually works with.",
+      "items": [
+        {
+          "title": "One challenge, one shared board",
+          "body": "Every member of the group writes their own plan and checks in daily on a single shared grid. Everyone's plan and every check-in is visible to all members, so nobody has to ask \"did you do it today?\" — the board already answers."
+        },
+        {
+          "title": "Each member edits only their own content",
+          "body": "Visibility is open; control is not. You can read everyone's plan and progress, but you can only mark and edit your own check-ins. The group leader's role is limited to managing members and closing out cycles, not touching anyone's habit record."
+        },
+        {
+          "title": "No app install, one link for everyone",
+          "body": "The whole thing runs in the browser. The organizer sends a single invite link, each member opens it, joins and starts checking in — no downloads, no asking five friends to all install the same app."
+        }
+      ]
+    },
+    {
+      "id": "weekly-cycles",
+      "title": "Set up a group challenge with weekly cycles",
+      "body": "Structure is what separates a challenge that finishes from one that fizzles. Setting one up takes a few minutes, and the organizer does all of it before anyone checks in.",
+      "items": [
+        {
+          "title": "1. Pick the cycle length",
+          "body": "Choose how long the challenge runs: weekly, monthly, quarterly or annual. Weekly cycles are the usual starting point — long enough for a habit to take hold, short enough that the finish line stays in sight."
+        },
+        {
+          "title": "2. Set the rules and the stakes",
+          "body": "Each member states the habit and what counts as a check-in. If the group wants rewards or penalties, they're agreed here, before the cycle starts — everyone knows the terms from day one."
+        },
+        {
+          "title": "3. Share the invite link",
+          "body": "Send one link to the group. Members open it, join and can make their first daily check-in immediately. If something goes wrong with a payment on the organizer's side, the [refund and cancellation policy](/refund/) covers how that is handled."
+        }
+      ]
+    },
+    {
+      "id": "hidden-rewards",
+      "title": "Rewards and penalties kept hidden until the cycle ends",
+      "body": "Stakes give a challenge weight, and sealed stakes give it suspense. The group agrees the rewards and penalties in advance, then nobody sees the outcome until the cycle closes.",
+      "items": [
+        {
+          "title": "Agreed before, sealed during",
+          "body": "Everyone commits to the terms while the stakes are still neutral — before anyone knows whether they'll be paying out or collecting. Once the cycle starts, the stakes stay sealed while the group tracks."
+        },
+        {
+          "title": "Automatic reveal at the close",
+          "body": "When the cycle ends, the stakes unlock on their own. Nobody has to remember to settle up or referee a dispute about what was promised — the reveal happens with the results, and the group sees both together."
+        }
+      ]
+    },
+    {
+      "id": "archive-past-cycles",
+      "title": "Archive and review past cycles together",
+      "body": "A finished challenge shouldn't vanish. Each cycle that closes becomes a read-only archive the whole group can look back at.",
+      "items": [
+        {
+          "title": "A shared record, not a scoreboard argument",
+          "body": "The archive keeps completion rates and results for the finished cycle, locked from edits. When memories differ about who checked in when, the record settles it."
+        },
+        {
+          "title": "Start the next round on what you learned",
+          "body": "Looking back at past cycles shows the group where streaks broke and who held longest. That shared record is the natural starting point for the next round — same group, adjusted rules, one click to begin again."
+        }
+      ]
+    },
+    {
+      "id": "examples",
+      "title": "Accountability in practice",
+      "body": "The same mechanics fit very different groups. These are the setups we see most often.",
+      "items": [
+        {
+          "title": "A study group on a weekly challenge",
+          "body": "A class or study community runs a weekly reading or problem-set cycle. Everyone's plan and check-in grid sits on one board, so a member falling behind is visible early — and can be pulled along before the week is lost."
+        },
+        {
+          "title": "A friend group with an accountability partner",
+          "body": "Friends pair up or run as one group on a fitness or writing habit. Each person knows at least one other is watching their grid, which is often exactly the nudge a solo streak needs."
+        },
+        {
+          "title": "A small team keeping each other honest",
+          "body": "A small team runs a shared challenge — a daily standup habit, a focus block, a learning goal. Progress is seen by the whole group, which keeps the commitment social without turning it into a performance review."
+        }
+      ]
+    },
+    {
+      "id": "cta",
+      "title": "Try it with your group",
+      "body": "You've seen how it works — now set the cycle, agree the stakes and send the link. [Create a group challenge](/) and let the first check-in do the persuading."
+    }
+  ],
+  "faq": [
+    {
+      "question": "What is habit accountability, in one sentence?",
+      "answer": "It's the practice of making your habit visible to other people who expect you to keep it, so that showing up stops being a private choice and becomes a social commitment."
+    },
+    {
+      "question": "How big should a group be?",
+      "answer": "Small enough that everyone actually reads the board — a handful of people up to around eight works best. Beyond that, the board stays useful but the personal pull of being seen weakens."
+    },
+    {
+      "question": "Do members need an account to join?",
+      "answer": "They join through the invite link the organizer shares and set up a lightweight account in the browser — there's nothing to install, and members never pay."
+    },
+    {
+      "question": "What happens to our data between cycles?",
+      "answer": "When a cycle closes, it's archived read-only with completion rates and results, so nothing is lost between rounds — the next cycle starts fresh, with the past ones kept as a record."
+    },
+    {
+      "question": "Who can see our check-ins?",
+      "answer": "Only members of your group. Check-ins, plans and progress are visible inside the group and to no one outside it, and each member can edit only their own entries."
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@type": "Article",
+    "name": "Habit Accountability: How Group Tracking Keeps You Consistent",
+    "datePublished": "2026-12-13",
+    "dateModified": "2026-12-13",
+    "isPartOf": {
+      "@type": "WebSite",
+      "name": "Group Habit Tracker",
+      "url": "https://site.example/"
+    }
+  }
+}

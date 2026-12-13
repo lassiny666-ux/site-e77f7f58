@@ -224,6 +224,17 @@
       "verdict": "not_applicable",
       "publicExposure": true,
       "lastModified": "2026-12-13"
+    },
+    {
+      "path": "/guide/habit-accountability/",
+      "contentKey": "guide-habit-accountability",
+      "role": "guide",
+      "title": "Habit Accountability: How Group Tracking Keeps You Consistent",
+      "description": "Why habit accountability works, how a shared habit tracker keeps a group consistent, and how weekly cycles, hidden rewards and past-cycle archives make it stick.",
+      "index": true,
+      "navLabel": "Habit accountability",
+      "lastModified": "2026-12-13",
+      "canonical": "/guide/habit-accountability/"
     }
   ],
   "nav": [
@@ -238,6 +249,10 @@
     {
       "label": "Pricing",
       "href": "/pricing/"
+    },
+    {
+      "label": "Habit accountability",
+      "href": "/guide/habit-accountability/"
     }
   ],
   "navGroups": [],
@@ -1053,6 +1068,10 @@
         {
           "label": "Contact",
           "href": "/contact/"
+        },
+        {
+          "label": "Habit accountability",
+          "href": "/guide/habit-accountability/"
         }
       ]
     },
