@@ -92,7 +92,7 @@ export default function PricingPage({ route, content }: NativeRouteProps) {
   const proYearlyFeatures = [
     "Everything in Pro: same groups, members and cycles",
     "One payment covers 12 months",
-    "The $1 first-month offer applies to monthly billing only",
+    "The first-month offer applies to monthly billing only",
   ];
   const teamYearlyFeatures = [
     "Everything in Team: same groups, members and reports",
