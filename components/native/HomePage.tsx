@@ -86,7 +86,7 @@ export default function HomePage({ route, content }: NativeRouteProps) {
           );
         })}
         {home.lastUpdated ? (
-          <div className="ss-container">
+          <div className="ss-lines">
             <p className="ght-updated">
               Last updated: <time dateTime={home.lastUpdated}>{formatUpdated(home.lastUpdated)}</time>
             </p>

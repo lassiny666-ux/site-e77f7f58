@@ -12,122 +12,122 @@
   ],
   "sections": [
     {
-      "id": "why-a-group-works",
-      "title": "Why a group works when willpower doesn't",
-      "body": "Solo commitment has a weak point: the days nobody would notice if you didn't show up. A group challenge removes that blind spot. Your plan and your streak sit on a board the whole group can read, so the decision to skip stops being private. That's the whole engine of a group habit challenge — and it works best when the setup makes visibility automatic rather than something the group has to police. If you want the deeper reasoning first, our guide to [habit accountability](/guide/habit-accountability/) covers why group tracking keeps people consistent; this page is the how. If you're asking how to start a group habit challenge, it is mostly sequencing: fix the habit and cycle length first, write the rules second, seal the stakes third — each step below assumes the ones before it, which is what keeps a round from unravelling in week two."
+      "id": "why-group-challenge",
+      "title": "Why a group challenge beats checking in alone",
+      "body": "Checking in alone depends on the days nobody would notice. A group challenge makes the noticing automatic: one shared board, everyone's plans and check-ins visible to everyone in the group. Learning how to start a group habit challenge is mostly sequencing — the five steps below run in order, and each one assumes the ones before it. They map one to one onto what the homepage tracker does: create the group, write the plans, seal the stakes, check in daily, archive the round."
     },
     {
-      "id": "step-1-habit-and-cycle",
-      "title": "Step 1: Pick one habit and one cycle length",
-      "body": "A challenge needs a clear finish line, or it drifts until people quietly stop. So the first decision is two things only: what the habit is, and how long the round runs.",
+      "id": "step-1-group-and-cycle",
+      "title": "Step 1: Set the group and the cycle (week, month, quarter or year)",
+      "body": "A challenge needs a name and a finish line before anything else, or it drifts until people quietly stop.",
       "items": [
         {
-          "title": "One habit, broadly framed",
-          "body": "Keep the challenge to a single habit — a daily walk, twenty pages of reading, a language lesson. Members can tailor their own version in their plans, but one shared theme keeps the group's attention in one place."
+          "title": "One habit, one name",
+          "body": "Keep the challenge to a single shared habit — a daily walk, twenty pages of reading, a language lesson. Name the group whatever your people will recognise: \"Morning run club\", \"No-phone dinners\"."
         },
         {
           "title": "One cycle length",
-          "body": "Choose weekly, monthly, quarterly or annual. Weekly is the usual first round — short enough that the finish line stays in sight, long enough for the habit to take hold. You can always run a longer cycle next; you can't rescue a round that's too long to finish."
+          "body": "The tracker takes a week, a month, a quarter or a year for one round and works out the end date from the length you choose. Run a weekly cycle first — short enough that the finish line stays in sight; you can always lengthen the next round, never rescue one too long to finish."
+        },
+        {
+          "title": "A start date this week",
+          "body": "Fix the start date in your group chat and begin within a few days. Groups that settle a date and open the cycle inside the week keep their founding members. The four cycle lengths, side by side:"
         }
-      ]
+      ],
+      "table": {
+        "head": ["Cycle", "Best for", "What the tool works out"],
+        "rows": [
+          ["Week", "A first round — the finish line stays in sight", "The end date, and the Day 1 counter that opens with the cycle"],
+          ["Month", "The usual habit round, once a weekly one has held", "The end date from the length you choose"],
+          ["Quarter", "Slower skills: a language, strength, study", "The end date across the quarter"],
+          ["Year", "An annual challenge with committed members", "The end date for the full year"]
+        ]
+      }
     },
     {
-      "id": "step-2-visible-rules",
-      "title": "Step 2: Write rules every member can see",
-      "body": "Ambiguity is where challenges die — someone checks in early, someone counts a half-done task, and the group argues instead of tracking. Before anyone checks in, put the rules where the whole group can read them, and keep them there for the whole round.",
+      "id": "step-2-plans-and-goals",
+      "title": "Step 2: Each member writes their own plan and check-in goal",
+      "body": "Send the invite link or join code the tool hands back; joining runs in the browser, nothing to install. Then everyone writes down what they are actually committing to.",
       "items": [
         {
-          "title": "What counts as a check-in",
-          "body": "Define it concretely: \"walked 20 minutes\" beats \"moved my body.\" Each member writes their own plan, so everyone's personal standard is stated up front — and every member's plan stays visible to the whole group, so nobody's bar is hidden."
+          "title": "Every member writes their own entries",
+          "body": "The challenge shares one theme, but each person's plan states what they will do and what counts as done — \"walked 20 minutes\" beats \"moved my body\". Every plan is visible to the whole group, so nobody's bar is hidden."
         },
         {
-          "title": "When a check-in is due",
-          "body": "Fix the deadline — end of day is the common choice — and say what happens on a missed day. Whether a miss breaks the streak or costs a forfeit, deciding now is what makes it a rule instead of a negotiation later."
-        },
-        {
-          "title": "Who can touch what",
-          "body": "Visibility is open, control is not: each member can only mark and edit their own check-ins. The group leader's job is limited to managing members and closing out cycles — nobody else's record is theirs to touch."
+          "title": "As many entries as the habit needs",
+          "body": "Members add as many plan entries as they like — most carry one to five — and each person edits only their own."
         }
       ]
     },
     {
       "id": "step-3-hidden-stakes",
-      "title": "Step 3: Set personal stakes, hidden until the cycle ends",
-      "body": "Stakes give the round weight — a reward you're working toward, or a penalty you'd rather avoid. The mechanic that makes them work is sealing them: each member writes their own stakes privately, and nobody sees anyone's until the cycle closes. One common mistake in how to start a group habit challenge is collecting stakes too loudly: announce the mechanic once, keep the amounts sealed, and let the end-of-cycle reveal do the talking.",
+      "title": "Step 3: Write rewards and forfeits before the round opens; they unlock automatically at cycle end",
+      "body": "Before the cycle starts, each member can preset a reward and a forfeit on each plan entry. Sealed stakes turn a to-do list into a real commitment — in research terms a [commitment device](https://en.wikipedia.org/wiki/Commitment_device): terms locked before anyone knows whether they will pay or collect. They stay hidden from every member — you included — until the cycle ends, when they unlock automatically next to the results.",
       "items": [
         {
-          "title": "Why hidden beats announced",
-          "body": "Announced stakes become performance; hidden stakes stay personal. Because the reveal only happens when the archive opens, there's no mid-cycle posturing and no renegotiating — the terms were locked before anyone knew whether they'd be paying or collecting."
+          "title": "Sealed, not announced",
+          "body": "Because the amounts stay sealed, there is no mid-cycle posturing and no renegotiating — the terms were locked before anyone knew whether they would pay or collect."
         },
         {
-          "title": "The reveal does the settling",
-          "body": "When the cycle ends, the stakes unlock on their own, together with each member's results. Nobody has to remember to settle up, and nobody referees a dispute about what was promised — it's all in the record."
+          "title": "Proportionate, not punitive",
+          "body": "A forfeit worth a shared dinner motivates; one that humiliates makes people quietly quit. Keep the sizes playful and the terms exact."
         }
       ]
     },
     {
       "id": "step-4-check-ins",
-      "title": "Step 4: Run check-ins the group actually keeps",
-      "body": "The habit of checking in is itself a habit, and it survives on low friction. Everything happens on one shared grid: every member's plan, streaks and completions visible to all, each person marking only their own.",
+      "title": "Step 4: Start checking in — progress visible to the whole group",
+      "body": "The cycle opens with a day counter — Day 1 the moment it starts — and from then on the progress board answers the only question a group challenge lives on.",
       "items": [
         {
-          "title": "One grid, no asking",
-          "body": "When someone asks \"did you do it today?\", the board already answers. Everyone sees all members' streaks and completions at a glance, so keeping up is a matter of not being the blank row."
+          "title": "One tap, one note",
+          "body": "Each member taps to check in daily and adds a progress note. Streaks grow, the day grid fills, and a missed day is visible to everyone the same morning — which is exactly when a nudge still works."
         },
         {
-          "title": "Honesty by structure",
-          "body": "Because every check-in is visible and editable only by its owner, the record is trustworthy without anyone playing enforcer. Honesty isn't policed in this setup — it's structural."
+          "title": "Only you mark your row",
+          "body": "Everyone sees all plans and progress; each member marks only their own check-ins, and the leader manages members and closes cycles without touching anyone's record. Honesty here is structural, not policed."
         }
       ]
     },
     {
-      "id": "step-5-archive-and-restart",
-      "title": "Step 5: End the round, unlock and archive",
-      "body": "A finished challenge shouldn't vanish into the chat scroll. When the cycle closes, it becomes a read-only archive the whole group can revisit. Deciding how to start a group habit challenge is also deciding how it ends: name the archive ritual up front, so the reveal becomes something the group looks forward to rather than an awkward accounting.",
+      "id": "step-5-archive",
+      "title": "Step 5: Archive at cycle end and revisit everyone's records",
+      "body": "When the cycle closes, the leader archives the round — read-only from then on, no more check-ins or edits — and every sealed reward and forfeit unlocks at once.",
       "items": [
         {
-          "title": "What the archive holds",
-          "body": "Each member's completion rate and their revealed stakes, locked from edits. When memories differ about who held the longest streak, the record settles it."
+          "title": "What the archive keeps",
+          "body": "Each member's plans, check-in record and revealed stakes, kept permanently and filterable by month and cycle type — week, month, quarter or year — so any past round can be opened again."
         },
         {
-          "title": "Start the next round on what you learned",
-          "body": "Past cycles stay revisitable, so the group can see where streaks broke before starting again. Same people, adjusted rules or a new cycle length — and the next round begins with the record, not from zero."
+          "title": "Start the next round from the record",
+          "body": "Look back at where the streaks broke, adjust the rules, and open the next cycle with the same members — from evidence, not from zero."
+        },
+        {
+          "title": "Run the next round on the tracker",
+          "body": "All five steps run on the [homepage tracker](/): create the group, pick the cycle, share one link, and the board takes it from there. Want the why before the how? The [habit accountability](/guide/habit-accountability/) guide covers it."
         }
       ]
     },
     {
-      "id": "challenge-ideas",
-      "title": "Monthly habit challenge ideas, cycle by cycle",
-      "body": "The same mechanics fit different rhythms and group sizes. Match the cycle to the habit and to how many people you're bringing along.",
-      "items": [
-        {
-          "title": "Weekly challenges",
-          "body": "Best for trial habits and small groups of two or three. Try a weekly stretching, journaling or screen-time round; the short loop makes it easy to adjust the rules between rounds."
-        },
-        {
-          "title": "Monthly challenges",
-          "body": "The classic format for friend groups of four to eight. A 30-day movement, hydration or reading challenge gives habits time to take root while the finish line stays close enough to feel."
-        },
-        {
-          "title": "Quarterly and annual challenges",
-          "body": "For longer arcs — a study group working through a course, a small team building a learning habit, a writing group finishing a manuscript. Longer cycles suit groups with an existing routine and a goal that genuinely takes months."
-        }
-      ]
-    },
-    {
-      "id": "start-your-challenge",
-      "title": "Start your challenge now",
-      "body": "You have the steps — now run them. [Create a group on the homepage](/), choose a week, month, quarter or year as your cycle, and share the invite link: members join in the browser and check in right away, with no app to install for anyone. One last tip on how to start a group habit challenge well: settle on a start date within the week — groups that fix a date in the chat and begin inside a few days keep their founding members."
+      "id": "member-drops-out",
+      "title": "What if a member drops out mid-cycle",
+      "body": "The leader manages membership, so removing a member is a leader action rather than a group debate. Their check-ins up to that point stay in the record and in the archive; the round continues for everyone else. Anyone who rejoins later comes back through the same invite link and starts writing plans again."
     }
   ],
+  "faqTitle": "Frequently asked questions",
   "faq": [
     {
       "question": "Does everyone in the group have to commit to the same habit?",
       "answer": "No. The challenge shares one theme and one cycle, but each member writes their own plan with their own standard — and every member's plan is visible to the whole group, so the group sees both the shared goal and each person's version of it."
     },
     {
-      "question": "What happens if a member drops out mid-cycle?",
-      "answer": "The group leader manages membership, so removing a member is a leader action rather than a group discussion. Their check-ins up to that point stay in the record, and the round continues for everyone else."
+      "question": "How long should the first challenge run?",
+      "answer": "One week. A weekly cycle proves the routine on a small round; groups that finish one usually run a month next, and a quarter or year once the routine holds."
+    },
+    {
+      "question": "What does joining cost?",
+      "answer": "Members join through your invite link and check in for free — everything runs in the browser, nothing to install for anyone."
     }
-  ]
+  ],
+  "dateModified": "2026-12-15"
 }

@@ -9,17 +9,21 @@ import { Section, Faq, Closing, inline } from "@/components/Layout";
 import { STRINGS_EN } from "@/lib/ui-strings";
 
 export type LegalItem = { title?: string; body?: string };
+export type LegalTable = { head: string[]; rows: string[][] };
 export type LegalSection = {
   id?: string;
   title?: string;
   body?: string;
   items?: LegalItem[];
+  /** A small comparison table the section's prose refers to, rendered in the site's table class. */
+  table?: LegalTable;
 };
 export type LegalContent = {
   h1?: string;
   heroText?: string;
   ctas?: Array<{ label: string; href: string; primary?: boolean }>;
   sections?: LegalSection[];
+  faqTitle?: string;
   faq?: Array<{ question: string; answer: string }>;
   schema?: Record<string, unknown>;
 };
