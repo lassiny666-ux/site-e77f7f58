@@ -2,7 +2,7 @@
   "title": "Habit Accountability: How Group Tracking Keeps You Consistent",
   "description": "Why habit accountability works, how a shared habit tracker keeps a group consistent, and how weekly cycles, hidden rewards and past-cycle archives make it stick.",
   "h1": "Habit Accountability: How Group Tracking Keeps You Consistent",
-  "heroText": "A habit kept alone is a promise to yourself — easy to quietly break. A habit kept in a group is a promise other people can see. This guide shows why that difference keeps people consistent, and how to set up a group habit challenge with weekly cycles, hidden stakes and a record of every round. For the full step-by-step setup walkthrough, see [How to Start a Group Habit Challenge With Friends](/guide/start-a-group-habit-challenge/).",
+  "heroText": "A habit kept alone is a promise to yourself — easy to quietly break. A habit kept in a group is a promise other people can see. This guide shows why that difference keeps people consistent, and how to set up a group habit challenge with weekly cycles, hidden stakes and a record of every round. Call it habit accountability in one line: the habit stays yours, but the proof that you kept it is shared. For the full step-by-step setup walkthrough, see [How to Start a Group Habit Challenge With Friends](/guide/start-a-group-habit-challenge/).",
   "ctas": [
     {
       "label": "Create a group challenge",
@@ -14,13 +14,14 @@
     {
       "id": "why-accountability-works",
       "title": "Why accountability makes habits stick",
-      "body": "The hardest part of any habit isn't doing the thing — it's doing it on the days nobody would notice if you didn't. Accountability closes that gap. When your progress is visible to people who know you, skipping stops being a private decision and becomes a visible one, and that small social cost is often enough to tip the day in favor of showing up.",
+      "body": "The hardest part of any habit isn't doing the thing — it's doing it on the days nobody would notice if you didn't. Accountability closes that gap. When your progress is visible to people who know you, skipping stops being a private decision and becomes a visible one, and that small social cost is often enough to tip the day in favor of showing up — habit accountability is that arrangement made deliberate: you agree in advance what counts as showing up, who can see it and what a miss costs, so the pull works on the days motivation doesn't.",
       "items": [
         {
           "title": "Set a check-in ritual that survives busy days",
           "body": "Pick one fixed time each day and tie it to something you already do — right after breakfast, before the commute home, just before lights out — so checking in becomes a reflex instead of a decision. Keep the entry to two lines: what you did, one note on how it went. And decide your miss script in advance: when a day gets away from you, log one honest line (\"missed Tuesday — travel day, back tomorrow\") instead of going silent. A miss written down takes the same thirty seconds as a normal check-in and keeps the habit alive; two unlogged misses in a row is what actually ends it."
         },
         {
+          "id": "hidden-rewards",
           "title": "Calibrate hidden stakes so they motivate without shaming",
           "body": "Write every reward and forfeit before Day 1, while the outcome is still unknown, and keep the size proportionate: a forfeit you could pay without resentment (the price of a shared dinner, not a month's rent) motivates; one that humiliates makes people quietly quit instead. Leave each entry sealed until the round ends — no peeking, no renegotiating mid-cycle — and agree as a group up front on one end-of-round reveal where everyone unlocks together. Terms fixed in advance and revealed together are what keep stakes playful rather than punitive."
         },
@@ -33,7 +34,7 @@
     {
       "id": "how-shared-tracking-works",
       "title": "How a shared habit tracker works for a group",
-      "body": "A shared tracker takes the same idea — everyone sees everyone — and removes the usual friction of running it by hand in a chat thread or a spreadsheet. Here's what the group actually works with.",
+      "body": "A shared tracker takes the same idea — everyone sees everyone — and removes the usual friction of running it by hand in a chat thread or a spreadsheet. Here's what the group actually works with. In practice, habit accountability runs on three surfaces — the plan each member writes, the daily check-in they mark, and the archive the round leaves behind; drop any one of them and the group drifts back to nagging in a chat thread.",
       "items": [
         {
           "title": "One challenge, one shared board",
@@ -52,9 +53,10 @@
     {
       "id": "examples",
       "title": "Accountability in practice",
-      "body": "The same mechanics fit very different groups. These are the setups we see most often.",
+      "body": "The same mechanics fit very different groups. These are the setups we see most often. The mechanics of habit accountability are identical across them; what changes is the cadence — a weekly cycle gives a study group four reset points a month, while a quarter-long round suits a team building a slow skill.",
       "items": [
         {
+          "id": "weekly-cycles",
           "title": "A study group on a weekly challenge",
           "body": "A class or study community runs a weekly reading or problem-set cycle. Everyone's plan and check-in grid sits on one board, so a member falling behind is visible early — and can be pulled along before the week is lost."
         },
@@ -71,7 +73,7 @@
     {
       "id": "keeping-momentum",
       "title": "Keeping the accountability alive mid-cycle",
-      "body": "The first days of a challenge run on novelty; the middle of the cycle is where groups are won or lost. Four habits keep the board useful between the launch and the close.",
+      "body": "The first days of a challenge run on novelty; the middle of the cycle is where groups are won or lost. Four habits keep the board useful between the launch and the close. This is also where habit accountability earns its keep: a quiet row is noticed within days rather than at the close, which is exactly the window where a nudge still works.",
       "items": [
         {
           "title": "Use the day counter as a built-in mid-cycle checkpoint",
@@ -86,6 +88,7 @@
           "body": "Resist the catch-all group. Workout buddies and a study group read the board for different reasons, and mixing them means a check-in means little to half the members. One small group per circle keeps every check-in visible to people who actually care about that habit."
         },
         {
+          "id": "archive-past-cycles",
           "title": "Hold a short end-of-cycle review in the archive",
           "body": "When a cycle closes, spend ten minutes in its archive together: who held longest, where the streaks broke, which rule nobody needed. Carry the conclusion into the next round's rules before the group starts it — that review is what makes the second cycle better than the first."
         }
