@@ -85,6 +85,18 @@ export default function PricingPage({ route, content }: NativeRouteProps) {
     "Per-member stats report export",
     "Leader console for member management",
   ];
+  // The annual cards restate nothing the monthly cards already say: they carry
+  // their own billing facts instead.
+  const proYearlyFeatures = [
+    "Everything in Pro: same groups, members and cycles",
+    "One payment of $70 covers 12 months",
+    "Save $14 against paying $7 month by month",
+  ];
+  const teamYearlyFeatures = [
+    "Everything in Team: same groups, members and reports",
+    "One payment of $190 covers 12 months",
+    "Save $38 against paying $19 month by month",
+  ];
 
   return (
     <>
@@ -147,7 +159,7 @@ export default function PricingPage({ route, content }: NativeRouteProps) {
               price="$5.83"
               period="/mo"
               terms="Billed $70 yearly — save 17% vs monthly"
-              features={proFeatures}
+              features={proYearlyFeatures}
             />
             <PlanCard
               name="Team yearly"
@@ -155,7 +167,7 @@ export default function PricingPage({ route, content }: NativeRouteProps) {
               price="$15.83"
               period="/mo"
               terms="Billed $190 yearly — save 17% vs monthly"
-              features={teamFeatures}
+              features={teamYearlyFeatures}
             />
           </Plans>
         </Section>

@@ -344,6 +344,12 @@ input[type="checkbox"], input[type="radio"] { accent-color: var(--accent); width
 /* ── Home tool: create-group-challenge ─────────────────────────────────── */
 .ght-root { display: grid; gap: 0.5rem; }
 .ght-form { display: grid; gap: 0.4rem; }
+/* Desktop: the whole loop — inputs left, result with its controls right —
+   shares one screen instead of the result landing below the fold. */
+@media (min-width: 64rem) {
+  .ght-root { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); align-items: start; }
+  .ght-output { margin-top: 0; }
+}
 .capability-actions { margin-top: 0.9rem; }
 .ght-create { width: 100%; min-height: 52px; font-size: var(--step-1); }
 .ght-hint { margin: 0.15rem 0 0; font-size: var(--step--1); color: var(--text-muted); }
@@ -390,6 +396,19 @@ input[type="checkbox"], input[type="radio"] { accent-color: var(--accent); width
 }
 .ght-smallprint { margin: 0.7rem 0 0; font-size: var(--step--1); color: var(--text-muted); }
 .ght-status { min-height: 1.2em; margin: 0.4rem 0 0; font-size: var(--step--1); color: var(--text-muted); }
+
+/* ── Pricing hero: one group of buttons, one height ────────────────────── */
+.pricing-hero-ctas { display: flex; gap: var(--space-s); flex-wrap: wrap; align-items: center; }
+.pricing-hero-ctas .ss-primary,
+.pricing-hero-ctas .ss-secondary {
+  min-height: 48px;
+  padding: 0.6rem 1.2rem;
+  font-size: var(--step-0);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  text-decoration: none;
+}
 
 /* ── Legal document pages: plain reading in the site's system ──────────── */
 .ght-doc-head { padding-top: 2.4rem; max-width: 78ch; }
