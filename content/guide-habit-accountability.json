@@ -2,7 +2,7 @@
   "title": "Habit Accountability: How Group Tracking Keeps You Consistent",
   "description": "Why habit accountability works, how a shared habit tracker keeps a group consistent, and how weekly cycles, hidden rewards and past-cycle archives make it stick.",
   "h1": "Habit Accountability: How Group Tracking Keeps You Consistent",
-  "heroText": "A habit kept alone is a promise to yourself — easy to quietly break. A habit kept in a group is a promise other people can see. This guide shows why that difference keeps people consistent, and how to set up a group habit challenge with weekly cycles, hidden stakes and a record of every round.",
+  "heroText": "A habit kept alone is a promise to yourself — easy to quietly break. A habit kept in a group is a promise other people can see. This guide shows why that difference keeps people consistent, and how to set up a group habit challenge with weekly cycles, hidden stakes and a record of every round. For the full step-by-step setup walkthrough, see [How to Start a Group Habit Challenge With Friends](/guide/start-a-group-habit-challenge/).",
   "ctas": [
     {
       "label": "Create a group challenge",
@@ -50,55 +50,6 @@
       ]
     },
     {
-      "id": "weekly-cycles",
-      "title": "Set up a group challenge with weekly cycles",
-      "body": "Structure is what separates a challenge that finishes from one that fizzles. Setting one up takes a few minutes, and the organizer does all of it before anyone checks in. For the full step-by-step walkthrough with friends, follow [How to Start a Group Habit Challenge With Friends](/guide/start-a-group-habit-challenge/).",
-      "items": [
-        {
-          "title": "1. Pick the cycle length",
-          "body": "Choose how long the challenge runs: weekly, monthly, quarterly or annual. Weekly cycles are the usual starting point — long enough for a habit to take hold, short enough that the finish line stays in sight."
-        },
-        {
-          "title": "2. Set the rules and the stakes",
-          "body": "Each member states the habit and what counts as a check-in. If the group wants rewards or penalties, they're agreed here, before the cycle starts — everyone knows the terms from day one."
-        },
-        {
-          "title": "3. Share the invite link",
-          "body": "Send one link to the group. Members open it, join and can make their first daily check-in immediately. If something goes wrong with a payment on the organizer's side, the [refund and cancellation policy](/refund/) covers how that is handled."
-        }
-      ]
-    },
-    {
-      "id": "hidden-rewards",
-      "title": "Rewards and penalties kept hidden until the cycle ends",
-      "body": "Stakes give a challenge weight, and sealed stakes give it suspense. The group agrees the rewards and penalties in advance, then nobody sees the outcome until the cycle closes.",
-      "items": [
-        {
-          "title": "Agreed before, sealed during",
-          "body": "Everyone commits to the terms while the stakes are still neutral — before anyone knows whether they'll be paying out or collecting. Once the cycle starts, the stakes stay sealed while the group tracks."
-        },
-        {
-          "title": "Automatic reveal at the close",
-          "body": "When the cycle ends, the stakes unlock on their own. Nobody has to remember to settle up or referee a dispute about what was promised — the reveal happens with the results, and the group sees both together."
-        }
-      ]
-    },
-    {
-      "id": "archive-past-cycles",
-      "title": "Archive and review past cycles together",
-      "body": "A finished challenge shouldn't vanish. Each cycle that closes becomes a read-only archive the whole group can look back at.",
-      "items": [
-        {
-          "title": "A shared record, not a scoreboard argument",
-          "body": "The archive keeps completion rates and results for the finished cycle, locked from edits. When memories differ about who checked in when, the record settles it."
-        },
-        {
-          "title": "Start the next round on what you learned",
-          "body": "Looking back at past cycles shows the group where streaks broke and who held longest. That shared record is the natural starting point for the next round — same group, adjusted rules, one click to begin again."
-        }
-      ]
-    },
-    {
       "id": "examples",
       "title": "Accountability in practice",
       "body": "The same mechanics fit very different groups. These are the setups we see most often.",
@@ -114,6 +65,29 @@
         {
           "title": "A small team keeping each other honest",
           "body": "A small team runs a shared challenge — a daily standup habit, a focus block, a learning goal. Progress is seen by the whole group, which keeps the commitment social without turning it into a performance review."
+        }
+      ]
+    },
+    {
+      "id": "keeping-momentum",
+      "title": "Keeping the accountability alive mid-cycle",
+      "body": "The first days of a challenge run on novelty; the middle of the cycle is where groups are won or lost. Four habits keep the board useful between the launch and the close.",
+      "items": [
+        {
+          "title": "Use the day counter as a built-in mid-cycle checkpoint",
+          "body": "The board shows which day of the cycle you're on — Day 9 of 28, say. Treat the halfway mark as a checkpoint: the group looks at who has checked in most days, and anyone who has gone quiet gets a nudge that week rather than a surprise at the close."
+        },
+        {
+          "title": "Decide in advance what a missed day costs",
+          "body": "Agree before the cycle starts whether a missed day simply breaks that member's streak or counts against their forfeit. Settling it on day one means a missed day is a rule being applied, never a negotiation in the group chat on day twelve."
+        },
+        {
+          "title": "Run separate groups for separate circles",
+          "body": "Resist the catch-all group. Workout buddies and a study group read the board for different reasons, and mixing them means a check-in means little to half the members. One small group per circle keeps every check-in visible to people who actually care about that habit."
+        },
+        {
+          "title": "Hold a short end-of-cycle review in the archive",
+          "body": "When a cycle closes, spend ten minutes in its archive together: who held longest, where the streaks broke, which rule nobody needed. Carry the conclusion into the next round's rules before the group starts it — that review is what makes the second cycle better than the first."
         }
       ]
     },
@@ -150,7 +124,7 @@
     "@type": "Article",
     "name": "Habit Accountability: How Group Tracking Keeps You Consistent",
     "datePublished": "2026-12-13",
-    "dateModified": "2026-12-13",
+    "dateModified": "2026-12-15",
     "isPartOf": {
       "@type": "WebSite",
       "name": "Group Habit Tracker",
