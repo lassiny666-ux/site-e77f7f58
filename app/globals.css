@@ -417,13 +417,13 @@ input[type="checkbox"], input[type="radio"] { accent-color: var(--accent); width
 .ght-doc-ctas { display: flex; gap: 1.1rem; flex-wrap: wrap; margin: 1rem 0 0; }
 .ght-doc-list { margin: 0.7rem 0 0; padding: 0; list-style: none; display: grid; gap: 0.55rem; }
 .ght-doc-list li {
-  display: grid;
-  gap: 0.15rem;
   padding: 0.65rem 0.8rem;
   background: var(--surface-alt);
   border-radius: var(--radius);
 }
-.ght-doc-list strong { font-weight: 600; }
+/* Title and body run as one paragraph (uniform line boxes) so the reading
+   rhythm stays tight; a word-space gap separates the bold lead-in. */
+.ght-doc-list strong { font-weight: 600; margin-right: 0.3em; }
 .ght-doc-list span { color: var(--text-muted); }
 
 /* The closing band's action, wherever a page ends back at the tool */
