@@ -35,7 +35,7 @@ export default function ContactPage({ route, content }: NativeRouteProps) {
       <main id="main">
         <section className="ss-lines contact-hero" aria-labelledby="contact-title">
           <div className="ss-hero-head">
-            <h1 id="contact-title">{copy.h1 ?? "Contact"}</h1>
+            <h1 id="contact-title" className="text-display">{copy.h1 ?? "Contact"}</h1>
           </div>
           {copy.heroText ? <p className="contact-lede">{copy.heroText}</p> : null}
           <div className="contact-hero-ctas">
