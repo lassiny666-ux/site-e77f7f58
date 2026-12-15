@@ -1,7 +1,7 @@
 // The home page: the create-group tool first — one compact H1 line and the
 // tool, nothing above it — then the approved sections in the copy's order:
-// what the tool takes, how a cycle runs (beside a month of the check-in wall
-// drawn in code), the questions, and one closing action back to the tool.
+// what the tool takes, how a cycle runs (beside a month of the check-in
+// wall image), the questions, and one closing action back to the tool.
 
 import { HeroTool, Section, Points, Faq, Closing, inline } from "@/components/Layout";
 import { SiteHeader, SiteFooter } from "@/components/site/SiteChrome";
@@ -14,6 +14,7 @@ type HomeItem = { title: string; body: string };
 type HomeSection = { id: string; title?: string; body?: string; items?: HomeItem[]; steps?: HomeItem[] };
 type HomeContent = {
   h1: string;
+  lastUpdated?: string;
   heroText?: string;
   sections?: HomeSection[];
   faq?: Array<{ question: string; answer: string }>;
@@ -21,25 +22,22 @@ type HomeContent = {
 
 // A month of the wall as an illustration of the check-in loop: 7 days across,
 // 4 weeks down, filled squares are days checked in, the amber ring is today.
-// Drawn in code — the same .wall the group pages render.
+// Rendered from the plan's how-it-works asset entry: /images/how-it-works-wall.png.
 function StreakFigure({ strings }: { strings: UiStrings }) {
-  const on = new Set([0, 1, 2, 4, 5, 7, 8, 10, 11, 12, 14, 15, 16, 18, 19, 21, 22, 23, 25]);
   return (
     <figure className="ght-figure">
-      <div className="wall ght-demo-wall" role="img" aria-label={strings.figureCaption}>
-        {Array.from({ length: 28 }, (_, day) => (
-          <i
-            key={day}
-            className="wall-cell"
-            data-on={on.has(day) ? "1" : undefined}
-            data-miss={on.has(day) ? undefined : "1"}
-            data-today={day === 18 ? "1" : undefined}
-          />
-        ))}
-      </div>
+      <img src="/images/how-it-works-wall.png" alt={strings.figureCaption} width={708} height={402} loading="lazy" />
       <figcaption>{strings.figureCaption}</figcaption>
     </figure>
   );
+}
+
+const UPDATED_MONTHS = ["January", "February", "March", "April", "May", "June", "July", "August", "September", "October", "November", "December"];
+
+// "2026-12-15" → "December 15, 2026", built by hand so server and client agree.
+function formatUpdated(iso: string): string {
+  const [y, m, d] = iso.split("-").map(Number);
+  return m && d ? `${UPDATED_MONTHS[m - 1]} ${d}, ${y}` : iso;
 }
 
 export default function HomePage({ route, content }: NativeRouteProps) {
@@ -87,6 +85,13 @@ export default function HomePage({ route, content }: NativeRouteProps) {
             </Section>
           );
         })}
+        {home.lastUpdated ? (
+          <div className="ss-container">
+            <p className="ght-updated">
+              Last updated: <time dateTime={home.lastUpdated}>{formatUpdated(home.lastUpdated)}</time>
+            </p>
+          </div>
+        ) : null}
         <Closing
           title={strings.closingTitle}
           line={strings.closingLine}

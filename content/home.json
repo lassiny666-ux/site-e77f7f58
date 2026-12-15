@@ -2,6 +2,7 @@
   "title": "Group Habit Tracker – Create a Group Habit Challenge Online",
   "description": "Start a group habit tracker free: create a challenge, share one invite link, check in daily and see everyone's progress. No app to install.",
   "h1": "Group Habit Tracker",
+  "lastUpdated": "2026-12-15",
   "heroText": "Group Habit Tracker turns a challenge with friends, classmates or teammates into one shared habit room. Name the group, pick a monthly challenge or an annual challenge — any cycle length from a week to a year — and send one invite link — everyone joins in the browser, nothing to install. Members check in daily, the whole group sees every plan and progress, and each person edits only their own. Free to start: one group, up to 10 members.",
   "ctas": [
     {
@@ -46,11 +47,11 @@
         },
         {
           "title": "Invite your people",
-          "body": "Share the invite link or the join code. Members join in the browser on any phone or laptop, and joining costs nothing."
+          "body": "Copy the link or the code from the card the tool hands back and send it however your group already talks — a class chat, a group message. Members join in the browser on any phone or laptop, and joining costs nothing."
         },
         {
           "title": "Add plans, check in daily",
-          "body": "Each member writes their own plan entries — what they will do, with an optional hidden reward and forfeit on each — then taps to check in each day, a progress note included. Streaks and the day grid fill the group wall, so an accountability partner sees a missed day the same morning."
+          "body": "Each member writes their own plan entries — what they will do, with an optional hidden reward and forfeit on each — then taps to check in each day, a progress note included. Streaks and the day grid fill the group wall, so an accountability partner sees a missed day the same morning. The wall works on the same principle James Clear describes in his [guide to habit trackers](https://jamesclear.com/habit-tracker): a visible chain you don't want to break."
         },
         {
           "title": "Close the cycle",

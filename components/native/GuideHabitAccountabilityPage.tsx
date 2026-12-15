@@ -37,7 +37,7 @@ export default function GuideHabitAccountabilityPage({ route, content }: NativeR
             {section.items?.length ? (
               <ul className="ght-doc-list">
                 {section.items.map((item) => (
-                  <li key={item.title}>
+                  <li key={item.title} id={(item as { id?: string }).id}>
                     <strong>{item.title}</strong>
                     <span>{inline(item.body ?? "")}</span>
                   </li>

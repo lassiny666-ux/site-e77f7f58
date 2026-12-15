@@ -1,1 +1,18 @@
-{}
+{
+  "/images/how-it-works-wall.png": {
+    "width": 708,
+    "height": 402,
+    "variants": [
+      {
+        "src": "/images/derived/how-it-works-wall.w480.avif",
+        "width": 480,
+        "format": "avif"
+      },
+      {
+        "src": "/images/derived/how-it-works-wall.w480.webp",
+        "width": 480,
+        "format": "webp"
+      }
+    ]
+  }
+}
