@@ -85,17 +85,19 @@ export default function PricingPage({ route, content }: NativeRouteProps) {
     "Per-member stats report export",
     "Leader console for member management",
   ];
-  // The annual cards restate nothing the monthly cards already say: they carry
-  // their own billing facts instead.
+  // The annual cards restate nothing the monthly cards or the terms line
+  // already say: the billed amount and the saving sit once in the terms,
+  // where the visitor decides, and the features carry facts the page does
+  // not give anywhere else.
   const proYearlyFeatures = [
     "Everything in Pro: same groups, members and cycles",
-    "One payment of $70 covers 12 months",
-    "Save $14 against paying $7 month by month",
+    "One payment covers 12 months",
+    "The $1 first-month offer applies to monthly billing only",
   ];
   const teamYearlyFeatures = [
     "Everything in Team: same groups, members and reports",
-    "One payment of $190 covers 12 months",
-    "Save $38 against paying $19 month by month",
+    "Paid once at the start; nothing more due for a year",
+    "No per-member fees — the price covers your whole roster",
   ];
 
   return (
@@ -125,7 +127,7 @@ export default function PricingPage({ route, content }: NativeRouteProps) {
 
         <Section id="plans" title={plans?.title} lead={plans ? inline(plans.body) : undefined}>
           <p className="ss-plan-note" role="note">{strings.planComingSoon}</p>
-          <Plans periods={{ month: "Monthly billing", year: "Annual billing (save 17%)" }} defaultPeriod="month">
+          <Plans periods={{ month: "Monthly billing", year: "Annual billing" }} defaultPeriod="month">
             <PlanCard
               name="Free"
               price="$0"
@@ -166,7 +168,7 @@ export default function PricingPage({ route, content }: NativeRouteProps) {
               billing="year"
               price="$15.83"
               period="/mo"
-              terms="Billed $190 yearly — save 17% vs monthly"
+              terms="Billed $190 once a year"
               features={teamYearlyFeatures}
             />
           </Plans>
