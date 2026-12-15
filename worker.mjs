@@ -75,6 +75,36 @@ function cacheControlFor(pathname, status) {
   return "public, max-age=0, must-revalidate";
 }
 
+// Retained public hashed stylesheets: on a production GET of a built CSS asset
+// (/_next/static/{chunks,css} and /__shipsite/static, hashed names only) a 404
+// may be answered from the edge cache with the exact bytes a previous deploy
+// served, so old HTML keeps rendering while a new deploy rolls out. 200
+// responses are staged into the cache for that restore; every other method,
+// query, authed/ranged request and non-production environment is passed
+// through untouched.
+async function retainedStyle(request, response, env, ctx) {
+  const url = new URL(request.url);
+  if (env.SHIPSITE_ENVIRONMENT !== "production" || request.method !== "GET" || url.search ||
+      request.headers.has("Authorization") || request.headers.has("Range") ||
+      !/^\/(?:_next\/static\/(?:chunks|css)|__shipsite\/static)\/(?:recipe\.)?[a-z0-9_-]{8,}\.css$/i.test(url.pathname)) return response;
+  try {
+    const cache = globalThis.caches?.default;
+    if (!cache) return response;
+    if (response.status === 404) {
+      const old = await cache.match(url.href);
+      if (old?.status === 200 && old.headers.get("X-Shipsite-Style") === "1" && /^text\/css\b/i.test(old.headers.get("Content-Type"))) return old;
+    }
+    if (ctx?.waitUntil && response.status === 200 && /^text\/css\b/i.test(response.headers.get("Content-Type")) &&
+        !response.headers.has("Set-Cookie") && !/private|no-store/i.test(response.headers.get("Cache-Control"))) {
+      const copy = new Response(response.clone().body, { headers: {
+        "Content-Type": "text/css; charset=utf-8", "Cache-Control": "public, max-age=2592000, immutable", "X-Shipsite-Style": "1",
+      } });
+      ctx.waitUntil(cache.put(url.href, copy).catch(() => {}));
+    }
+  } catch { /* Cache availability never blocks asset delivery. */ }
+  return response;
+}
+
 // QA's backend behavior smoke runs this Worker in a bare miniflare that binds
 // only its D1 database — no assets binding — while the real deploy always
 // binds ASSETS (wrangler.toml [assets], every environment). Answer the missing
@@ -101,7 +131,7 @@ function withMeasurementHosts(headers, responseUrl, scriptAllowed) {
 }
 
 export default {
-  async fetch(request, env) {
+  async fetch(request, env, ctx) {
     const secureUrl = httpsRedirectFor(request.url);
     if (secureUrl) {
       const redirectHeaders = new Headers({ Location: secureUrl, "Cache-Control": "public, max-age=3600" });
@@ -139,9 +169,10 @@ export default {
       routePath = "/groups/";
     }
 
-    const response = env.ASSETS
+    const fetched = env.ASSETS
       ? await env.ASSETS.fetch(assetRequest)
       : new Response(ASSETS_FALLBACK_HTML, { status: 200, headers: { "content-type": "text/html; charset=utf-8" } });
+    const response = await retainedStyle(request, fetched, env, ctx);
     const headers = new Headers(response.headers);
     headers.set("Cache-Control", cacheControlFor(routePath, response.status));
     headers.set("Strict-Transport-Security", "max-age=31536000; includeSubDomains; preload");
@@ -163,4 +194,4 @@ export default {
   },
 };
 
-export { routeKey, referrerPolicyFor, httpsRedirectFor, httpsRedirectStatus, cacheControlFor };
+export { routeKey, referrerPolicyFor, httpsRedirectFor, httpsRedirectStatus, cacheControlFor, retainedStyle };
