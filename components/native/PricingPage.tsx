@@ -106,7 +106,7 @@ export default function PricingPage({ route, content }: NativeRouteProps) {
       <main id="main">
         <section className="ss-lines pricing-hero" aria-labelledby="pricing-title">
           <div className="ss-hero-head">
-            <h1 id="pricing-title">{copy.h1 ?? "Pricing"}</h1>
+            <h1 id="pricing-title" className="text-display">{copy.h1 ?? "Pricing"}</h1>
           </div>
           {copy.heroText ? <p className="pricing-lede">{copy.heroText}</p> : null}
           <div className="pricing-hero-ctas">
