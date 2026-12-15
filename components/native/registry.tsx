@@ -13,6 +13,10 @@ import RefundPage from "./RefundPage";
 import TermsPage from "./TermsPage";
 import GroupsPage from "./GroupsPage";
 import GuideHabitAccountabilityPage from "./GuideHabitAccountabilityPage";
+// The second guide shares the accountability guide's document renderer: the
+// same chrome, type, section components and closing action — only the copy
+// differs (content/guide-start-a-group-habit-challenge.json).
+import GuideStartGroupHabitChallengePage from "./GuideStartGroupHabitChallengePage";
 
 // AUTO-COMPOSED by the per-route native authoring pass — entries are
 // merged per route from each accepted patch; hand edits are overwritten.
@@ -34,5 +38,6 @@ export const nativeRoutes: Record<string, ComponentType<NativeRouteProps>> = {
   "/terms/": TermsPage,
   "/groups/": GroupsPage,
   "/guide/habit-accountability/": GuideHabitAccountabilityPage,
+  "/guide/start-a-group-habit-challenge/": GuideStartGroupHabitChallengePage,
 };
 
