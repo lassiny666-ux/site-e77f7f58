@@ -9,6 +9,7 @@
 import { useCallback, useEffect, useMemo, useState, type FormEvent } from "react";
 import { formatMessage, type UiStrings } from "@/lib/ui-strings";
 import { apiGet, apiSend, getToken, todayIso } from "./ght-api";
+import { track } from "@/lib/shipsite-events";
 import { MemberCard, cycleLabelOf, type PlanDraft } from "./MemberCard";
 import type { Archive, Board, Member, Plan } from "./ght-types";
 
@@ -187,6 +188,9 @@ export function GroupBoard({ strings, id, cycleNumber, example, onExit, onOpenCy
     const token = getToken();
     const res = await fetch(`/api/groups/${encodeURIComponent(id)}/archives/${n}/export`, { headers: token ? { "x-member-token": token } : {} });
     if (!res.ok) { setCsvErr(res.status === 402 ? strings.limitProCsv : strings.errGeneric); return; }
+    // The download itself is the key event: report it now (the kit's own
+    // dedup keeps this and its click-watcher from double-reporting).
+    track("export", { format: "csv" });
     const blob = await res.blob();
     const url = URL.createObjectURL(blob);
     const a = document.createElement("a");
