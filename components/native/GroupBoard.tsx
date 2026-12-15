@@ -36,6 +36,7 @@ export function GroupBoard({ strings, id, cycleNumber, example, onExit, onOpenCy
   const [copied, setCopied] = useState<"code" | "link" | null>(null);
   const [newRound, setNewRound] = useState({ length: "week", start: todayIso() });
   const [busy, setBusy] = useState(false);
+  const [remindOn, setRemindOn] = useState(false);
 
   const load = useCallback(async function load() {
     if (example) return;
@@ -77,6 +78,35 @@ export function GroupBoard({ strings, id, cycleNumber, example, onExit, onOpenCy
     .filter((a) => (typeFilter === "all" ? true : a.cycle_length === typeFilter))
     .filter((a) => (monthFilter === "all" ? true : a.started_at.slice(0, 7) === monthFilter))
     .sort((a, b) => b.cycle_number - a.cycle_number);
+
+  // Daily check-in reminder: a strip on the board plus, per device, an
+  // optional browser notification while today's check-in is still open.
+  const remindKey = `ght-remind-${id}`;
+  useEffect(() => {
+    try { setRemindOn(window.localStorage.getItem(remindKey) === "1"); } catch { /* storage unavailable */ }
+  }, [remindKey]);
+
+  const iCheckedToday = board ? datesFor(board.my.id).includes(todayIso()) : false;
+  const remindActive = remindOn && Boolean(cycle) && !cycle?.archived && !cycle?.ended && !iCheckedToday;
+  useEffect(() => {
+    if (!remindActive || !("Notification" in window) || Notification.permission !== "granted") return;
+    const notifiedKey = `ght-notified-${id}`;
+    const today = todayIso();
+    try {
+      if (window.localStorage.getItem(notifiedKey) === today) return;
+      window.localStorage.setItem(notifiedKey, today);
+      new Notification(document.title, { body: formatMessage(strings.remindLead, { day: cycle?.day ?? 1, total: cycle?.days_total ?? 7 }) });
+    } catch { /* storage unavailable */ }
+  }, [remindActive, id, strings, cycle?.day, cycle?.days_total]);
+
+  async function toggleRemind() {
+    const next = !remindOn;
+    setRemindOn(next);
+    try { window.localStorage.setItem(remindKey, next ? "1" : "0"); } catch { /* storage unavailable */ }
+    if (next && "Notification" in window && Notification.permission === "default") {
+      try { await Notification.requestPermission(); } catch { /* denied */ }
+    }
+  }
 
   async function checkin(note: string): Promise<string | null> {
     const { status } = await apiSend("/api/checkins", { method: "POST", body: JSON.stringify({ group_id: id, note: note || null }) });
@@ -225,6 +255,25 @@ export function GroupBoard({ strings, id, cycleNumber, example, onExit, onOpenCy
           </div>
         ) : null}
       </header>
+
+      {cycle && !cycle.archived && !cycle.ended && !example ? (
+        <aside className="gw-panel gw-invite gw-remind" aria-label={strings.remindToggle}>
+          <p className="gw-quiet">
+            {iCheckedToday
+              ? strings.remindDone
+              : formatMessage(strings.remindLead, { day: cycle.day, total: cycle.days_total })}
+          </p>
+          <button
+            type="button"
+            className={remindOn ? "ss-secondary" : "ss-linklike"}
+            aria-pressed={remindOn}
+            onClick={() => void toggleRemind()}
+          >
+            {remindOn ? strings.remindOnLabel : strings.remindOffLabel}
+          </button>
+          <p className="gw-quiet">{strings.remindHint}</p>
+        </aside>
+      ) : null}
 
       {fresh && !example ? (
         <section className="gw-panel gw-invite gw-invite-front" aria-label={strings.inviteTitle}>

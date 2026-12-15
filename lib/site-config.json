@@ -235,6 +235,17 @@
       "navLabel": "Habit accountability",
       "lastModified": "2026-12-13",
       "canonical": "/guide/habit-accountability/"
+    },
+    {
+      "path": "/guide/start-a-group-habit-challenge/",
+      "contentKey": "guide-start-a-group-habit-challenge",
+      "role": "guide",
+      "title": "How to Start a Group Habit Challenge (Step-by-Step Guide)",
+      "description": "Start a group habit challenge with friends step by step: pick a habit and cycle length, set visible rules, lock hidden stakes and archive the round.",
+      "index": true,
+      "navLabel": "Start a challenge",
+      "lastModified": "2026-12-15",
+      "canonical": "/guide/start-a-group-habit-challenge/"
     }
   ],
   "nav": [
@@ -253,6 +264,10 @@
     {
       "label": "Habit accountability",
       "href": "/guide/habit-accountability/"
+    },
+    {
+      "label": "Start a challenge",
+      "href": "/guide/start-a-group-habit-challenge/"
     }
   ],
   "navGroups": [],
@@ -896,14 +911,6 @@
     "requiresBilling": false
   },
   "publicSalesAllowed": false,
-  "freeFirstLaunch": {
-    "reason": "no_domain",
-    "deferred": [
-      "own_domain",
-      "google_sign_in",
-      "payment_platform"
-    ]
-  },
   "runtimePrivacy": {
     "analytics": "aggregate",
     "requiresConsent": false
@@ -1097,5 +1104,13 @@
       ]
     }
   ],
-  "footerNote": "Group Habit Tracker is an independent site run by its owner. It is not affiliated with Habitica, HabitShare/HabitRix or Stridekick. Paid plans are recurring subscriptions; cancel anytime — see the Refund Policy."
+  "footerNote": "Group Habit Tracker is an independent site run by its owner. It is not affiliated with Habitica, HabitShare/HabitRix or Stridekick. Paid plans are recurring subscriptions; cancel anytime — see the Refund Policy.",
+  "freeFirstLaunch": {
+    "reason": "no_domain",
+    "deferred": [
+      "own_domain",
+      "google_sign_in",
+      "payment_platform"
+    ]
+  }
 }

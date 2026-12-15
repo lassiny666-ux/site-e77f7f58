@@ -192,6 +192,14 @@ export const STRINGS_EN = {
   restorePlaceholder: "Paste a claim code",
   joinFallback: "You were invited with code {code}.",
   backToCurrent: "Back to the current round",
+
+  // Daily check-in reminder (in the board, per device — no email)
+  remindLead: "Today's check-in is still open — Day {day} of {total}.",
+  remindDone: "Checked in today — see you tomorrow.",
+  remindToggle: "Daily reminder",
+  remindOnLabel: "Daily reminder: on",
+  remindOffLabel: "Daily reminder: off",
+  remindHint: "On this device only: with it on, opening the group nudges you while today's check-in is still open.",
 } as const;
 
 export type UiStrings = { readonly [K in keyof typeof STRINGS_EN]: string };
