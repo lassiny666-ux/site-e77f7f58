@@ -43,6 +43,15 @@
       "id": "check-in-cadence",
       "title": "A check-in cadence that survives busy weeks",
       "body": "A habit check-in only holds if it costs seconds and needs no deciding. The cadence below is what keeps a group's board alive through the weeks when everyone is busy at once.",
+      "table": {
+        "head": ["Moment", "What the board shows"],
+        "rows": [
+          ["Day 1", "Every member's plan entries go up before the first check-in — the round starts with the standard already agreed."],
+          ["Each day", "A two-line entry per plan: what you did, and one note on how it went."],
+          ["A missed day", "One honest line in the log — the miss script written in advance applies, so no negotiation in the group chat."],
+          ["Cycle end", "The round seals read-only and archives with everyone's full check-in record."]
+        ]
+      },
       "items": [
         {
           "title": "Anchor it to something you already do",
@@ -62,6 +71,14 @@
       "id": "hidden-stakes",
       "title": "Why stakes hidden until the cycle end work",
       "body": "A habit commitment contract — a reward and a forfeit written before the round opens and sealed until it closes — is a [commitment device](https://en.wikipedia.org/wiki/Commitment_device): an arrangement made while the outcome is still unknown that makes the cost of quitting real later. The sealing is not a gimmick; it is what makes the contract hold. Because the terms stay hidden from every member — you included — until the cycle ends, there is no mid-cycle posturing and no renegotiating; nobody can quietly soften a forfeit they now expect to pay, and nobody can perform for a reward they have already read. One reveal, at cycle end, with everyone unlocking together next to the results, keeps the stakes playful rather than punitive.",
+      "table": {
+        "head": ["Stage", "Who can read the reward or forfeit"],
+        "rows": [
+          ["Before the cycle opens", "Its writer alone — the terms are set while the outcome is still unknown."],
+          ["While the cycle runs", "Nobody — sealed from every member, the writer included, so there is no mid-cycle renegotiating and no performing for a reward already read."],
+          ["When the cycle ends", "Everyone, unlocking together next to the results — one reveal keeps the stakes playful rather than punitive."]
+        ]
+      },
       "items": [
         {
           "title": "Write them before the cycle opens",
@@ -76,7 +93,16 @@
     {
       "id": "review-the-archive",
       "title": "Review the whole group's record in the archive",
-      "body": "When a cycle closes it is archived read-only, and the archive keeps everyone's records: each member's plans, their full check-in record and the rewards and forfeits that unlocked, filterable by month and by cycle length so any past round can be opened again. That record is the part most groups never use. Spend ten minutes in it together after each round — who held the longest streak, where the streaks broke, which rule nobody needed — and carry the conclusions into the next round's rules before the group starts it. Reviewing the whole group's history is what makes the second cycle better than the first, and it is why the archive is worth keeping rather than wiping."
+      "body": "When a cycle closes it is archived read-only, and the archive keeps everyone's records: each member's plans, their full check-in record and the rewards and forfeits that unlocked, filterable by month and by cycle length so any past round can be opened again. That record is the part most groups never use. Spend ten minutes in it together after each round — who held the longest streak, where the streaks broke, which rule nobody needed — and carry the conclusions into the next round's rules before the group starts it. Reviewing the whole group's history is what makes the second cycle better than the first, and it is why the archive is worth keeping rather than wiping.",
+      "table": {
+        "head": ["The archive keeps", "What ten minutes together in it answers"],
+        "rows": [
+          ["Each member's plans", "What everyone actually committed to that round — reread before writing the next round's rules."],
+          ["Full check-in records", "Who held the longest streak, and where the streaks broke."],
+          ["Unlocked rewards and forfeits", "Which rules nobody needed, and what each one that fired actually cost."],
+          ["Filters by month and cycle length", "Pull up a weekly challenge from March or a monthly one from last year in seconds."]
+        ]
+      }
     },
     {
       "id": "bring-your-group-into-the-tracker",

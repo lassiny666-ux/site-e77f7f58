@@ -72,7 +72,7 @@ export default function HomePage({ route, content }: NativeRouteProps) {
           }
           if (section.id === "faq") {
             return (
-              <Section key={section.id} id="faq" title={section.title} lead={inline(section.body)}>
+              <Section key={section.id} id="faq" title={section.title} lead={inline(section.body)} aside={<CycleFigure />}>
                 <Faq items={home.faq ?? []} />
               </Section>
             );
@@ -100,5 +100,35 @@ export default function HomePage({ route, content }: NativeRouteProps) {
       </main>
       <SiteFooter config={siteConfig} />
     </>
+  );
+}
+
+/** One habit cycle as the product runs it, drawn in code: the landing point beside the FAQ. */
+function CycleFigure() {
+  const stages = [
+    { label: "Day 1 — plans in, cycle opens", y: 34 },
+    { label: "Each day — check in with a note", y: 94 },
+    { label: "All cycle — stakes stay sealed", y: 154 },
+    { label: "Cycle end — unlock, then archive", y: 214 },
+  ];
+  return (
+    <figure className="cycle-figure">
+      <svg
+        viewBox="0 0 320 248"
+        role="img"
+        aria-label="One habit cycle: the group opens with everyone's plans, members check in each day, the stakes stay sealed until the cycle ends, then rewards unlock and the round archives."
+      >
+        <line className="cf-line" x1="24" y1="34" x2="24" y2="214" />
+        {stages.map((stage) => (
+          <g key={stage.label}>
+            <circle className="cf-node" cx="24" cy={stage.y} r="9" />
+            <circle className="cf-dot" cx="24" cy={stage.y} r="3.5" />
+            <text className="cf-strong" x="44" y={stage.y + 4}>
+              {stage.label}
+            </text>
+          </g>
+        ))}
+      </svg>
+    </figure>
   );
 }
