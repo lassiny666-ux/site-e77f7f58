@@ -44,10 +44,24 @@ export default function GuideHabitAccountabilityPage({ route, content }: NativeR
                 ))}
               </ul>
             ) : null}
+            {section.table ? (
+              <table className="ss-table">
+                <thead>
+                  <tr>{section.table.head.map((cell) => <th key={cell}>{cell}</th>)}</tr>
+                </thead>
+                <tbody>
+                  {section.table.rows.map((row) => (
+                    <tr key={row[0]}>
+                      {row.map((cell) => <td key={cell}>{cell}</td>)}
+                    </tr>
+                  ))}
+                </tbody>
+              </table>
+            ) : null}
           </Section>
         ))}
         {doc.faq?.length ? (
-          <Section id="faq" title={strings.guideFaqTitle}>
+          <Section id="faq" title={doc.faqTitle ?? strings.guideFaqTitle}>
             <Faq items={doc.faq} />
           </Section>
         ) : null}

@@ -12,92 +12,76 @@
   ],
   "sections": [
     {
-      "id": "why-accountability-works",
-      "title": "Why accountability makes habits stick",
-      "body": "The hardest part of any habit isn't doing the thing — it's doing it on the days nobody would notice if you didn't. Accountability closes that gap. When your progress is visible to people who know you, skipping stops being a private decision and becomes a visible one, and that small social cost is often enough to tip the day in favor of showing up — habit accountability is that arrangement made deliberate: you agree in advance what counts as showing up, who can see it and what a miss costs, so the pull works on the days motivation doesn't.",
+      "id": "what-accountability-adds",
+      "title": "What accountability adds that willpower cannot",
+      "body": "Willpower only has to lose once a day; accountability has to be beaten in front of people. The hardest part of any habit isn't doing the thing — it's doing it on the days nobody would notice if you didn't, and habit accountability closes exactly that gap: when your progress is visible to people who know you, a skipped day stops being a private decision and becomes a visible one, and that small social cost tips most days toward showing up. The arrangement is built on purpose rather than left to mood — you agree in advance what counts as showing up, who can see it and what a miss costs — so the pull keeps working on the days motivation doesn't.",
       "items": [
         {
-          "title": "Set a check-in ritual that survives busy days",
-          "body": "Pick one fixed time each day and tie it to something you already do — right after breakfast, before the commute home, just before lights out — so checking in becomes a reflex instead of a decision. Keep the entry to two lines: what you did, one note on how it went. And decide your miss script in advance: when a day gets away from you, log one honest line (\"missed Tuesday — travel day, back tomorrow\") instead of going silent. A miss written down takes the same thirty seconds as a normal check-in and keeps the habit alive; two unlogged misses in a row is what actually ends it."
+          "title": "Decide what counts before Day 1",
+          "body": "Vague goals are how accountability groups dissolve. Settle the standard while enthusiasm is high — \\\"walked 20 minutes\\\", not \\\"moved my body\\\" — so a check-in later is a fact being reported, not a judgement being argued."
         },
         {
-          "id": "hidden-rewards",
-          "title": "Calibrate hidden stakes so they motivate without shaming",
-          "body": "Write every reward and forfeit before Day 1, while the outcome is still unknown, and keep the size proportionate: a forfeit you could pay without resentment (the price of a shared dinner, not a month's rent) motivates; one that humiliates makes people quietly quit instead. Leave each entry sealed until the round ends — no peeking, no renegotiating mid-cycle — and agree as a group up front on one end-of-round reveal where everyone unlocks together. Terms fixed in advance and revealed together are what keep stakes playful rather than punitive."
-        },
-        {
-          "title": "Read the group's progress without turning it into policing",
-          "body": "The board is a mirror, not a monitoring tool. Look at it once or twice a week rather than tracking each member daily, and lead with praise: name the longest streak out loud before you notice anything else. If someone's row has gone quiet, ask before confronting — \"rough week?\" in a private message beats a call-out on the board, and most lapses have a boring reason that fixes itself. The group reads the board to cheer each other on; the moment it reads as surveillance, people start checking in to be seen rather than to keep the habit."
+          "title": "Make the miss visible, not fatal",
+          "body": "Agree that a missed day gets one honest line in the log (\"missed Tuesday — travel day, back tomorrow\"). A written miss costs the same thirty seconds as a normal entry and keeps the habit alive; two unlogged misses in a row is what actually ends it."
         }
       ]
     },
     {
-      "id": "how-shared-tracking-works",
-      "title": "How a shared habit tracker works for a group",
-      "body": "A shared tracker takes the same idea — everyone sees everyone — and removes the usual friction of running it by hand in a chat thread or a spreadsheet. Here's what the group actually works with. In practice, habit accountability runs on three surfaces — the plan each member writes, the daily check-in they mark, and the archive the round leaves behind; drop any one of them and the group drifts back to nagging in a chat thread.",
+      "id": "partners-and-group-size",
+      "title": "Picking partners and a group size that lasts",
+      "body": "You don't need a crowd. A single accountability partner is enough to change behaviour for a lot of people — two grids side by side, each of you looking for the other's habit check-in — and most groups settle between three and eight members, small enough that everyone actually reads the board. Beyond that the board stays readable but the personal pull of being seen thins out. Separate circles deserve separate groups too: workout buddies and a study group read the same board for different reasons, and in a catch-all group a check-in means little to half the members. A habit accountability group works when every member cares about the habit being tracked, not merely about the people in it — so pick partners who would miss your streak, and keep one small group per circle. The table below is the rule of thumb.",
+      "table": {
+        "head": ["Group size", "What happens on the board"],
+        "rows": [
+          ["2 (one accountability partner)", "Two grids side by side — each habit check-in is seen by the one person who cares most about it."],
+          ["3–8", "The sweet spot: the board stays readable and every member's habit check-in still gets read."],
+          ["9 or more", "The board still works, but the personal pull of being seen thins out — split each circle into its own small group."]
+        ]
+      }
+    },
+    {
+      "id": "check-in-cadence",
+      "title": "A check-in cadence that survives busy weeks",
+      "body": "A habit check-in only holds if it costs seconds and needs no deciding. The cadence below is what keeps a group's board alive through the weeks when everyone is busy at once.",
       "items": [
         {
-          "title": "One challenge, one shared board",
-          "body": "Every member of the group writes their own plan and checks in daily on a single shared grid. Everyone's plan and every check-in is visible to all members, so nobody has to ask \"did you do it today?\" — the board already answers."
+          "title": "Anchor it to something you already do",
+          "body": "Tie the entry to a fixed moment — right after breakfast, before the commute home, just before lights out — so checking in becomes a reflex instead of a decision you can postpone."
         },
         {
-          "title": "Each member edits only their own content",
-          "body": "Visibility is open; control is not. You can read everyone's plan and progress, but you can only mark and edit your own check-ins. The group leader's role is limited to managing members and closing out cycles, not touching anyone's habit record."
+          "title": "Keep the entry to two lines",
+          "body": "What you did, and one note on how it went. Short entries get written every day; essays get written twice and then abandoned."
         },
         {
-          "title": "No app install, one link for everyone",
-          "body": "The whole thing runs in the browser. The organizer sends a single invite link, each member opens it, joins and starts checking in — no downloads, no asking five friends to all install the same app."
+          "title": "Write the miss script in advance",
+          "body": "Decide before the cycle starts what a missed day costs — streak broken, forfeit pending, or nothing — so a miss later is a rule being applied, never a negotiation in the group chat."
         }
       ]
     },
     {
-      "id": "examples",
-      "title": "Accountability in practice",
-      "body": "The same mechanics fit very different groups. These are the setups we see most often. The mechanics of habit accountability are identical across them; what changes is the cadence — a weekly cycle gives a study group four reset points a month, while a quarter-long round suits a team building a slow skill.",
+      "id": "hidden-stakes",
+      "title": "Why stakes hidden until the cycle end work",
+      "body": "A habit commitment contract — a reward and a forfeit written before the round opens and sealed until it closes — is a [commitment device](https://en.wikipedia.org/wiki/Commitment_device): an arrangement made while the outcome is still unknown that makes the cost of quitting real later. The sealing is not a gimmick; it is what makes the contract hold. Because the terms stay hidden from every member — you included — until the cycle ends, there is no mid-cycle posturing and no renegotiating; nobody can quietly soften a forfeit they now expect to pay, and nobody can perform for a reward they have already read. One reveal, at cycle end, with everyone unlocking together next to the results, keeps the stakes playful rather than punitive.",
       "items": [
         {
-          "id": "weekly-cycles",
-          "title": "A study group on a weekly challenge",
-          "body": "A class or study community runs a weekly reading or problem-set cycle. Everyone's plan and check-in grid sits on one board, so a member falling behind is visible early — and can be pulled along before the week is lost."
+          "title": "Write them before the cycle opens",
+          "body": "Terms fixed on day zero are terms nobody agreed under pressure. Settled in advance, a forfeit is a rule being applied; improvised on day twelve, it is an argument."
         },
         {
-          "title": "A friend group with an accountability partner",
-          "body": "Friends pair up or run as one group on a fitness or writing habit. Each person knows at least one other is watching their grid, which is often exactly the nudge a solo streak needs."
-        },
-        {
-          "title": "A small team keeping each other honest",
-          "body": "A small team runs a shared challenge — a daily standup habit, a focus block, a learning goal. Progress is seen by the whole group, which keeps the commitment social without turning it into a performance review."
+          "title": "Keep the size proportionate",
+          "body": "A forfeit you could pay without resentment — the price of a shared dinner, not a month's rent — motivates; one that humiliates makes people quietly quit instead."
         }
       ]
     },
     {
-      "id": "keeping-momentum",
-      "title": "Keeping the accountability alive mid-cycle",
-      "body": "The first days of a challenge run on novelty; the middle of the cycle is where groups are won or lost. Four habits keep the board useful between the launch and the close. This is also where habit accountability earns its keep: a quiet row is noticed within days rather than at the close, which is exactly the window where a nudge still works.",
-      "items": [
-        {
-          "title": "Use the day counter as a built-in mid-cycle checkpoint",
-          "body": "The board shows which day of the cycle you're on — Day 9 of 28, say. Treat the halfway mark as a checkpoint: the group looks at who has checked in most days, and anyone who has gone quiet gets a nudge that week rather than a surprise at the close."
-        },
-        {
-          "title": "Decide in advance what a missed day costs",
-          "body": "Agree before the cycle starts whether a missed day simply breaks that member's streak or counts against their forfeit. Settling it on day one means a missed day is a rule being applied, never a negotiation in the group chat on day twelve."
-        },
-        {
-          "title": "Run separate groups for separate circles",
-          "body": "Resist the catch-all group. Workout buddies and a study group read the board for different reasons, and mixing them means a check-in means little to half the members. One small group per circle keeps every check-in visible to people who actually care about that habit."
-        },
-        {
-          "id": "archive-past-cycles",
-          "title": "Hold a short end-of-cycle review in the archive",
-          "body": "When a cycle closes, spend ten minutes in its archive together: who held longest, where the streaks broke, which rule nobody needed. Carry the conclusion into the next round's rules before the group starts it — that review is what makes the second cycle better than the first."
-        }
-      ]
+      "id": "review-the-archive",
+      "title": "Review the whole group's record in the archive",
+      "body": "When a cycle closes it is archived read-only, and the archive keeps everyone's records: each member's plans, their full check-in record and the rewards and forfeits that unlocked, filterable by month and by cycle length so any past round can be opened again. That record is the part most groups never use. Spend ten minutes in it together after each round — who held the longest streak, where the streaks broke, which rule nobody needed — and carry the conclusions into the next round's rules before the group starts it. Reviewing the whole group's history is what makes the second cycle better than the first, and it is why the archive is worth keeping rather than wiping."
     },
     {
-      "id": "cta",
-      "title": "Try it with your group",
-      "body": "You've seen how it works — now set the cycle, agree the stakes and send the link. [Create a group challenge](/) and let the first check-in do the persuading."
+      "id": "bring-your-group-into-the-tracker",
+      "title": "Bring your group into the tracker",
+      "body": "Everything on this page runs on the [homepage tracker](/): create a group and every member sees each other's plans and check-ins, rewards and forfeits auto-unlock when the cycle ends, and the archives keep everyone's records to review together. [Create your group](/) and let the first check-in do the persuading."
     }
   ],
   "faq": [
