@@ -92,7 +92,7 @@
     {
       "id": "step-5-archive",
       "title": "Step 5: Archive at cycle end and revisit everyone's records",
-      "body": "When the cycle closes, the leader archives the round — read-only from then on, no more check-ins or edits — and every sealed reward and forfeit unlocks at once.",
+      "body": "When the cycle closes, the leader archives the round — read-only from then on, no more check-ins or edits — and every sealed reward and forfeit unlocks at once. From the archive to the check-in board itself, the [product updates](/updates/) page records what changed and what ships next.",
       "items": [
         {
           "title": "What the archive keeps",
