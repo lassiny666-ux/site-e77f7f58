@@ -72,6 +72,54 @@ h1, h2, h3, h4 {
 
 p { text-wrap: pretty; }
 
+/* Post-launch review (2026-12): reading rhythm and scannable structure.
+   - The kit's 80ch measure counts zero-widths, so an 18px 80ch column measured
+     105 characters of real text a line; flow prose narrows to about 42em
+     (45–90 characters a line).
+   - Leads break between phrases (text-wrap: balance) so no last line hangs
+     under a quarter of the widest one.
+   - The pricing table's row-label column keeps its words on one line instead
+     of squeezing "Active groups" onto two.
+   - The contact page's topics list gives each bold-led item room of its own,
+     a divider to scan by and its label on its own line. */
+.ss-flow > :where(p, ul, ol, dl, blockquote) { max-inline-size: min(var(--ss-measure), 42em); }
+.ss-lead, .lead { text-wrap: balance; }
+li { text-wrap: pretty; }
+
+.pricing-table tbody th { min-inline-size: 10.5rem; }
+
+ul.contact-topics {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: var(--ss-related);
+  max-inline-size: 42em;
+}
+ul.contact-topics > li {
+  padding-block-start: var(--ss-related);
+  border-block-start: 1px solid var(--line, color-mix(in srgb, currentColor 15%, transparent));
+}
+ul.contact-topics > li:first-child { padding-block-start: 0; border-block-start: 0; }
+ul.contact-topics > li > strong { display: block; }
+ul.contact-topics > li > p { margin: 0.35em 0 0; }
+
+/* The home page's cycle figure: the one diagram beside the FAQ, drawn in code
+   from the product's own stages — no photograph. */
+.cycle-figure {
+  margin: 0;
+  padding: var(--space-m);
+  border: 1px solid var(--line, color-mix(in srgb, currentColor 15%, transparent));
+  border-radius: 12px;
+}
+.cycle-figure svg { display: block; inline-size: 100%; block-size: auto; }
+.cycle-figure .cf-line { stroke: var(--accent); stroke-width: 2; }
+.cycle-figure .cf-node { fill: var(--background); stroke: var(--accent); stroke-width: 2; }
+.cycle-figure .cf-dot { fill: var(--accent); }
+.cycle-figure text { fill: var(--text); font-size: 13px; }
+.cycle-figure .cf-strong { font-weight: 600; }
+
 a {
   color: var(--accent);
   text-decoration: underline;
