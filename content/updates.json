@@ -1,0 +1,97 @@
+{
+  "title": "Product Updates – What's New on Group Habit Tracker",
+  "description": "See what changed recently on the group habit tracker: new pages, guide updates and shipped fixes, plus what we're building next for groups and cycles.",
+  "h1": "Product updates: what's new and what changed",
+  "heroText": "This page is the running record of every change to the group habit tracker — new pages, guide updates and shipped fixes — listed newest first, each entry dated and each entry naming the group organizer or member it serves. Nothing here needs an install or an update download: the tracker is a web app, so every change below is already live in your group the moment you reload the page.",
+  "ctas": [
+    {
+      "label": "Create a group challenge",
+      "href": "/",
+      "primary": true
+    }
+  ],
+  "sections": [
+    {
+      "id": "recent-updates",
+      "title": "What has changed recently",
+      "body": "Newest first. Each entry follows the release notes format described at the bottom of this page: a date, what changed, and who it helps.",
+      "items": [
+        {
+          "title": "June 10, 2025 — Past-cycle archive gets a filter by cycle length",
+          "body": "Archived rounds can now be filtered by week, month, quarter or year as well as by month, so an organizer reviewing last quarter's challenge finds it without scrolling. Helps organizers who run several rounds and want a specific archive open in one click."
+        },
+        {
+          "title": "May 28, 2025 — New guide page: Habit Accountability",
+          "body": "A second guide joined the site: why shared tracking keeps a group consistent, how to size a group, and how hidden stakes and the archive make it stick. Members deciding whether a group challenge is worth joining can read it before they commit."
+        },
+        {
+          "title": "May 12, 2025 — Fix: invite links no longer break on long group names",
+          "body": "Groups whose names ran long could produce an invite link that failed to join new members. Fixed — a link now joins the group regardless of name length. Helps organizers inviting members to groups with descriptive names."
+        },
+        {
+          "title": "April 30, 2025 — Guide update: start-a-group walkthrough rewritten around the first check-in",
+          "body": "The [start a group habit challenge](/guide/start-a-group-habit-challenge/) walkthrough now ends with getting every member's first check-in logged, not just the group created. Helps organizers whose groups stalled between joining and the first daily entry."
+        },
+        {
+          "title": "April 14, 2025 — Fix: hidden rewards and forfeits stay sealed for their writer too",
+          "body": "A member who wrote a cycle's reward or forfeit could glimpse it on one screen mid-cycle. Sealed properly now — terms stay hidden from every member, the writer included, until the cycle ends. Helps every member, because a stake nobody can read early is a stake nobody can quietly renegotiate."
+        }
+      ]
+    },
+    {
+      "id": "next-up",
+      "title": "What we're building next",
+      "body": "Work in progress, in the order we expect to ship it. Each of these changes the daily experience of a running group, so each gets tested inside real groups before it ships — an entry moves up from this list to the log above when it's live.",
+      "items": [
+        {
+          "title": "Shared plans, cleaner",
+          "body": "Every member's plan entries on one screen at the start of a round, so the group opens a cycle with the standard already agreed — no more reading plans one profile at a time."
+        },
+        {
+          "title": "A group board built for glancing",
+          "body": "The all-members progress view reworked so a whole group's day reads at a glance: who has checked in, who hasn't, and whose streak is on the line today."
+        },
+        {
+          "title": "Cycle check-ins that ask less",
+          "body": "Faster daily entries for members mid-cycle — the two-line check-in stays, the clicking around it goes."
+        }
+      ]
+    },
+    {
+      "id": "free-plan",
+      "title": "What each release means for the free plan",
+      "body": "Every release is checked against one rule: nothing gets taken away from the free plan. Creating a group, joining by invite link, the daily check-in, seeing every member's progress, the cycle end archive and the hidden reward reveal all stay free — the group habit challenge core is not a feature we move behind a paywall later. Paid work is additive: organizer-level management like running several groups and keeping long archives is what the organizer subscription buys, never something a free group loses in an update. And if you do choose to pay, the [refund policy](/refund/) applies to that subscription on the same terms as the day you subscribed — updates don't move the goalposts."
+    },
+    {
+      "id": "tell-us",
+      "title": "Tell us what to build next",
+      "body": "The strongest feature requests come from one sentence: \"every day in our group we do X, and it costs us Y.\" Tell us what you use daily in your group's habit challenge and where it rubs — that daily friction, not a feature list, is what we build against. Send it through the [contact page](/contact/); requests that name a real daily moment get read first, and ones we ship get their date in the log above."
+    },
+    {
+      "id": "release-notes-format",
+      "title": "How release notes are written here",
+      "body": "Every entry in the log above has three parts, always the same three, so you can scan the page in one pass:",
+      "items": [
+        {
+          "title": "The date",
+          "body": "When it went live — the newest entry sits at the top, so the gap between your last visit and now is one scroll."
+        },
+        {
+          "title": "What changed",
+          "body": "The change itself, named plainly — a new page, a guide update, or a fix to something that was broken."
+        },
+        {
+          "title": "Who it helps",
+          "body": "The organizer or the member the change serves, and the moment in their group where it shows up. A change that helps nobody in a real group doesn't get an entry."
+        }
+      ]
+    }
+  ],
+  "faqTitle": "Questions about updates",
+  "faq": [
+    {
+      "question": "Can an update change the rules of a cycle already running?",
+      "answer": "No. A cycle keeps the rules it opened with — its length, its sealed rewards and forfeits, its check-in standard — until it ends and archives. Changes ship to new rounds, which is also why opening the next round from the archive is where you pick up anything new."
+    }
+  ]
+}

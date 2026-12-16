@@ -17,6 +17,7 @@ import GuideHabitAccountabilityPage from "./GuideHabitAccountabilityPage";
 // same chrome, type, section components and closing action — only the copy
 // differs (content/guide-start-a-group-habit-challenge.json).
 import GuideStartGroupHabitChallengePage from "./GuideStartGroupHabitChallengePage";
+import UpdatesPage from "./UpdatesPage";
 
 // AUTO-COMPOSED by the per-route native authoring pass — entries are
 // merged per route from each accepted patch; hand edits are overwritten.
@@ -39,5 +40,6 @@ export const nativeRoutes: Record<string, ComponentType<NativeRouteProps>> = {
   "/groups/": GroupsPage,
   "/guide/habit-accountability/": GuideHabitAccountabilityPage,
   "/guide/start-a-group-habit-challenge/": GuideStartGroupHabitChallengePage,
+  "/updates/": UpdatesPage,
 };
 

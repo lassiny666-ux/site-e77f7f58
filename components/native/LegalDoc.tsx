@@ -7,6 +7,7 @@
 
 import { Section, Faq, Closing, inline } from "@/components/Layout";
 import { STRINGS_EN } from "@/lib/ui-strings";
+import type { ReactNode } from "react";
 
 export type LegalItem = { title?: string; body?: string };
 export type LegalTable = { head: string[]; rows: string[][] };
@@ -30,7 +31,7 @@ export type LegalContent = {
 
 const strings = STRINGS_EN;
 
-export function LegalDoc({ content }: { content: LegalContent }) {
+export function LegalDoc({ content, related }: { content: LegalContent; related?: ReactNode }) {
   return (
     <>
       <main id="main">
@@ -67,6 +68,7 @@ export function LegalDoc({ content }: { content: LegalContent }) {
             <Faq items={content.faq} />
           </Section>
         ) : null}
+        {related ? <p className="ght-doc-ctas">{related}</p> : null}
         <Closing
           title={strings.closingTitle}
           line={strings.closingLine}
