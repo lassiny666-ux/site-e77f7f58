@@ -1,7 +1,7 @@
 // The home page: the create-group tool first — one compact H1 line and the
 // tool, nothing above it — then the approved sections in the copy's order:
-// what the tool takes, how a cycle runs (beside a month of the check-in
-// wall image), the questions, and one closing action back to the tool.
+// what the tool takes, how a cycle runs (with a month of the check-in wall
+// spanning below the steps), the questions, and one closing action back to the tool.
 
 import { HeroTool, Section, Points, Faq, Closing, inline } from "@/components/Layout";
 import { SiteHeader, SiteFooter } from "@/components/site/SiteChrome";
@@ -62,11 +62,14 @@ export default function HomePage({ route, content }: NativeRouteProps) {
           }
           if (section.id === "how-it-works") {
             return (
-              <Section key={section.id} id="how-it-works" title={section.title} lead={inline(section.body)} aside={<StreakFigure strings={strings} />}>
+              <Section key={section.id} id="how-it-works" title={section.title} lead={inline(section.body)}>
                 <Points
                   ordered
                   items={(section.steps ?? []).map((step) => ({ title: step.title, text: step.body, key: step.title }))}
                 />
+                {/* The example month spans the section below the steps (not a
+                    half-empty aside column beside them at desktop width). */}
+                <StreakFigure strings={strings} />
               </Section>
             );
           }
