@@ -22,7 +22,7 @@
         },
         {
           "title": "May 28, 2025 — New guide page: Habit Accountability",
-          "body": "A second guide joined the site: why shared tracking keeps a group consistent, how to size a group, and how hidden stakes and the archive make it stick. Members deciding whether a group challenge is worth joining can read it before they commit."
+          "body": "A second guide joined the site: why shared tracking keeps a group consistent, how to size a group, and how hidden stakes and the archive make it stick. Members deciding whether a group challenge is worth joining can read it before they commit. The stakes section leans on the commitment-contract field trials — in [Giné, Karlan and Zinman's CARES study](https://www.aeaweb.org/articles?id=10.1257/app.2.4.213), smokers who staked a deposit on quitting stayed off cigarettes months after the stakes stopped — the same write-it-before-you-start principle the tracker's hidden rewards and forfeits follow."
         },
         {
           "title": "May 12, 2025 — Fix: invite links no longer break on long group names",
@@ -42,20 +42,14 @@
       "id": "next-up",
       "title": "What we're building next",
       "body": "Work in progress, in the order we expect to ship it. Each of these changes the daily experience of a running group, so each gets tested inside real groups before it ships — an entry moves up from this list to the log above when it's live.",
-      "items": [
-        {
-          "title": "Shared plans, cleaner",
-          "body": "Every member's plan entries on one screen at the start of a round, so the group opens a cycle with the standard already agreed — no more reading plans one profile at a time."
-        },
-        {
-          "title": "A group board built for glancing",
-          "body": "The all-members progress view reworked so a whole group's day reads at a glance: who has checked in, who hasn't, and whose streak is on the line today."
-        },
-        {
-          "title": "Cycle check-ins that ask less",
-          "body": "Faster daily entries for members mid-cycle — the two-line check-in stays, the clicking around it goes."
-        }
-      ]
+      "table": {
+        "head": ["Planned change", "Why it matters"],
+        "rows": [
+          ["Shared plans, cleaner", "Every member's plan entries on one screen at the start of a round, so the group opens a cycle with the standard already agreed — no more reading plans one profile at a time."],
+          ["A group board built for glancing", "The all-members progress view reworked so a whole group's day reads at a glance: who has checked in, who hasn't, and whose streak is on the line today."],
+          ["Cycle check-ins that ask less", "Faster daily entries for members mid-cycle — the two-line check-in stays, the clicking around it goes."]
+        ]
+      }
     },
     {
       "id": "free-plan",
@@ -71,20 +65,14 @@
       "id": "release-notes-format",
       "title": "How release notes are written here",
       "body": "Every entry in the log above has three parts, always the same three, so you can scan the page in one pass:",
-      "items": [
-        {
-          "title": "The date",
-          "body": "When it went live — the newest entry sits at the top, so the gap between your last visit and now is one scroll."
-        },
-        {
-          "title": "What changed",
-          "body": "The change itself, named plainly — a new page, a guide update, or a fix to something that was broken."
-        },
-        {
-          "title": "Who it helps",
-          "body": "The organizer or the member the change serves, and the moment in their group where it shows up. A change that helps nobody in a real group doesn't get an entry."
-        }
-      ]
+      "table": {
+        "head": ["Part", "What it is"],
+        "rows": [
+          ["The date", "When it went live — the newest entry sits at the top, so the gap between your last visit and now is one scroll."],
+          ["What changed", "The change itself, named plainly — a new page, a guide update, or a fix to something that was broken."],
+          ["Who it helps", "The organizer or the member the change serves, and the moment in their group where it shows up. A change that helps nobody in a real group doesn't get an entry."]
+        ]
+      }
     }
   ],
   "faqTitle": "Questions about updates",
