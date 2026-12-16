@@ -37,7 +37,7 @@ export default function ContactPage({ route, content }: NativeRouteProps) {
           <div className="ss-hero-head">
             <h1 id="contact-title" className="text-display">{copy.h1 ?? "Contact"}</h1>
           </div>
-          {copy.heroText ? <p className="contact-lede">{copy.heroText}</p> : null}
+          {copy.heroText ? <p className="ss-lead contact-lede">{copy.heroText}</p> : null}
           <div className="contact-hero-ctas">
             {(copy.ctas ?? []).map((cta) => (
               <a key={cta.label} className={cta.primary ? "ss-primary" : "ss-secondary"} href={cta.href}>
