@@ -12,10 +12,15 @@ import { Section, Faq, Closing, inline } from "@/components/Layout";
 import { STRINGS_EN } from "@/lib/ui-strings";
 import { siteConfig } from "@/lib/site-config";
 import type { ReactNode } from "react";
-import type { LegalContent } from "./LegalDoc";
+import type { LegalContent, LegalTable } from "./LegalDoc";
 import type { NativeRouteProps } from "./registry";
 
 const strings = STRINGS_EN;
+
+/** A table shares a row with the prose only while it is short: three rows or fewer and no long cell. A taller one beside a short paragraph strands the prose in a half-empty row, so it leads above the table instead. */
+function tableFitsAside(table: LegalTable): boolean {
+  return table.rows.length <= 3 && table.rows.every((row) => row.every((cell) => cell.length <= 60));
+}
 
 export function GuideDocBody({ doc, related, closingId }: { doc: LegalContent; related?: ReactNode; closingId?: string }) {
   return (
@@ -33,47 +38,51 @@ export function GuideDocBody({ doc, related, closingId }: { doc: LegalContent; r
           </p>
         ) : null}
       </div>
-      {(doc.sections ?? []).map((section, index) => (
-        <Section
-          key={section.id ?? index}
-          id={section.id}
-          title={section.title}
-          // A section's own table is what belongs beside its prose, so the
-          // section never leaves the page's right half empty (the kit's
-          // Section rule). It keeps its anchor for links that point at it.
-          aside={
-            section.table ? (
-              <div className="ss-scroll">
-                <table className="ss-table" id={section.tableId}>
-                  <thead>
-                    <tr>{section.table.head.map((cell) => <th key={cell}>{cell}</th>)}</tr>
-                  </thead>
-                  <tbody>
-                    {section.table.rows.map((row) => (
-                      <tr key={row[0]}>
-                        {row.map((cell) => <td key={cell}>{cell}</td>)}
-                      </tr>
-                    ))}
-                  </tbody>
-                </table>
-              </div>
-            )
-            : undefined
-          }
-        >
-          {section.body ? inline(section.body) : null}
-          {section.items?.length ? (
-            <ul className="ght-doc-list">
-              {section.items.map((item) => (
-                <li key={item.title} id={(item as { id?: string }).id}>
-                  <strong>{item.title}</strong>
-                  <span>{inline(item.body ?? "")}</span>
-                </li>
-              ))}
-            </ul>
-          ) : null}
-        </Section>
-      ))}
+      {(doc.sections ?? []).map((section, index) => {
+        // A section's own table sits beside its prose only while it is compact
+        // enough to share the row with it; a taller one beside a short
+        // paragraph strands the prose above half an empty screen. There it
+        // leads: prose full width first, the table below it. Either way the
+        // table keeps its anchor for links that point at it.
+        const table = section.table ? (
+          <div className="ss-scroll">
+            <table className="ss-table" id={section.tableId}>
+              <thead>
+                <tr>{section.table.head.map((cell) => <th key={cell}>{cell}</th>)}</tr>
+              </thead>
+              <tbody>
+                {section.table.rows.map((row) => (
+                  <tr key={row[0]}>
+                    {row.map((cell) => <td key={cell}>{cell}</td>)}
+                  </tr>
+                ))}
+              </tbody>
+            </table>
+          </div>
+        ) : null;
+        const aside = section.table && tableFitsAside(section.table) ? table : undefined;
+        return (
+          <Section
+            key={section.id ?? index}
+            id={section.id}
+            title={section.title}
+            aside={aside}
+          >
+            {section.body ? inline(section.body) : null}
+            {table && !aside ? table : null}
+            {section.items?.length ? (
+              <ul className="ght-doc-list">
+                {section.items.map((item) => (
+                  <li key={item.title} id={(item as { id?: string }).id}>
+                    <strong>{item.title}</strong>
+                    <span>{inline(item.body ?? "")}</span>
+                  </li>
+                ))}
+              </ul>
+            ) : null}
+          </Section>
+        );
+      })}
       {doc.faq?.length ? (
         <Section id="faq" title={doc.faqTitle ?? strings.guideFaqTitle}>
           <Faq items={doc.faq} />
