@@ -66,7 +66,25 @@
     {
       "id": "free-plan",
       "title": "What each release means for the free plan",
-      "body": "Every release is checked against one rule: nothing gets taken away from the free plan. Creating a group, joining by invite link, the daily check-in, seeing every member's progress, the cycle end archive and the hidden reward reveal all stay free — the group habit challenge core is not a feature we move behind a paywall later. Paid work is additive: organizer-level management like running several groups and keeping long archives is what the organizer subscription buys, never something a free group loses in an update. And if you do choose to pay, the [refund policy](/refund/) applies to that subscription on the same terms as the day you subscribed — updates don't move the goalposts. Before writing to us about something missing, check the group habit tracker updates above — if it shipped recently, its entry explains it first."
+      "body": "Every release is checked against one rule: nothing gets taken away from the free plan. What that means for your group:",
+      "items": [
+        {
+          "title": "The core stays free",
+          "body": "Creating a group, joining by invite link, the daily check-in, seeing every member's progress, the cycle end archive and the hidden reward reveal — the group habit challenge core is not a feature we move behind a paywall later."
+        },
+        {
+          "title": "Paid work is additive",
+          "body": "Organizer-level management like running several groups and keeping long archives is what the organizer subscription buys, never something a free group loses in an update."
+        },
+        {
+          "title": "Updates don't move the goalposts",
+          "body": "If you do choose to pay, the [refund policy](/refund/) applies to that subscription on the same terms as the day you subscribed."
+        },
+        {
+          "title": "Check the log before you write",
+          "body": "Before writing to us about something missing, check the group habit tracker updates above — if it shipped recently, its entry explains it first."
+        }
+      ]
     },
     {
       "id": "tell-us",

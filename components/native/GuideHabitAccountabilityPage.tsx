@@ -34,7 +34,33 @@ export function GuideDocBody({ doc, related, closingId }: { doc: LegalContent; r
         ) : null}
       </div>
       {(doc.sections ?? []).map((section, index) => (
-        <Section key={section.id ?? index} id={section.id} title={section.title}>
+        <Section
+          key={section.id ?? index}
+          id={section.id}
+          title={section.title}
+          // A section's own table is what belongs beside its prose, so the
+          // section never leaves the page's right half empty (the kit's
+          // Section rule). It keeps its anchor for links that point at it.
+          aside={
+            section.table ? (
+              <div className="ss-scroll">
+                <table className="ss-table" id={section.tableId}>
+                  <thead>
+                    <tr>{section.table.head.map((cell) => <th key={cell}>{cell}</th>)}</tr>
+                  </thead>
+                  <tbody>
+                    {section.table.rows.map((row) => (
+                      <tr key={row[0]}>
+                        {row.map((cell) => <td key={cell}>{cell}</td>)}
+                      </tr>
+                    ))}
+                  </tbody>
+                </table>
+              </div>
+            )
+            : undefined
+          }
+        >
           {section.body ? inline(section.body) : null}
           {section.items?.length ? (
             <ul className="ght-doc-list">
@@ -45,20 +71,6 @@ export function GuideDocBody({ doc, related, closingId }: { doc: LegalContent; r
                 </li>
               ))}
             </ul>
-          ) : null}
-          {section.table ? (
-            <table className="ss-table" id={section.tableId}>
-              <thead>
-                <tr>{section.table.head.map((cell) => <th key={cell}>{cell}</th>)}</tr>
-              </thead>
-              <tbody>
-                {section.table.rows.map((row) => (
-                  <tr key={row[0]}>
-                    {row.map((cell) => <td key={cell}>{cell}</td>)}
-                  </tr>
-                ))}
-              </tbody>
-            </table>
           ) : null}
         </Section>
       ))}
