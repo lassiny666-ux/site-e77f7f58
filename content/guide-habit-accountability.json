@@ -29,7 +29,21 @@
     {
       "id": "how-shared-tracking-works",
       "title": "Picking partners and a group size that lasts",
-      "body": "You don't need a crowd. A single accountability partner is enough to change behaviour for a lot of people — two grids side by side, each of you looking for the other's habit check-in — and most groups settle between three and eight members, small enough that everyone actually reads the board. Separate circles deserve separate groups too: workout buddies and a study group read the same board for different reasons, and in a catch-all group a check-in means little to half the members. A habit accountability group works when every member cares about the habit being tracked, not merely about the people in it — so pick partners who would miss your streak, and keep one small group per circle. The table below is the rule of thumb.",
+      "body": "You don't need a crowd — a single accountability partner is enough to change behaviour for a lot of people: two grids side by side, each of you looking for the other's habit check-in. How big a group should be, and who belongs in it (the table is the rule of thumb):",
+      "items": [
+        {
+          "title": "Three to eight members",
+          "body": "Most groups settle here — small enough that everyone actually reads the board."
+        },
+        {
+          "title": "One circle, one small group",
+          "body": "Workout buddies and a study group read the same board for different reasons; in a catch-all group a check-in means little to half the members."
+        },
+        {
+          "title": "Pick partners who would miss your streak",
+          "body": "A habit accountability group works when every member cares about the habit being tracked, not merely about the people in it."
+        }
+      ],
       "table": {
         "head": [
           "Group size",
