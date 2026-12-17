@@ -60,6 +60,90 @@
       ]
     },
     {
+      "id": "examples",
+      "title": "What you can run together: real challenge examples",
+      "body": "A habit tracker with friends only keeps anyone honest when the challenge is concrete: a number a day, so a check-in is either done or it isn't. These group habit challenge formats all fit one cycle of this tracker — pick the length that matches the habit, from a week to a year.",
+      "items": [
+        {
+          "title": "Run or walk a set distance",
+          "body": "Three kilometres a day for a monthly round. Each member logs the day's distance as their check-in, so a short day is visible immediately."
+        },
+        {
+          "title": "Read before bed",
+          "body": "Twenty pages a night for a month. Pages are easy to count, which keeps the evening check-in down to one tap."
+        },
+        {
+          "title": "Three gym sessions a week",
+          "body": "A weekly cycle. The daily note says which of the three sessions today's was, and the week's grid shows the pattern."
+        },
+        {
+          "title": "Fifteen minutes of a language",
+          "body": "A quarter-long round. The daily note is a good place for the new phrase learned, so the round doubles as a record."
+        },
+        {
+          "title": "Five hundred words a day",
+          "body": "A writing group, one month. Members log the word count in the note; the archive keeps the whole month's numbers."
+        },
+        {
+          "title": "Lights out by eleven",
+          "body": "A sleep round for a dorm or a shift team. A quarterly cycle suits it — the streak is what matters, not daily detail."
+        }
+      ]
+    },
+    {
+      "id": "vs-chat-sheet",
+      "title": "Why this beats a group chat and a shared spreadsheet",
+      "body": "Most groups start in a chat and a table one member volunteers to keep. A shared habit tracker does that bookkeeping by itself — and the record only moves when somebody actually checks in, which is exactly what you want it to measure.",
+      "table": {
+        "columns": ["A group chat", "A shared sheet", "This tracker"],
+        "rows": [
+          {
+            "label": "Who keeps the record current",
+            "cells": [
+              "Nobody — promises and excuses scroll away",
+              "One volunteer, and it usually goes stale by week two",
+              "Every member taps their own check-in"
+            ]
+          },
+          {
+            "label": "Where today stands at a glance",
+            "cells": [
+              "Buried under everything sent since yesterday",
+              "Only as current as the volunteer's last edit",
+              "The group wall shows today's grid as it is"
+            ]
+          },
+          {
+            "label": "Streaks and completion counts",
+            "cells": [
+              "Counted by nobody",
+              "Formulas someone has to write and maintain",
+              "Counted from the check-ins automatically"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "one-thing",
+      "title": "One thing: group check-ins, done properly",
+      "body": "This group habit tracker does a single job — a group of friends checking in together — and, as a habit tracker online rather than an app, it keeps no feed, no in-app chat, no public profiles and no leaderboard beyond the group wall. That scope is why the first screen is already the tool, and why this stays a free group habit tracker for the whole group: members join with the invite link and a name, no sign-up, and each check-in takes one tap.",
+      "items": [
+        {
+          "title": "No feed",
+          "body": "Nothing to scroll past before your own check-in; the wall shows plans and progress, not posts."
+        },
+        {
+          "title": "No chat inside",
+          "body": "Your group already has a place to talk; the tool stays out of that and keeps the invite link for it."
+        },
+        {
+          "title": "One screen per job",
+          "body": "Create, check in, review: each is one screen, so the whole round trip fits a lunch break."
+        }
+      ]
+    },
+    {
       "id": "faq",
       "title": "Questions before you start",
       "body": "The four things people ask before they create their first group."

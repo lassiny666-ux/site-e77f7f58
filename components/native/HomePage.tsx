@@ -11,7 +11,7 @@ import { GroupChallengeTool } from "./GroupChallengeTool";
 import type { NativeRouteProps } from "./registry";
 
 type HomeItem = { title: string; body: string };
-type HomeSection = { id: string; title?: string; body?: string; items?: HomeItem[]; steps?: HomeItem[] };
+type HomeSection = { id: string; title?: string; body?: string; items?: HomeItem[]; steps?: HomeItem[]; table?: { columns: string[]; rows: Array<{ label: string; cells: string[] }> } };
 type HomeContent = {
   h1: string;
   lastUpdated?: string;
@@ -70,6 +70,35 @@ export default function HomePage({ route, content }: NativeRouteProps) {
                 {/* The example month spans the section below the steps (not a
                     half-empty aside column beside them at desktop width). */}
                 <StreakFigure strings={strings} />
+              </Section>
+            );
+          }
+          if (section.id === "vs-chat-sheet") {
+            const table = section.table;
+            return (
+              <Section key={section.id} id={section.id} title={section.title} lead={inline(section.body)}>
+                <div className="ss-scroll">
+                  <table className="ss-table">
+                    <thead>
+                      <tr>
+                        <th scope="col" aria-label="What you need" />
+                        {(table?.columns ?? []).map((column) => (
+                          <th key={column} scope="col">{column}</th>
+                        ))}
+                      </tr>
+                    </thead>
+                    <tbody>
+                      {(table?.rows ?? []).map((row) => (
+                        <tr key={row.label}>
+                          <th scope="row">{row.label}</th>
+                          {row.cells.map((cell, index) => (
+                            <td key={index}>{cell}</td>
+                          ))}
+                        </tr>
+                      ))}
+                    </tbody>
+                  </table>
+                </div>
               </Section>
             );
           }
