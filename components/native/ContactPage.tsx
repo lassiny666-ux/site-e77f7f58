@@ -7,6 +7,7 @@
 import { Section, inline } from "@/components/Layout";
 import { SiteHeader, SiteFooter } from "@/components/site/SiteChrome";
 import { siteConfig } from "@/lib/site-config";
+import { formatUpdated } from "@/lib/format-date";
 import { STRINGS_EN } from "@/lib/ui-strings";
 import { ContactForm } from "./ContactForm";
 import type { NativeRouteProps } from "./registry";
@@ -16,6 +17,7 @@ type ContactSection = { id: string; title?: string; body?: string; items?: Conta
 type ContactContent = {
   h1?: string;
   heroText?: string;
+  lastUpdated?: string;
   ctas?: Array<{ label: string; href: string; primary?: boolean }>;
   sections?: ContactSection[];
   faq?: Array<{ question: string; answer: string }>;
@@ -45,6 +47,11 @@ export default function ContactPage({ route, content }: NativeRouteProps) {
               </a>
             ))}
           </div>
+          {copy.lastUpdated ? (
+            <p className="ght-updated">
+              Last updated: <time dateTime={copy.lastUpdated}>{formatUpdated(copy.lastUpdated)}</time>
+            </p>
+          ) : null}
         </section>
 
         {whatToWrite ? (

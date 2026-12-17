@@ -12,7 +12,7 @@
   ],
   "sections": [
     {
-      "id": "what-accountability-adds",
+      "id": "why-accountability-works",
       "title": "What accountability adds that willpower cannot",
       "body": "Willpower only has to lose once a day; accountability has to be beaten in front of people. The hardest part of any habit isn't doing the thing — it's doing it on the days nobody would notice if you didn't, and habit accountability closes exactly that gap: when your progress is visible to people who know you, a skipped day stops being a private decision and becomes a visible one, and that small social cost tips most days toward showing up. The arrangement is built on purpose rather than left to mood — you agree in advance what counts as showing up, who can see it and what a miss costs — so the pull keeps working on the days motivation doesn't.",
       "items": [
@@ -27,29 +27,57 @@
       ]
     },
     {
-      "id": "partners-and-group-size",
+      "id": "how-shared-tracking-works",
       "title": "Picking partners and a group size that lasts",
-      "body": "You don't need a crowd. A single accountability partner is enough to change behaviour for a lot of people — two grids side by side, each of you looking for the other's habit check-in — and most groups settle between three and eight members, small enough that everyone actually reads the board. Beyond that the board stays readable but the personal pull of being seen thins out. Separate circles deserve separate groups too: workout buddies and a study group read the same board for different reasons, and in a catch-all group a check-in means little to half the members. A habit accountability group works when every member cares about the habit being tracked, not merely about the people in it — so pick partners who would miss your streak, and keep one small group per circle. The table below is the rule of thumb.",
+      "body": "You don't need a crowd. A single accountability partner is enough to change behaviour for a lot of people — two grids side by side, each of you looking for the other's habit check-in — and most groups settle between three and eight members, small enough that everyone actually reads the board. Separate circles deserve separate groups too: workout buddies and a study group read the same board for different reasons, and in a catch-all group a check-in means little to half the members. A habit accountability group works when every member cares about the habit being tracked, not merely about the people in it — so pick partners who would miss your streak, and keep one small group per circle. The table below is the rule of thumb.",
       "table": {
-        "head": ["Group size", "What happens on the board"],
+        "head": [
+          "Group size",
+          "What happens on the board"
+        ],
         "rows": [
-          ["2 (one accountability partner)", "Two grids side by side — each habit check-in is seen by the one person who cares most about it."],
-          ["3–8", "The sweet spot: the board stays readable and every member's habit check-in still gets read."],
-          ["9 or more", "The board still works, but the personal pull of being seen thins out — split each circle into its own small group."]
+          [
+            "2 (one accountability partner)",
+            "Two grids side by side — each habit check-in is seen by the one person who cares most about it."
+          ],
+          [
+            "3–8",
+            "The sweet spot: the board stays readable and every member's habit check-in still gets read."
+          ],
+          [
+            "9 or more",
+            "The board still works, but the personal pull of being seen thins out — split each circle into its own small group."
+          ]
         ]
-      }
+      },
+      "tableId": "examples"
     },
     {
-      "id": "check-in-cadence",
+      "id": "weekly-cycles",
       "title": "A check-in cadence that survives busy weeks",
       "body": "A habit check-in only holds if it costs seconds and needs no deciding. The cadence below is what keeps a group's board alive through the weeks when everyone is busy at once.",
       "table": {
-        "head": ["Moment", "What the board shows"],
+        "head": [
+          "Moment",
+          "What the board shows"
+        ],
         "rows": [
-          ["Day 1", "Every member's plan entries go up before the first check-in — the round starts with the standard already agreed."],
-          ["Each day", "A two-line entry per plan: what you did, and one note on how it went."],
-          ["A missed day", "One honest line in the log — the miss script written in advance applies, so no negotiation in the group chat."],
-          ["Cycle end", "The round seals read-only and archives with everyone's full check-in record."]
+          [
+            "Day 1",
+            "Every member's plan entries go up before the first check-in — the round starts with the standard already agreed."
+          ],
+          [
+            "Each day",
+            "A two-line entry per plan: what you did, and one note on how it went."
+          ],
+          [
+            "A missed day",
+            "One honest line in the log — the miss script written in advance applies, so no negotiation in the group chat."
+          ],
+          [
+            "Cycle end",
+            "The round seals read-only and archives with everyone's full check-in record."
+          ]
         ]
       },
       "items": [
@@ -68,15 +96,27 @@
       ]
     },
     {
-      "id": "hidden-stakes",
+      "id": "hidden-rewards",
       "title": "Why stakes hidden until the cycle end work",
       "body": "A habit commitment contract — a reward and a forfeit written before the round opens and sealed until it closes — is a [commitment device](https://en.wikipedia.org/wiki/Commitment_device): an arrangement made while the outcome is still unknown that makes the cost of quitting real later. The sealing is not a gimmick; it is what makes the contract hold. Because the terms stay hidden from every member — you included — until the cycle ends, there is no mid-cycle posturing and no renegotiating; nobody can quietly soften a forfeit they now expect to pay, and nobody can perform for a reward they have already read. One reveal, at cycle end, with everyone unlocking together next to the results, keeps the stakes playful rather than punitive.",
       "table": {
-        "head": ["Stage", "Who can read the reward or forfeit"],
+        "head": [
+          "Stage",
+          "Who can read the reward or forfeit"
+        ],
         "rows": [
-          ["Before the cycle opens", "Its writer alone — the terms are set while the outcome is still unknown."],
-          ["While the cycle runs", "Nobody — sealed from every member, the writer included, so there is no mid-cycle renegotiating and no performing for a reward already read."],
-          ["When the cycle ends", "Everyone, unlocking together next to the results — one reveal keeps the stakes playful rather than punitive."]
+          [
+            "Before the cycle opens",
+            "Its writer alone — the terms are set while the outcome is still unknown."
+          ],
+          [
+            "While the cycle runs",
+            "Nobody — sealed from every member, the writer included, so there is no mid-cycle renegotiating and no performing for a reward already read."
+          ],
+          [
+            "When the cycle ends",
+            "Everyone, unlocking together next to the results — one reveal keeps the stakes playful rather than punitive."
+          ]
         ]
       },
       "items": [
@@ -91,21 +131,36 @@
       ]
     },
     {
-      "id": "review-the-archive",
+      "id": "archive-past-cycles",
       "title": "Review the whole group's record in the archive",
       "body": "When a cycle closes it is archived read-only, and the archive keeps everyone's records: each member's plans, their full check-in record and the rewards and forfeits that unlocked, filterable by month and by cycle length so any past round can be opened again. That record is the part most groups never use. Spend ten minutes in it together after each round — who held the longest streak, where the streaks broke, which rule nobody needed — and carry the conclusions into the next round's rules before the group starts it. Reviewing the whole group's history is what makes the second cycle better than the first, and it is why the archive is worth keeping rather than wiping.",
       "table": {
-        "head": ["The archive keeps", "What ten minutes together in it answers"],
+        "head": [
+          "The archive keeps",
+          "What ten minutes together in it answers"
+        ],
         "rows": [
-          ["Each member's plans", "What everyone actually committed to that round — reread before writing the next round's rules."],
-          ["Full check-in records", "Who held the longest streak, and where the streaks broke."],
-          ["Unlocked rewards and forfeits", "Which rules nobody needed, and what each one that fired actually cost."],
-          ["Filters by month and cycle length", "Pull up a weekly challenge from March or a monthly one from last year in seconds."]
+          [
+            "Each member's plans",
+            "What everyone actually committed to that round — reread before writing the next round's rules."
+          ],
+          [
+            "Full check-in records",
+            "Who held the longest streak, and where the streaks broke."
+          ],
+          [
+            "Unlocked rewards and forfeits",
+            "Which rules nobody needed, and what each one that fired actually cost."
+          ],
+          [
+            "Filters by month and cycle length",
+            "Pull up a weekly challenge from March or a monthly one from last year in seconds."
+          ]
         ]
       }
     },
     {
-      "id": "bring-your-group-into-the-tracker",
+      "id": "cta",
       "title": "Bring your group into the tracker",
       "body": "Everything on this page runs on the [homepage tracker](/): create a group and every member sees each other's plans and check-ins, rewards and forfeits auto-unlock when the cycle ends, and the archives keep everyone's records to review together. [Create your group](/) and let the first check-in do the persuading."
     }
@@ -117,7 +172,7 @@
     },
     {
       "question": "How big should a group be?",
-      "answer": "Small enough that everyone actually reads the board — a handful of people up to around eight works best. Beyond that, the board stays useful but the personal pull of being seen weakens."
+      "answer": "Small enough that everyone actually reads the board — a handful of people up to around eight works best. Past eight, open one group per circle instead of one big board — two small groups can run the same weekly cycle in parallel, and every board keeps getting read."
     },
     {
       "question": "Do members need an account to join?",

@@ -17,7 +17,7 @@ import type { NativeRouteProps } from "./registry";
 
 const strings = STRINGS_EN;
 
-export function GuideDocBody({ doc, related }: { doc: LegalContent; related?: ReactNode }) {
+export function GuideDocBody({ doc, related, closingId }: { doc: LegalContent; related?: ReactNode; closingId?: string }) {
   return (
     <main id="main">
       <div className="ss-container ght-doc-head">
@@ -47,7 +47,7 @@ export function GuideDocBody({ doc, related }: { doc: LegalContent; related?: Re
             </ul>
           ) : null}
           {section.table ? (
-            <table className="ss-table">
+            <table className="ss-table" id={section.tableId}>
               <thead>
                 <tr>{section.table.head.map((cell) => <th key={cell}>{cell}</th>)}</tr>
               </thead>
@@ -69,6 +69,7 @@ export function GuideDocBody({ doc, related }: { doc: LegalContent; related?: Re
       ) : null}
       {related ? <p className="ght-doc-ctas">{related}</p> : null}
       <Closing
+        id={closingId}
         title={strings.closingTitle}
         line={strings.closingLine}
         action={
