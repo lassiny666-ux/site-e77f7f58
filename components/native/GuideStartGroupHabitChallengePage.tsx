@@ -16,7 +16,7 @@ export default function GuideStartGroupHabitChallengePage({ route, content }: Na
   return (
     <>
       <SiteHeader config={siteConfig} currentPath={route.path} />
-      <GuideDocBody doc={content as unknown as LegalContent} />
+      <GuideDocBody doc={content as unknown as LegalContent} closingId="start-your-challenge" />
       <SiteFooter config={siteConfig} />
     </>
   );

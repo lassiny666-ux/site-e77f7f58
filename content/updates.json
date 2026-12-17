@@ -14,7 +14,7 @@
     {
       "id": "recent-updates",
       "title": "What has changed recently",
-      "body": "Newest first. Each entry follows the release notes format described at the bottom of this page: a date, what changed, and who it helps.",
+      "body": "Newest first. Each entry follows the release notes format described at the bottom of this page: a date, what changed, and who it helps. The group habit tracker updates below name the screen or guide they changed, so you can jump from an entry straight to the page it describes.",
       "items": [
         {
           "title": "June 10, 2025 — Past-cycle archive gets a filter by cycle length",
@@ -41,36 +41,60 @@
     {
       "id": "next-up",
       "title": "What we're building next",
-      "body": "Work in progress, in the order we expect to ship it. Each of these changes the daily experience of a running group, so each gets tested inside real groups before it ships — an entry moves up from this list to the log above when it's live.",
+      "body": "Work in progress, in the order we expect to ship it. Each of these changes the daily experience of a running group, so each gets tested inside real groups before it ships — an entry moves up from this list to the log above when it's live. One row here usually becomes one dated entry above, because group habit tracker updates ship one change at a time rather than bundled into a version number.",
       "table": {
-        "head": ["Planned change", "Why it matters"],
+        "head": [
+          "Planned change",
+          "Why it matters"
+        ],
         "rows": [
-          ["Shared plans, cleaner", "Every member's plan entries on one screen at the start of a round, so the group opens a cycle with the standard already agreed — no more reading plans one profile at a time."],
-          ["A group board built for glancing", "The all-members progress view reworked so a whole group's day reads at a glance: who has checked in, who hasn't, and whose streak is on the line today."],
-          ["Cycle check-ins that ask less", "Faster daily entries for members mid-cycle — the two-line check-in stays, the clicking around it goes."]
+          [
+            "Shared plans, cleaner",
+            "Every member's plan entries on one screen at the start of a round, so the group opens a cycle with the standard already agreed — no more reading plans one profile at a time."
+          ],
+          [
+            "A group board built for glancing",
+            "The all-members progress view reworked so a whole group's day reads at a glance: who has checked in, who hasn't, and whose streak is on the line today."
+          ],
+          [
+            "Cycle check-ins that ask less",
+            "Faster daily entries for members mid-cycle — the two-line check-in stays, the clicking around it goes."
+          ]
         ]
       }
     },
     {
       "id": "free-plan",
       "title": "What each release means for the free plan",
-      "body": "Every release is checked against one rule: nothing gets taken away from the free plan. Creating a group, joining by invite link, the daily check-in, seeing every member's progress, the cycle end archive and the hidden reward reveal all stay free — the group habit challenge core is not a feature we move behind a paywall later. Paid work is additive: organizer-level management like running several groups and keeping long archives is what the organizer subscription buys, never something a free group loses in an update. And if you do choose to pay, the [refund policy](/refund/) applies to that subscription on the same terms as the day you subscribed — updates don't move the goalposts."
+      "body": "Every release is checked against one rule: nothing gets taken away from the free plan. Creating a group, joining by invite link, the daily check-in, seeing every member's progress, the cycle end archive and the hidden reward reveal all stay free — the group habit challenge core is not a feature we move behind a paywall later. Paid work is additive: organizer-level management like running several groups and keeping long archives is what the organizer subscription buys, never something a free group loses in an update. And if you do choose to pay, the [refund policy](/refund/) applies to that subscription on the same terms as the day you subscribed — updates don't move the goalposts. Before writing to us about something missing, check the group habit tracker updates above — if it shipped recently, its entry explains it first."
     },
     {
       "id": "tell-us",
       "title": "Tell us what to build next",
-      "body": "The strongest feature requests come from one sentence: \"every day in our group we do X, and our free allowance stops us at Y.\" Tell us what you use daily in your group's habit challenge and where it rubs — that daily friction, not a feature list, is what we build against. Send it through the [contact page](/contact/); requests that name a real daily moment get read first, and ones we ship get their date in the log above."
+      "body": "The strongest feature requests come from one sentence: \"every day in our group we do X, and our free allowance stops us at Y.\" Tell us what you use daily in your group's habit challenge and where it rubs — that daily friction, not a feature list, is what we build against. Send it through the [contact page](/contact/); requests that name a real daily moment get read first, and ones we ship get their date in the group habit tracker updates above."
     },
     {
       "id": "release-notes-format",
       "title": "How release notes are written here",
       "body": "Every entry in the log above has three parts, always the same three, so you can scan the page in one pass:",
       "table": {
-        "head": ["Part", "What it is"],
+        "head": [
+          "Part",
+          "What it is"
+        ],
         "rows": [
-          ["The date", "When it went live — the newest entry sits at the top, so the gap between your last visit and now is one scroll."],
-          ["What changed", "The change itself, named plainly — a new page, a guide update, or a fix to something that was broken."],
-          ["Who it helps", "The organizer or the member the change serves, and the moment in their group where it shows up. A change that helps nobody in a real group doesn't get an entry."]
+          [
+            "The date",
+            "When it went live — the newest entry sits at the top, so the gap between your last visit and now is one scroll."
+          ],
+          [
+            "What changed",
+            "The change itself, named plainly — a new page, a guide update, or a fix to something that was broken."
+          ],
+          [
+            "Who it helps",
+            "The organizer or the member the change serves, and the moment in their group where it shows up. A change that helps nobody in a real group doesn't get an entry."
+          ]
         ]
       }
     }

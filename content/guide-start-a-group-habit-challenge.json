@@ -12,12 +12,12 @@
   ],
   "sections": [
     {
-      "id": "why-group-challenge",
+      "id": "why-a-group-works",
       "title": "Why a group challenge beats checking in alone",
       "body": "Checking in alone depends on the days nobody would notice. A group challenge makes the noticing automatic: one shared board, everyone's plans and check-ins visible to everyone in the group. Learning how to start a group habit challenge is mostly sequencing — the five steps below run in order, and each one assumes the ones before it. They map one to one onto what the homepage tracker does: create the group, write the plans, seal the stakes, check in daily, archive the round."
     },
     {
-      "id": "step-1-group-and-cycle",
+      "id": "step-1-habit-and-cycle",
       "title": "Step 1: Set the group and the cycle (week, month, quarter or year)",
       "body": "A challenge needs a name and a finish line before anything else, or it drifts until people quietly stop.",
       "items": [
@@ -35,17 +35,38 @@
         }
       ],
       "table": {
-        "head": ["Cycle", "Best for", "What the tool works out"],
+        "head": [
+          "Cycle",
+          "Best for",
+          "What the tool works out"
+        ],
         "rows": [
-          ["Week", "A first round — the finish line stays in sight", "The end date, and the Day 1 counter that opens with the cycle"],
-          ["Month", "The usual habit round, once a weekly one has held", "The end date from the length you choose"],
-          ["Quarter", "Slower skills: a language, strength, study", "The end date across the quarter"],
-          ["Year", "An annual challenge with committed members", "The end date for the full year"]
+          [
+            "Week",
+            "A first round — the finish line stays in sight",
+            "The end date, and the Day 1 counter that opens with the cycle"
+          ],
+          [
+            "Month",
+            "The usual habit round, once a weekly one has held",
+            "The end date from the length you choose"
+          ],
+          [
+            "Quarter",
+            "Slower skills: a language, strength, study",
+            "The end date across the quarter"
+          ],
+          [
+            "Year",
+            "An annual challenge with committed members",
+            "The end date for the full year"
+          ]
         ]
-      }
+      },
+      "tableId": "challenge-ideas"
     },
     {
-      "id": "step-2-plans-and-goals",
+      "id": "step-2-visible-rules",
       "title": "Step 2: Each member writes their own plan and check-in goal",
       "body": "Send the invite link or join code the tool hands back; joining runs in the browser, nothing to install. Then everyone writes down what they are actually committing to.",
       "items": [

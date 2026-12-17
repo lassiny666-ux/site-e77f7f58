@@ -6,6 +6,7 @@
 import { HeroTool, Section, Points, Faq, Closing, inline } from "@/components/Layout";
 import { SiteHeader, SiteFooter } from "@/components/site/SiteChrome";
 import { siteConfig } from "@/lib/site-config";
+import { formatUpdated } from "@/lib/format-date";
 import { STRINGS_EN, type UiStrings } from "@/lib/ui-strings";
 import { GroupChallengeTool } from "./GroupChallengeTool";
 import type { NativeRouteProps } from "./registry";
@@ -30,14 +31,6 @@ function StreakFigure({ strings }: { strings: UiStrings }) {
       <figcaption>{strings.figureCaption}</figcaption>
     </figure>
   );
-}
-
-const UPDATED_MONTHS = ["January", "February", "March", "April", "May", "June", "July", "August", "September", "October", "November", "December"];
-
-// "2026-12-15" → "December 15, 2026", built by hand so server and client agree.
-function formatUpdated(iso: string): string {
-  const [y, m, d] = iso.split("-").map(Number);
-  return m && d ? `${UPDATED_MONTHS[m - 1]} ${d}, ${y}` : iso;
 }
 
 export default function HomePage({ route, content }: NativeRouteProps) {

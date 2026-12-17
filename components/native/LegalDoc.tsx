@@ -18,6 +18,8 @@ export type LegalSection = {
   items?: LegalItem[];
   /** A small comparison table the section's prose refers to, rendered in the site's table class. */
   table?: LegalTable;
+  /** The table's own anchor, when the plan or another page links to it. */
+  tableId?: string;
 };
 export type LegalContent = {
   h1?: string;
@@ -34,7 +36,7 @@ const strings = STRINGS_EN;
 export function LegalDoc({ content, related }: { content: LegalContent; related?: ReactNode }) {
   return (
     <>
-      <main id="main">
+      <main id="main" className="ght-doc">
         <div className="ss-container ght-doc-head">
           <h1>{content.h1}</h1>
           {content.heroText ? <p className="ght-doc-intro">{inline(content.heroText)}</p> : null}
@@ -49,9 +51,28 @@ export function LegalDoc({ content, related }: { content: LegalContent; related?
           ) : null}
         </div>
         {(content.sections ?? []).map((section, index) => (
-          <Section key={section.id ?? index} id={section.id} title={section.title}>
+          <Section
+            key={section.id ?? index}
+            id={section.id}
+            title={section.title}
+            // A section whose prose carries links cannot sit as a plain reading
+            // column: its list composes beside the prose instead, so the
+            // section never leaves the page's right half empty.
+            aside={section.body?.includes("](") && section.items?.length
+              ? (
+                <ul className="ght-doc-list">
+                  {section.items.map((item) => (
+                    <li key={item.title}>
+                      <strong>{item.title}</strong>
+                      <span>{inline(item.body ?? "")}</span>
+                    </li>
+                  ))}
+                </ul>
+              )
+              : undefined}
+          >
             {section.body ? inline(section.body) : null}
-            {section.items?.length ? (
+            {(!section.body || !section.body.includes("](")) && section.items?.length ? (
               <ul className="ght-doc-list">
                 {section.items.map((item) => (
                   <li key={item.title}>
