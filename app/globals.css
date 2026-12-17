@@ -462,8 +462,8 @@ input[type="checkbox"], input[type="radio"] { accent-color: var(--accent); width
 }
 
 /* ── Legal document pages: plain reading in the site's system ──────────── */
-.ght-doc { --ss-measure: 54ch; }
-.ght-doc-head { padding-top: 2.4rem; max-width: 78ch; }
+.ght-doc { --ss-measure: 46ch; }
+.ght-doc-head { padding-top: 2.4rem; max-width: 60ch; }
 .ght-doc-head h1 { font-size: var(--step-4); margin: 0 0 0.7rem; }
 .ght-doc-intro { color: var(--text-muted); font-size: var(--step-1); margin: 0; }
 .ght-doc-ctas { display: flex; gap: 1.1rem; flex-wrap: wrap; margin: 1rem 0 0; }
