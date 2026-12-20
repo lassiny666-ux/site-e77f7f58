@@ -12,23 +12,8 @@
   ],
   "sections": [
     {
-      "id": "why-accountability-works",
-      "title": "What accountability adds that willpower cannot",
-      "body": "Willpower only has to lose once a day; accountability has to be beaten in front of people. The hardest part of any habit isn't doing the thing — it's doing it on the days nobody would notice if you didn't, and habit accountability closes exactly that gap: when your progress is visible to people who know you, a skipped day stops being a private decision and becomes a visible one, and that small social cost tips most days toward showing up. The arrangement is built on purpose rather than left to mood — you agree in advance what counts as showing up, who can see it and what a miss costs — so the pull keeps working on the days motivation doesn't.",
-      "items": [
-        {
-          "title": "Decide what counts before Day 1",
-          "body": "Vague goals are how accountability groups dissolve. Settle the standard while enthusiasm is high — \\\"walked 20 minutes\\\", not \\\"moved my body\\\" — so a check-in later is a fact being reported, not a judgement being argued."
-        },
-        {
-          "title": "Make the miss visible, not fatal",
-          "body": "Agree that a missed day gets one honest line in the log (\"missed Tuesday — travel day, back tomorrow\"). A written miss costs the same thirty seconds as a normal entry and keeps the habit alive; two unlogged misses in a row is what actually ends it."
-        }
-      ]
-    },
-    {
       "id": "how-shared-tracking-works",
-      "title": "Picking partners and a group size that lasts",
+      "title": "How big the group should be: the sizes most likely to stick",
       "body": "You don't need a crowd — a single accountability partner is enough to change behaviour for a lot of people: two grids side by side, each of you looking for the other's habit check-in. How big a group should be, and who belongs in it (the table is the rule of thumb):",
       "items": [
         {
@@ -68,7 +53,7 @@
     },
     {
       "id": "weekly-cycles",
-      "title": "A check-in cadence that survives busy weeks",
+      "title": "Check-in cadence: how a busy week doesn't break the round",
       "body": "A habit check-in only holds if it costs seconds and needs no deciding. The cadence below is what keeps a group's board alive through the weeks when everyone is busy at once.",
       "table": {
         "head": [
@@ -110,8 +95,23 @@
       ]
     },
     {
+      "id": "why-accountability-works",
+      "title": "How to write a missed day so it doesn't count as a break",
+      "body": "Willpower only has to lose once a day; accountability has to be beaten in front of people. The hardest part of any habit isn't doing the thing — it's doing it on the days nobody would notice if you didn't, and habit accountability closes exactly that gap: when your progress is visible to people who know you, a skipped day stops being a private decision and becomes a visible one, and that small social cost tips most days toward showing up. The arrangement is built on purpose rather than left to mood — you agree in advance what counts as showing up, who can see it and what a miss costs — so the pull keeps working on the days motivation doesn't.",
+      "items": [
+        {
+          "title": "Decide what counts before Day 1",
+          "body": "Vague goals are how accountability groups dissolve. Settle the standard while enthusiasm is high — \"walked 20 minutes\", not \"moved my body\" — so a check-in later is a fact being reported, not a judgement being argued."
+        },
+        {
+          "title": "Make the miss visible, not fatal",
+          "body": "Agree that a missed day gets one honest line in the log (\"missed Tuesday — travel day, back tomorrow\"). A written miss costs the same thirty seconds as a normal entry and keeps the habit alive; two unlogged misses in a row is what actually ends it."
+        }
+      ]
+    },
+    {
       "id": "hidden-rewards",
-      "title": "Why stakes hidden until the cycle end work",
+      "title": "How to write the hidden rewards and forfeits, and when they unlock",
       "body": "A habit commitment contract — a reward and a forfeit written before the round opens and sealed until it closes — is a [commitment device](https://en.wikipedia.org/wiki/Commitment_device): an arrangement made while the outcome is still unknown that makes the cost of quitting real later. The sealing is not a gimmick; it is what makes the contract hold. Because the terms stay hidden from every member — you included — until the cycle ends, there is no mid-cycle posturing and no renegotiating; nobody can quietly soften a forfeit they now expect to pay, and nobody can perform for a reward they have already read. One reveal, at cycle end, with everyone unlocking together next to the results, keeps the stakes playful rather than punitive.",
       "table": {
         "head": [
@@ -179,6 +179,8 @@
       "body": "Everything on this page runs on the [homepage tracker](/): create a group and every member sees each other's plans and check-ins, rewards and forfeits auto-unlock when the cycle ends, and the archives keep everyone's records to review together. [Create your group](/) and let the first check-in do the persuading."
     }
   ],
+  "closingTitle": "Run one round in the tracker: create the group, set the cycle, write the hidden stakes, review the archive",
+  "closingLine": "The homepage tool takes this whole loop: open a group, share the invite link, and every member's plans, check-ins, unlocked stakes and past archives sit in one board.",
   "faq": [
     {
       "question": "What is habit accountability, in one sentence?",
