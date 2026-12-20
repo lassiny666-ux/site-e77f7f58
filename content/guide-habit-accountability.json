@@ -18,15 +18,15 @@
       "items": [
         {
           "title": "Three to eight members",
-          "body": "Most groups settle here — small enough that everyone actually reads the board."
+          "body": "Most groups settle here — small enough that everyone reads the board."
         },
         {
-          "title": "One circle, one small group",
-          "body": "Workout buddies and a study group read the same board for different reasons; in a catch-all group a check-in means little to half the members."
+          "title": "One circle, one group",
+          "body": "Workout buddies and a study group read the same board for different reasons — keep each circle in its own group."
         },
         {
           "title": "Pick partners who would miss your streak",
-          "body": "A habit accountability group works when every member cares about the habit being tracked, not merely about the people in it."
+          "body": "The group works when every member cares about the habit, not merely about the people in it."
         }
       ],
       "table": {
@@ -36,20 +36,20 @@
         ],
         "rows": [
           [
-            "2 (one accountability partner)",
-            "Two grids side by side — each habit check-in is seen by the one person who cares most about it."
+            "2 (one partner)",
+            "Two grids side by side; each entry seen by the one partner."
           ],
           [
             "3–8",
-            "The sweet spot: the board stays readable and every member's habit check-in still gets read."
+            "Sweet spot: the board stays readable, every check-in read."
           ],
           [
             "9 or more",
-            "The board still works, but the personal pull of being seen thins out — split each circle into its own small group."
+            "Being seen thins — split each circle into its own group."
           ]
         ]
       },
-      "tableId": "examples"
+      "tableId": "group-sizes"
     },
     {
       "id": "weekly-cycles",
@@ -63,41 +63,53 @@
         "rows": [
           [
             "Day 1",
-            "Every member's plan entries go up before the first check-in — the round starts with the standard already agreed."
+            "Plans go up before the first check-in."
           ],
           [
             "Each day",
-            "A two-line entry per plan: what you did, and one note on how it went."
+            "Two lines per plan: what you did, one note on how it went."
           ],
           [
             "A missed day",
-            "One honest line in the log — the miss script written in advance applies, so no negotiation in the group chat."
-          ],
-          [
-            "Cycle end",
-            "The round seals read-only and archives with everyone's full check-in record."
+            "One honest line in the log — next section's rule."
           ]
         ]
       },
       "items": [
         {
           "title": "Anchor it to something you already do",
-          "body": "Tie the entry to a fixed moment — right after breakfast, before the commute home, just before lights out — so checking in becomes a reflex instead of a decision you can postpone."
+          "body": "Tie the entry to a fixed moment — after breakfast, before lights out — so it becomes a reflex, not a decision."
         },
         {
           "title": "Keep the entry to two lines",
-          "body": "What you did, and one note on how it went. Short entries get written every day; essays get written twice and then abandoned."
+          "body": "What you did, and one note on how it went. Short entries get written every day; essays get abandoned."
         },
         {
           "title": "Write the miss script in advance",
-          "body": "Decide before the cycle starts what a missed day costs — streak broken, forfeit pending, or nothing — so a miss later is a rule being applied, never a negotiation in the group chat."
+          "body": "Decide before Day 1 what a missed day costs, so a miss later is a rule applied, never a negotiation."
         }
       ]
     },
     {
-      "id": "why-accountability-works",
+      "id": "missed-day",
       "title": "How to write a missed day so it doesn't count as a break",
-      "body": "Willpower only has to lose once a day; accountability has to be beaten in front of people. The hardest part of any habit isn't doing the thing — it's doing it on the days nobody would notice if you didn't, and habit accountability closes exactly that gap: when your progress is visible to people who know you, a skipped day stops being a private decision and becomes a visible one, and that small social cost tips most days toward showing up. The arrangement is built on purpose rather than left to mood — you agree in advance what counts as showing up, who can see it and what a miss costs — so the pull keeps working on the days motivation doesn't.",
+      "body": "Willpower only has to lose once a day; accountability has to be beaten in front of people. The hardest part of any habit isn't doing the thing — it's doing it on the days nobody would notice if you didn't, and habit accountability closes exactly that gap: when your progress is visible to people who know you, a skipped day stops being a private decision and becomes a visible one, and that small social cost tips most days toward showing up.\n\nThe arrangement is built on purpose rather than left to mood — you agree in advance what counts as showing up, who can see it and what a miss costs — so the pull keeps working on the days motivation doesn't.",
+      "table": {
+        "head": [
+          "The miss rule",
+          "In practice"
+        ],
+        "rows": [
+          [
+            "What a written miss costs",
+            "Thirty seconds — the same as a normal entry."
+          ],
+          [
+            "What actually ends a streak",
+            "Two unlogged misses in a row — never a written one."
+          ]
+        ]
+      },
       "items": [
         {
           "title": "Decide what counts before Day 1",
@@ -112,7 +124,7 @@
     {
       "id": "hidden-rewards",
       "title": "How to write the hidden rewards and forfeits, and when they unlock",
-      "body": "A habit commitment contract — a reward and a forfeit written before the round opens and sealed until it closes — is a [commitment device](https://en.wikipedia.org/wiki/Commitment_device): an arrangement made while the outcome is still unknown that makes the cost of quitting real later. The sealing is not a gimmick; it is what makes the contract hold. Because the terms stay hidden from every member — you included — until the cycle ends, there is no mid-cycle posturing and no renegotiating; nobody can quietly soften a forfeit they now expect to pay, and nobody can perform for a reward they have already read. One reveal, at cycle end, with everyone unlocking together next to the results, keeps the stakes playful rather than punitive.",
+      "body": "A habit commitment contract — a reward and a forfeit written before the round opens and sealed until it closes — is a [commitment device](https://en.wikipedia.org/wiki/Commitment_device): an arrangement made while the outcome is still unknown that makes the cost of quitting real later. Because the terms stay sealed from every member — you included — until the cycle ends, nobody can quietly soften a forfeit they now expect to pay, and nobody can perform for a reward they have already read. One reveal, at cycle end, keeps the stakes playful rather than punitive.",
       "table": {
         "head": [
           "Stage",
@@ -121,15 +133,15 @@
         "rows": [
           [
             "Before the cycle opens",
-            "Its writer alone — the terms are set while the outcome is still unknown."
+            "Its writer alone — terms set before outcomes exist."
           ],
           [
             "While the cycle runs",
-            "Nobody — sealed from every member, the writer included, so there is no mid-cycle renegotiating and no performing for a reward already read."
+            "Nobody — sealed from every member, writer included."
           ],
           [
             "When the cycle ends",
-            "Everyone, unlocking together next to the results — one reveal keeps the stakes playful rather than punitive."
+            "Everyone, unlocking together next to the results."
           ]
         ]
       },
@@ -140,14 +152,14 @@
         },
         {
           "title": "Keep the size proportionate",
-          "body": "A forfeit you could pay without resentment — the price of a shared dinner, not a month's rent — motivates; one that humiliates makes people quietly quit instead."
+          "body": "A forfeit you could pay without resentment motivates; one that humiliates makes people quietly quit instead."
         }
       ]
     },
     {
       "id": "archive-past-cycles",
       "title": "Review the whole group's record in the archive",
-      "body": "When a cycle closes it is archived read-only, and the archive keeps everyone's records: each member's plans, their full check-in record and the rewards and forfeits that unlocked, filterable by month and by cycle length so any past round can be opened again. That record is the part most groups never use. Spend ten minutes in it together after each round — who held the longest streak, where the streaks broke, which rule nobody needed — and carry the conclusions into the next round's rules before the group starts it. Reviewing the whole group's history is what makes the second cycle better than the first, and it is why the archive is worth keeping rather than wiping.",
+      "body": "When a cycle closes it is archived read-only, and the archive keeps everyone's records: each member's plans, their full check-in record and the rewards and forfeits that unlocked, filterable by month and by cycle length so any past round can be opened again. That record is the part most groups never use.\n\nSpend ten minutes in it together after each round — who held the longest streak, where the streaks broke, which rule nobody needed — and carry the conclusions into the next round's rules before the group starts it. Reviewing the whole group's history is what makes the second cycle better than the first, and it is why the archive is worth keeping rather than wiping.",
       "table": {
         "head": [
           "The archive keeps",
@@ -156,19 +168,15 @@
         "rows": [
           [
             "Each member's plans",
-            "What everyone actually committed to that round — reread before writing the next round's rules."
+            "Reread before writing the next round's rules."
           ],
           [
             "Full check-in records",
-            "Who held the longest streak, and where the streaks broke."
+            "Who held the longest streak, and where it broke."
           ],
           [
             "Unlocked rewards and forfeits",
-            "Which rules nobody needed, and what each one that fired actually cost."
-          ],
-          [
-            "Filters by month and cycle length",
-            "Pull up a weekly challenge from March or a monthly one from last year in seconds."
+            "Which rules nobody needed, and what each fired one cost."
           ]
         ]
       }
@@ -176,7 +184,27 @@
     {
       "id": "cta",
       "title": "Bring your group into the tracker",
-      "body": "Everything on this page runs on the [homepage tracker](/): create a group and every member sees each other's plans and check-ins, rewards and forfeits auto-unlock when the cycle ends, and the archives keep everyone's records to review together. [Create your group](/) and let the first check-in do the persuading."
+      "body": "Everything on this page runs on the [homepage tracker](/): every member sees each other's plans and check-ins, rewards and forfeits auto-unlock when the cycle ends, and the archives keep everyone's records. [Create your group](/) and let the first check-in do the persuading.",
+      "table": {
+        "head": [
+          "Step",
+          "Where it happens"
+        ],
+        "rows": [
+          [
+            "Create the group",
+            "Homepage tool — name, cycle length, rules."
+          ],
+          [
+            "Share the invite link",
+            "Any chat; joining costs nothing."
+          ],
+          [
+            "Check in daily",
+            "Two lines per plan, on the group board."
+          ]
+        ]
+      }
     }
   ],
   "closingTitle": "Run one round in the tracker: create the group, set the cycle, write the hidden stakes, review the archive",

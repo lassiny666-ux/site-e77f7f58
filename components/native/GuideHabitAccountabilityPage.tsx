@@ -68,7 +68,11 @@ export function GuideDocBody({ doc, related, closingId }: { doc: LegalContent; r
             title={section.title}
             aside={aside}
           >
-            {section.body ? inline(section.body) : null}
+            {section.body
+              ? section.body.split("\n\n").map((chunk, chunkIndex) => (
+                  <p key={chunkIndex}>{inline(chunk)}</p>
+                ))
+              : null}
             {table && !aside ? table : null}
             {section.items?.length ? (
               <ul className="ght-doc-list">
