@@ -91,8 +91,8 @@ export function GuideDocBody({ doc, related, closingId }: { doc: LegalContent; r
       {related ? <p className="ght-doc-ctas">{related}</p> : null}
       <Closing
         id={closingId}
-        title={strings.closingTitle}
-        line={strings.closingLine}
+        title={doc.closingTitle ?? strings.closingTitle}
+        line={doc.closingLine ?? strings.closingLine}
         action={
           <a className="ss-primary ght-closing-cta" href="/#tool">
             {strings.create}
