@@ -125,25 +125,6 @@
       }
     },
     {
-      "id": "one-thing",
-      "title": "One thing: group check-ins, done properly",
-      "body": "This group habit tracker does a single job — a group of friends checking in together — and, as a habit tracker online rather than an app, it keeps no feed, no in-app chat, no public profiles and no leaderboard beyond the group wall. That scope is why the first screen is already the tool, and why this stays a free group habit tracker for the whole group: members join with the invite link and a name, no sign-up, and each check-in takes one tap.",
-      "items": [
-        {
-          "title": "No feed",
-          "body": "Nothing to scroll past before your own check-in; the wall shows plans and progress, not posts."
-        },
-        {
-          "title": "No chat inside",
-          "body": "Your group already has a place to talk; the tool stays out of that and keeps the invite link for it."
-        },
-        {
-          "title": "One screen per job",
-          "body": "Create, check in, review: each is one screen, so the whole round trip fits a lunch break."
-        }
-      ]
-    },
-    {
       "id": "faq",
       "title": "Questions before you start",
       "body": "The four things people ask before they create their first group."
