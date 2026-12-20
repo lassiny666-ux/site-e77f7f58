@@ -95,6 +95,20 @@ export default function HomePage({ route, content }: NativeRouteProps) {
               </Section>
             );
           }
+          if (section.id === "examples") {
+            // Depth, not decision content: one labelled row the visitor opens
+            // on demand (the layout kit's bare-details content row), so the
+            // page keeps its ~5-screen read without dropping the copy.
+            return (
+              <div key={section.id} className="ss-lines">
+                <details>
+                  <summary>{section.title}</summary>
+                  <p>{inline(section.body)}</p>
+                  <Points items={(section.items ?? []).map((item) => ({ title: item.title, text: item.body, key: item.title }))} />
+                </details>
+              </div>
+            );
+          }
           if (section.id === "faq") {
             return (
               <Section key={section.id} id="faq" title={section.title} lead={inline(section.body)} aside={<CycleFigure />}>
