@@ -54,7 +54,7 @@
     {
       "id": "weekly-cycles",
       "title": "Check-in cadence: how a busy week doesn't break the round",
-      "body": "A habit check-in only holds if it costs seconds and needs no deciding. The cadence below is what keeps a group's board alive through the weeks when everyone is busy at once.",
+      "body": "A habit check-in only holds if it costs seconds and needs no deciding. The cadence below is what keeps a group's board alive through the weeks when everyone is busy at once. Habit accountability also travels across time zones: a board read asynchronously at noon keeps the same pull as one read over breakfast, provided each member still writes on the day the entry belongs to.",
       "table": {
         "head": [
           "Moment",
@@ -93,7 +93,7 @@
     {
       "id": "missed-day",
       "title": "How to write a missed day so it doesn't count as a break",
-      "body": "Willpower only has to lose once a day; accountability has to be beaten in front of people. The hardest part of any habit isn't doing the thing — it's doing it on the days nobody would notice if you didn't, and habit accountability closes exactly that gap: when your progress is visible to people who know you, a skipped day stops being a private decision and becomes a visible one, and that small social cost tips most days toward showing up.\n\nThe arrangement is built on purpose rather than left to mood — you agree in advance what counts as showing up, who can see it and what a miss costs — so the pull keeps working on the days motivation doesn't.",
+      "body": "Willpower only has to lose once a day; accountability has to be beaten in front of people. The hardest part of any habit isn't doing the thing — it's doing it on the days nobody would notice if you didn't, and habit accountability closes exactly that gap: when your progress is visible to people who know you, a skipped day stops being a private decision and becomes a visible one, and that small social cost tips most days toward showing up.\n\nThe arrangement is built on purpose rather than left to mood — you agree in advance what counts as showing up, who can see it and what a miss costs — so the pull keeps working on the days motivation doesn't. What habit accountability cannot do is choose the habit for you: the group sees whether you showed up, so the standard you are held to has to be settled while nobody is watching yet.",
       "table": {
         "head": [
           "The miss rule",
@@ -159,7 +159,7 @@
     {
       "id": "archive-past-cycles",
       "title": "Review the whole group's record in the archive",
-      "body": "When a cycle closes it is archived read-only, and the archive keeps everyone's records: each member's plans, their full check-in record and the rewards and forfeits that unlocked, filterable by month and by cycle length so any past round can be opened again. That record is the part most groups never use.\n\nSpend ten minutes in it together after each round — who held the longest streak, where the streaks broke, which rule nobody needed — and carry the conclusions into the next round's rules before the group starts it. Reviewing the whole group's history is what makes the second cycle better than the first, and it is why the archive is worth keeping rather than wiping.",
+      "body": "When a cycle closes it is archived read-only, and the archive keeps everyone's records: each member's plans, their full check-in record and the rewards and forfeits that unlocked, filterable by month and by cycle length so any past round can be opened again. That record is the part most groups never use.\n\nSpend ten minutes in it together after each round — who held the longest streak, where the streaks broke, which rule nobody needed — and carry the conclusions into the next round's rules before the group starts it. Reviewing the whole group's history is what makes the second cycle better than the first, and it is why the archive is worth keeping rather than wiping. This is also where habit accountability pays interest: a rule that survived one round untouched is a rule the next round can keep without a debate.",
       "table": {
         "head": [
           "The archive keeps",
@@ -184,7 +184,7 @@
     {
       "id": "one-thing",
       "title": "One thing: group check-ins, done properly",
-      "body": "This group habit tracker does a single job — a group of friends checking in together — and, as a habit tracker online rather than an app, it keeps no feed, no in-app chat, no public profiles and no leaderboard beyond the group wall. That scope is why the first screen is already the tool, and why this stays a free group habit tracker for the whole group: members join with the invite link and a name, no sign-up, and each check-in takes one tap.",
+      "body": "This group habit tracker does a single job — a group of friends checking in together — and, as a habit tracker online rather than an app, it keeps no feed, no in-app chat, no public profiles and no leaderboard beyond the group wall. That scope is why the first screen is already the tool, and why this stays a free group habit tracker for the whole group: members join with the invite link and a name, no sign-up, and each check-in takes one tap. Habit accountability here stays a people thing rather than a software thing: no notifications and no streak-shaming, just a board your group agreed to read — the pull comes from the friends on it.",
       "items": [
         {
           "title": "No feed",
