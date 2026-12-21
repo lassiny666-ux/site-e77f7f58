@@ -93,6 +93,11 @@ export function GuideDocBody({ doc, related, closingId }: { doc: LegalContent; r
         </Section>
       ) : null}
       {related ? <p className="ght-doc-ctas">{related}</p> : null}
+      {doc.pricingNote ? (
+        <div className="ss-container">
+          <p className="ght-doc-pricing">{inline(doc.pricingNote)}</p>
+        </div>
+      ) : null}
       <Closing
         id={closingId}
         title={doc.closingTitle ?? strings.closingTitle}

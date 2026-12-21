@@ -125,7 +125,7 @@
         },
         {
           "title": "Run the next round on the tracker",
-          "body": "All five steps run on the [homepage tracker](/): create the group, pick the cycle, share one link, and the board takes it from there. Want the why before the how? The [habit accountability](/guide/habit-accountability/) guide covers it."
+          "body": "All five steps run on the [homepage tracker](/): create the group, pick the cycle, share one link, and the board takes it from there. Want the why before the how? The [habit accountability](/guide/habit-accountability/#how-shared-tracking-works) guide covers it."
         }
       ]
     },
@@ -150,5 +150,6 @@
       "answer": "Members join through your invite link and check in for free — everything runs in the browser, nothing to install for anyone."
     }
   ],
+  "pricingNote": "If you're weighing plans, the [pricing page](/pricing/) breaks down what the free plan covers and what the paid tiers unlock.",
   "dateModified": "2026-12-15"
 }
