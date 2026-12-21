@@ -250,6 +250,7 @@
       "answer": "Only members of your group. Check-ins, plans and progress are visible inside the group and to no one outside it, and each member can edit only their own entries."
     }
   ],
+  "pricingNote": "If you're weighing plans, the [pricing page](/pricing/) breaks down what the free plan covers and what the paid tiers unlock.",
   "schema": {
     "@context": "https://schema.org",
     "@type": "Article",

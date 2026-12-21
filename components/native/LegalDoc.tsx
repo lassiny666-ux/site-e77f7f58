@@ -31,6 +31,8 @@ export type LegalContent = {
   /** A document's own closing action, replacing the shared closing strings when set. */
   closingTitle?: string;
   closingLine?: string;
+  /** A guide's one closing paragraph with an in-text link to the pricing page. */
+  pricingNote?: string;
   schema?: Record<string, unknown>;
 };
 
