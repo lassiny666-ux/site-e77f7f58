@@ -3,11 +3,13 @@
   "description": "What Group Habit Tracker stores: your group and check-in data, your account email, payments held by the provider. No advertising or tracking cookies.",
   "h1": "Privacy Policy",
   "heroText": "This policy covers the data Group Habit Tracker holds and what happens to it.",
+  "lastUpdated": "2026-12-15",
   "ctas": [],
   "sections": [
     {
       "id": "data",
       "title": "Data we handle",
+      "aside": true,
       "body": "Three kinds, nothing else.",
       "items": [
         {
@@ -44,6 +46,7 @@
     "@context": "https://schema.org",
     "@type": "Article",
     "headline": "Privacy Policy – Group Habit Tracker",
+    "dateModified": "2026-12-15",
     "author": {
       "@type": "Organization",
       "name": "Group Habit Tracker"

@@ -74,15 +74,22 @@ p { text-wrap: pretty; }
 
 /* Post-launch review (2026-12): reading rhythm and scannable structure.
    - The kit's 80ch measure counts zero-widths, so an 18px 80ch column measured
-     105 characters of real text a line; flow prose narrows to about 42em
-     (45–90 characters a line).
+     105 characters of real text a line; reading text narrows to one 620px
+     measure, which is 45–75 characters a line at body and lead sizes alike.
    - Leads break between phrases (text-wrap: balance) so no last line hangs
      under a quarter of the widest one.
    - The pricing table's row-label column keeps its words on one line instead
      of squeezing "Active groups" onto two.
    - The contact page's topics list gives each bold-led item room of its own,
      a divider to scan by and its label on its own line. */
-.ss-flow > :where(p, ul, ol, dl, blockquote) { max-inline-size: min(var(--ss-measure), 42em); }
+/* Post-launch review (2026-12): reading rhythm and scannable structure. */
+.ss-flow > :where(p, ul, ol, dl, blockquote) { max-inline-size: min(var(--ss-measure), 620px); }
+/* One measure for reading text: leads, hero intros and FAQ answers sit at the
+   same right edge as flow prose, so a page keeps one measure for reading text
+   and one for headings, at 45–75 characters a line at every text size. */
+.ss-lead,
+.ss-hero-intro > *,
+:where(.ss-faq-item, main details:not([class], .ss-tool details)) > :not(summary) { max-inline-size: min(var(--ss-measure), 620px); }
 .ss-lead, .lead { text-wrap: balance; }
 li { text-wrap: pretty; }
 
@@ -462,10 +469,11 @@ input[type="checkbox"], input[type="radio"] { accent-color: var(--accent); width
 }
 
 /* ── Legal document pages: plain reading in the site's system ──────────── */
-.ght-doc { --ss-measure: 46ch; }
-.ght-doc-head { padding-top: 2.4rem; max-width: 60ch; }
+/* The legal and guide documents read at the site's one prose measure, and their head line runs as wide as every page's heading block, left-aligned with the sections below. */
+.ght-doc { --ss-measure: 620px; }
+.ght-doc-head { padding-top: 2.4rem; max-width: var(--ss-lead); margin-inline: 0; }
 .ght-doc-head h1 { font-size: var(--step-4); margin: 0 0 0.7rem; }
-.ght-doc-intro { color: var(--text-muted); font-size: var(--step-1); margin: 0; }
+.ght-doc-intro { color: var(--text-muted); font-size: var(--step-1); margin: 0; max-inline-size: 620px; }
 .ght-doc-ctas { display: flex; gap: 1.1rem; flex-wrap: wrap; margin: 1rem 0 0; }
 .ght-doc-list { margin: 0.7rem 0 0; padding: 0; list-style: none; display: grid; gap: 0.55rem; }
 .ght-doc-list li {
@@ -481,7 +489,7 @@ input[type="checkbox"], input[type="radio"] { accent-color: var(--accent); width
    Its wrapper is a bare container in main, not inside a .ss-lines Section, so the
    kit's centring .ss-container rule leaves it a gutter in from the edge every
    Section on the page shares; align it with them. */
-.ght-doc-pricing { max-inline-size: 60ch; margin: 1.6rem 0 0; }
+.ght-doc-pricing { max-inline-size: 620px; margin: 1.6rem 0 0; }
 main > .ss-container:has(> .ght-doc-pricing) { inline-size: auto; margin-inline: 0; }
 
 /* The closing band's action, wherever a page ends back at the tool */
@@ -510,6 +518,13 @@ main > .ss-container:has(> .ght-doc-pricing) { inline-size: auto; margin-inline:
 
 /* The page's last-updated marker (PRD: evergreen content shows its review date) */
 .ght-updated { margin: 0; font-size: var(--step--1); color: var(--text-muted); }
+
+/* Section rhythm: one spacing token between page-level blocks. The kit's
+   closing band hangs off the previous section's own bottom padding, so it
+   adds no top padding of its own — no band sits above a doubled 144px gap.
+   A page's thin last-updated marker belongs to the last section's flow, so
+   it never inserts its own height between the two paddings either. */
+main > .ss-section.ss-band { padding-block-start: 0; }
 
 /* ===== Groups workspace (/groups/): board, member cards, walls, forms ===== */
 

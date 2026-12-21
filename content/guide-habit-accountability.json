@@ -49,7 +49,7 @@
           ]
         ]
       },
-      "tableId": "group-sizes"
+      "tableId": "examples"
     },
     {
       "id": "weekly-cycles",
@@ -92,6 +92,7 @@
     },
     {
       "id": "missed-day",
+      "anchor": "why-accountability-works",
       "title": "How to write a missed day so it doesn't count as a break",
       "body": "Willpower only has to lose once a day; accountability has to be beaten in front of people. The hardest part of any habit isn't doing the thing — it's doing it on the days nobody would notice if you didn't, and habit accountability closes exactly that gap: when your progress is visible to people who know you, a skipped day stops being a private decision and becomes a visible one, and that small social cost tips most days toward showing up.\n\nThe arrangement is built on purpose rather than left to mood — you agree in advance what counts as showing up, who can see it and what a miss costs — so the pull keeps working on the days motivation doesn't. What habit accountability cannot do is choose the habit for you: the group sees whether you showed up, so the standard you are held to has to be settled while nobody is watching yet.",
       "table": {
