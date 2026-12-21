@@ -477,8 +477,12 @@ input[type="checkbox"], input[type="radio"] { accent-color: var(--accent); width
    rhythm stays tight; a word-space gap separates the bold lead-in. */
 .ght-doc-list strong { font-weight: 600; margin-right: 0.3em; }
 .ght-doc-list span { color: var(--text-muted); }
-/* A guide's closing pricing note: one short paragraph at the head's reading measure */
+/* A guide's closing pricing note: one short paragraph at the head's reading measure.
+   Its wrapper is a bare container in main, not inside a .ss-lines Section, so the
+   kit's centring .ss-container rule leaves it a gutter in from the edge every
+   Section on the page shares; align it with them. */
 .ght-doc-pricing { max-inline-size: 60ch; margin: 1.6rem 0 0; }
+main > .ss-container:has(> .ght-doc-pricing) { inline-size: auto; margin-inline: 0; }
 
 /* The closing band's action, wherever a page ends back at the tool */
 .ss-closing .ss-primary.ght-closing-cta {
