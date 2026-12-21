@@ -519,11 +519,17 @@ main > .ss-container:has(> .ght-doc-pricing) { inline-size: auto; margin-inline:
 /* The page's last-updated marker (PRD: evergreen content shows its review date) */
 .ght-updated { margin: 0; font-size: var(--step--1); color: var(--text-muted); }
 
-/* Section rhythm: one spacing token between page-level blocks. The kit's
+/* Section rhythm: one spacing token above every page-level block. The kit
+   collapses the gap between adjacent sections (padding-block-start: 0); the
+   mirrored rule at higher specificity restores the token, so sibling sections
+   open with the same room as a section after a hero or page head. The kit's
    closing band hangs off the previous section's own bottom padding, so it
-   adds no top padding of its own — no band sits above a doubled 144px gap.
-   A page's thin last-updated marker belongs to the last section's flow, so
-   it never inserts its own height between the two paddings either. */
+   adds no top padding of its own — the single deliberate exception; no band
+   sits above a doubled 144px gap. A page's thin last-updated marker belongs
+   to the last section's flow, so it never inserts its own height between the
+   two paddings either. */
+main > section { padding-block-start: var(--ss-section); }
+main > .ss-section:not(.ss-band) + .ss-section:not(.ss-band) { padding-block-start: var(--ss-section); }
 main > .ss-section.ss-band { padding-block-start: 0; }
 
 /* ===== Groups workspace (/groups/): board, member cards, walls, forms ===== */
