@@ -55,10 +55,12 @@ export default function ContactPage({ route, content }: NativeRouteProps) {
         </section>
 
         {whatToWrite ? (
-          <Section id={whatToWrite.id} title={whatToWrite.title} lead={inline(whatToWrite.body ?? "")}>
-            <div className="contact-grid">
-              <ContactForm strings={strings} />
-              {whatToWrite.items?.length ? (
+          <Section
+            id={whatToWrite.id}
+            title={whatToWrite.title}
+            lead={inline(whatToWrite.body ?? "")}
+            aside={
+              whatToWrite.items?.length ? (
                 <ul className="contact-topics">
                   {whatToWrite.items.map((item) => (
                     <li key={item.title}>
@@ -67,8 +69,10 @@ export default function ContactPage({ route, content }: NativeRouteProps) {
                     </li>
                   ))}
                 </ul>
-              ) : null}
-            </div>
+              ) : undefined
+            }
+          >
+            <ContactForm strings={strings} />
           </Section>
         ) : null}
 
