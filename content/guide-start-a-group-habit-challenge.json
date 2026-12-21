@@ -82,8 +82,8 @@
     },
     {
       "id": "step-3-hidden-stakes",
-      "title": "Step 3: Write rewards and forfeits before the round opens; they unlock automatically at cycle end",
-      "body": "Before the cycle starts, each member can preset a reward and a forfeit on each plan entry. Sealed stakes turn a to-do list into a real commitment — in research terms a [commitment device](https://en.wikipedia.org/wiki/Commitment_device): terms locked before anyone knows whether they will pay or collect. They stay hidden from every member — you included — until the cycle ends, when they unlock automatically next to the results.",
+      "title": "Step 3: Seal each member's stakes before Day 1 — terms locked, hidden and unchangeable until the round closes",
+      "body": "Before the cycle starts, each member presets a reward and a forfeit on each plan entry. Sealed stakes turn a to-do list into a real commitment — in research terms a [commitment device](https://en.wikipedia.org/wiki/Commitment_device): terms locked before anyone knows whether they will pay or collect. From Day 1 the wording is out of your hands — the board offers no way to read or revise it mid-round — and the reveal arrives beside the results the day the round closes.",
       "items": [
         {
           "title": "Sealed, not announced",
@@ -112,7 +112,7 @@
     },
     {
       "id": "step-5-archive",
-      "title": "Step 5: Archive at cycle end and revisit everyone's records",
+      "title": "Step 5: Close the round read-only, then reopen it any time to re-read what actually happened",
       "body": "When the cycle closes, the leader archives the round — read-only from then on, no more check-ins or edits — and every sealed reward and forfeit unlocks at once. From the archive to the check-in board itself, the [product updates](/updates/) page records what changed and what ships next.",
       "items": [
         {
@@ -125,7 +125,7 @@
         },
         {
           "title": "Run the next round on the tracker",
-          "body": "All five steps run on the [homepage tracker](/): create the group, pick the cycle, share one link, and the board takes it from there. Want the why before the how? The [habit accountability](/guide/habit-accountability/#how-shared-tracking-works) guide covers it."
+          "body": "Open your first round from the homepage tracker: name the group, seal the stakes in Step 3, share one invite link, and the board carries the round through to the archive. Want the why before the how? The [habit accountability](/guide/habit-accountability/#how-shared-tracking-works) guide covers it."
         }
       ]
     },
