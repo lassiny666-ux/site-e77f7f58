@@ -24,7 +24,25 @@
     {
       "id": "what-you-get",
       "title": "What your payment covers",
-      "body": "A paid plan covers running active groups, and their members see each other's daily check in progress on the leaderboard. Cycles can run as a weekly challenge, a monthly one, a quarterly challenge or an annual one, and organizers can set optional hidden rewards that stay hidden until a cycle closes. Privacy control stays yours: each member manages only their own content, and a leader handles members and archiving. Refunds are about billing mistakes and plans that did not deliver this, not about results your group did not keep up with. If the habit itself kept slipping, read how group tracking keeps a group consistent in our guide to [habit accountability](/guide/habit-accountability/)."
+      "body": "A paid plan covers running active groups. Refunds are about billing mistakes and plans that did not deliver this, not about results your group did not keep up with. If the habit itself kept slipping, read how group tracking keeps a group consistent in our guide to [habit accountability](/guide/habit-accountability/).",
+      "items": [
+        {
+          "title": "Group progress on the leaderboard",
+          "body": "Members see each other's daily check in progress on the leaderboard."
+        },
+        {
+          "title": "Any cycle length",
+          "body": "Cycles can run as a weekly challenge, a monthly one, a quarterly challenge or an annual one."
+        },
+        {
+          "title": "Optional hidden rewards",
+          "body": "Organizers can set optional hidden rewards that stay hidden until a cycle closes."
+        },
+        {
+          "title": "Privacy control stays yours",
+          "body": "Each member manages only their own content, and a leader handles members and archiving."
+        }
+      ]
     },
     {
       "id": "one-place-for-rules",

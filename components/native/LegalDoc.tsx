@@ -6,6 +6,7 @@
 // Section carries the "On this page" rail once three or more of them exist.
 
 import { Section, Faq, Closing, inline } from "@/components/Layout";
+import { formatUpdated } from "@/lib/format-date";
 import { STRINGS_EN } from "@/lib/ui-strings";
 import type { ReactNode } from "react";
 
@@ -13,6 +14,10 @@ export type LegalItem = { title?: string; body?: string };
 export type LegalTable = { head: string[]; rows: string[][] };
 export type LegalSection = {
   id?: string;
+  /** A second anchor the frozen copy or another page links to, rendered on the section's title. */
+  anchor?: string;
+  /** Render the section's list beside its prose instead of under it, when the section would otherwise leave the page's right half empty. */
+  aside?: boolean;
   title?: string;
   body?: string;
   items?: LegalItem[];
@@ -33,6 +38,8 @@ export type LegalContent = {
   closingLine?: string;
   /** A guide's one closing paragraph with an in-text link to the pricing page. */
   pricingNote?: string;
+  /** The document's last-updated date (ISO), shown under the intro and in its schema. */
+  lastUpdated?: string;
   schema?: Record<string, unknown>;
 };
 
@@ -45,6 +52,11 @@ export function LegalDoc({ content, related }: { content: LegalContent; related?
         <div className="ss-container ght-doc-head">
           <h1>{content.h1}</h1>
           {content.heroText ? <p className="ght-doc-intro">{inline(content.heroText)}</p> : null}
+          {content.lastUpdated ? (
+            <p className="ght-updated">
+              Last updated: <time dateTime={content.lastUpdated}>{formatUpdated(content.lastUpdated)}</time>
+            </p>
+          ) : null}
           {content.ctas?.length ? (
             <p className="ght-doc-ctas">
               {content.ctas.map((cta) => (
@@ -59,11 +71,11 @@ export function LegalDoc({ content, related }: { content: LegalContent; related?
           <Section
             key={section.id ?? index}
             id={section.id}
-            title={section.title}
+            title={section.anchor ? <span id={section.anchor}>{section.title}</span> : section.title}
             // A section whose prose carries links cannot sit as a plain reading
             // column: its list composes beside the prose instead, so the
             // section never leaves the page's right half empty.
-            aside={section.body?.includes("](") && section.items?.length
+            aside={(section.aside || section.body?.includes("](")) && section.items?.length
               ? (
                 <ul className="ght-doc-list">
                   {section.items.map((item) => (
@@ -77,7 +89,7 @@ export function LegalDoc({ content, related }: { content: LegalContent; related?
               : undefined}
           >
             {section.body ? inline(section.body) : null}
-            {(!section.body || !section.body.includes("](")) && section.items?.length ? (
+            {(!(section.aside || section.body?.includes("]("))) && section.items?.length ? (
               <ul className="ght-doc-list">
                 {section.items.map((item) => (
                   <li key={item.title}>

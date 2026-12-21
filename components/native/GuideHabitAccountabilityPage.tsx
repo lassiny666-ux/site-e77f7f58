@@ -65,7 +65,7 @@ export function GuideDocBody({ doc, related, closingId }: { doc: LegalContent; r
           <Section
             key={section.id ?? index}
             id={section.id}
-            title={section.title}
+            title={section.anchor ? <span id={section.anchor}>{section.title}</span> : section.title}
             aside={aside}
           >
             {section.body

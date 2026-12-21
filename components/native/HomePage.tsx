@@ -54,6 +54,10 @@ export default function HomePage({ route, content }: NativeRouteProps) {
             );
           }
           if (section.id === "how-it-works") {
+            // The example month opens on demand (the layout kit's bare-details
+            // content row) and lives inside this section, so no bare block
+            // stands between sections and every gap stays on the shared token.
+            const examples = (home.sections ?? []).find((entry) => entry.id === "examples");
             return (
               <Section key={section.id} id="how-it-works" title={section.title} lead={inline(section.body)}>
                 <Points
@@ -63,6 +67,13 @@ export default function HomePage({ route, content }: NativeRouteProps) {
                 {/* The example month spans the section below the steps (not a
                     half-empty aside column beside them at desktop width). */}
                 <StreakFigure strings={strings} />
+                {examples ? (
+                  <details>
+                    <summary>{examples.title}</summary>
+                    <p>{inline(examples.body)}</p>
+                    <Points items={(examples.items ?? []).map((item) => ({ title: item.title, text: item.body, key: item.title }))} />
+                  </details>
+                ) : null}
               </Section>
             );
           }
@@ -96,23 +107,19 @@ export default function HomePage({ route, content }: NativeRouteProps) {
             );
           }
           if (section.id === "examples") {
-            // Depth, not decision content: one labelled row the visitor opens
-            // on demand (the layout kit's bare-details content row), so the
-            // page keeps its ~5-screen read without dropping the copy.
-            return (
-              <div key={section.id} className="ss-lines">
-                <details>
-                  <summary>{section.title}</summary>
-                  <p>{inline(section.body)}</p>
-                  <Points items={(section.items ?? []).map((item) => ({ title: item.title, text: item.body, key: item.title }))} />
-                </details>
-              </div>
-            );
+            // Rendered inside the "How a cycle runs" section above; a bare
+            // block here added 66px of its own height between two sections.
+            return null;
           }
           if (section.id === "faq") {
             return (
               <Section key={section.id} id="faq" title={section.title} lead={inline(section.body)} aside={<CycleFigure />}>
                 <Faq items={home.faq ?? []} />
+                {home.lastUpdated ? (
+                  <p className="ght-updated">
+                    Last updated: <time dateTime={home.lastUpdated}>{formatUpdated(home.lastUpdated)}</time>
+                  </p>
+                ) : null}
               </Section>
             );
           }
@@ -124,13 +131,6 @@ export default function HomePage({ route, content }: NativeRouteProps) {
             </Section>
           );
         })}
-        {home.lastUpdated ? (
-          <div className="ss-lines">
-            <p className="ght-updated">
-              Last updated: <time dateTime={home.lastUpdated}>{formatUpdated(home.lastUpdated)}</time>
-            </p>
-          </div>
-        ) : null}
         <Closing
           title={strings.closingTitle}
           line={strings.closingLine}
