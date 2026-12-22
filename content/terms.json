@@ -3,6 +3,7 @@
   "description": "The terms for using Group Habit Tracker: acceptable use, the warranty boundary, liability, termination, and the site's independence.",
   "h1": "Terms of Service",
   "heroText": "These terms govern your use of Group Habit Tracker.",
+  "lastUpdated": "2026-12-15",
   "ctas": [],
   "sections": [
     {
@@ -35,6 +36,7 @@
     "@context": "https://schema.org",
     "@type": "Article",
     "headline": "Terms of Service – Group Habit Tracker",
+    "dateModified": "2026-12-15",
     "author": {
       "@type": "Organization",
       "name": "Group Habit Tracker"

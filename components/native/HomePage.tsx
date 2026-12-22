@@ -45,8 +45,21 @@ export default function HomePage({ route, content }: NativeRouteProps) {
         </HeroTool>
         {(home.sections ?? []).map((section) => {
           if (section.id === "tool") {
+            // The approved lead reached the page as one 70-word block; the
+            // re-check asked for a scannable structure. It ships as segments
+            // (blank-line separated in the copy): the first sentence pair
+            // stays the section's lead, the rest become a short fact list
+            // above the same three-things points. No fact changes or drops.
+            const [leadLine = "", ...facts] = (section.body ?? "").split(/\n{2,}/);
             return (
-              <Section key={section.id} title={section.title} lead={inline(section.body)}>
+              <Section key={section.id} title={section.title} lead={inline(leadLine)}>
+                {facts.length ? (
+                  <ul className="ght-lead-facts">
+                    {facts.map((fact) => (
+                      <li key={fact.slice(0, 32)}>{inline(fact)}</li>
+                    ))}
+                  </ul>
+                ) : null}
                 <Points
                   items={(section.items ?? []).map((item) => ({ title: item.title, text: item.body, key: item.title }))}
                 />

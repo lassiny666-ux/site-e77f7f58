@@ -112,6 +112,16 @@ ul.contact-topics > li:first-child { padding-block-start: 0; border-block-start:
 ul.contact-topics > li > strong { display: block; }
 ul.contact-topics > li > p { margin: 0.35em 0 0; }
 
+/* Reading text beside an aside keeps the page's reading measure: the aside
+   column takes the width its list actually needs, so its paragraphs do not
+   fall under 45 characters a line (post-launch re-check, /contact/ and the
+   legal pages' asides). */
+.ss-body[data-aside] > aside.ss-flow { flex-basis: 30rem; }
+
+/* The home lead's fact list: the long lead ships as a scannable structure —
+   one lead line, then one item per fact — at the same measure as flow prose. */
+ul.ght-lead-facts { margin: 0; padding-inline-start: 1.15em; display: grid; gap: var(--ss-related, 0.75rem); }
+
 /* The home page's cycle figure: the one diagram beside the FAQ, drawn in code
    from the product's own stages — no photograph. */
 .cycle-figure {
