@@ -2,10 +2,10 @@
   "title": "Product Updates – What's New on Group Habit Tracker",
   "description": "See what changed recently on the group habit tracker: new pages, guide updates and shipped fixes, plus what we're building next for groups and cycles.",
   "h1": "Product updates: what's new and what changed",
-  "heroText": "This page is the running record of every change to the group habit tracker — new pages, guide updates and shipped fixes — listed newest first, each entry dated and each entry naming the group organizer or member it serves. Nothing here needs an install or an update download: the tracker is a web app, so every change below is already live in your group the moment you reload the page.",
+  "heroText": "The newest change: since June 10, 2025, archived rounds filter by week, month, quarter or year as well as by month. Everything else below is the running record of every change to the group habit tracker — new pages, guide updates and shipped fixes — listed newest first, each entry dated and each entry naming the group organizer or member it serves. Nothing here needs an install or an update download: the tracker is a web app, so every change below is already live in your group the moment you reload the page.",
   "ctas": [
     {
-      "label": "Create a group challenge",
+      "label": "Begin your own group challenge after reading today's changes",
       "href": "/",
       "primary": true
     }
@@ -18,15 +18,15 @@
       "items": [
         {
           "title": "June 10, 2025 — Past-cycle archive gets a filter by cycle length",
-          "body": "Archived rounds can now be filtered by week, month, quarter or year as well as by month, so an organizer reviewing last quarter's challenge finds it without scrolling. Helps organizers who run several rounds and want a specific archive open in one click."
+          "body": "Archived rounds can now be filtered by week, month, quarter or year as well as by month, so an organizer reviewing last quarter's challenge finds it without scrolling — the [archive screen](/guide/start-a-group-habit-challenge/#step-5-archive) in the walkthrough shows where the filter sits. Helps organizers who run several rounds and want a specific archive open in one click."
         },
         {
           "title": "May 28, 2025 — New guide page: Habit Accountability",
-          "body": "A second guide joined the site: why shared tracking keeps a group consistent, how to size a group, and how hidden stakes and the archive make it stick. Members deciding whether a group challenge is worth joining can read it before they commit. The stakes section leans on the commitment-contract field trials — in [Giné, Karlan and Zinman's CARES study](https://www.aeaweb.org/articles?id=10.1257/app.2.4.213), smokers who staked a deposit on quitting stayed off cigarettes months after the stakes stopped — the same write-it-before-you-start principle the tracker's hidden rewards and forfeits follow."
+          "body": "A second guide joined the site: [why shared tracking keeps a group consistent](/guide/habit-accountability/), how to size a group, and how hidden stakes and the archive make it stick. Helps members deciding whether a group challenge is worth joining: they can read it before they commit. The stakes section leans on the commitment-contract field trials — in [Giné, Karlan and Zinman's CARES study](https://www.aeaweb.org/articles?id=10.1257/app.2.4.213), smokers who staked a deposit on quitting stayed off cigarettes months after the stakes stopped — the same write-it-before-you-start principle the tracker's hidden rewards and forfeits follow."
         },
         {
           "title": "May 12, 2025 — Fix: invite links no longer break on long group names",
-          "body": "Groups whose names ran long could produce an invite link that failed to join new members. Fixed — a link now joins the group regardless of name length. Helps organizers inviting members to groups with descriptive names."
+          "body": "Groups whose names ran long could produce an invite link that failed to join new members. Fixed — an [invite link](/guide/start-a-group-habit-challenge/#step-2-visible-rules) now joins the group regardless of name length. Helps organizers inviting members to groups with descriptive names."
         },
         {
           "title": "April 30, 2025 — Guide update: start-a-group walkthrough rewritten around the first check-in",
@@ -34,7 +34,7 @@
         },
         {
           "title": "April 14, 2025 — Fix: hidden rewards and forfeits stay sealed for their writer too",
-          "body": "A member who wrote a cycle's reward or forfeit could glimpse it on one screen mid-cycle. Sealed properly now — terms stay hidden from every member, the writer included, until the cycle ends. Helps every member, because a stake nobody can read early is a stake nobody can quietly renegotiate."
+          "body": "A member who wrote a cycle's reward or forfeit could glimpse it on one screen mid-cycle. Sealed properly now — as the [hidden stakes step](/guide/start-a-group-habit-challenge/#step-3-hidden-stakes) of the walkthrough describes, terms stay hidden from every member, the writer included, until the cycle ends. Helps every member, because a stake nobody can read early is a stake nobody can quietly renegotiate."
         }
       ]
     },
@@ -122,6 +122,18 @@
     {
       "question": "Can an update change the rules of a cycle already running?",
       "answer": "No. A cycle keeps the rules it opened with — its length, its sealed rewards and forfeits, its check-in standard — until it ends and archives. Changes ship to new rounds, which is also why opening the next round from the archive is where you pick up anything new."
+    },
+    {
+      "question": "Do I need to install or update anything after a change ships?",
+      "answer": "No. The tracker is a web app: reloading the group board is enough. Anything an entry above describes — a new filter, a fix, a rewritten guide — is part of the same pages your group already uses, so the newest change is in your group's hands the moment you reopen the site. Members on phones and laptops all see the same board, and nobody is left on an old version."
+    },
+    {
+      "question": "An entry names a screen I can't find — where is it?",
+      "answer": "Every entry links straight to the page or walkthrough step it changed, and each screen named above exists in every group: the archive, the invite step and the sealed stakes are not plan-level features. If a linked step still looks different in your group, reload once — the change ships with the page. If it still doesn't match, the [contact page](/contact/) is the next stop."
+    },
+    {
+      "question": "Why does this page list fixes as prominently as new features?",
+      "answer": "Because a fix changes someone's day the same way a feature does: the invite-link repair above is what let long-named groups onboard at all. The log records every change that touched a group's routine, not a highlight reel — the three-part format at the bottom of this page applies to a fix and a feature alike."
     }
   ]
 }
