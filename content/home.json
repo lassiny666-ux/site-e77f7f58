@@ -20,7 +20,7 @@
     {
       "id": "tool",
       "title": "Create a group habit challenge",
-      "body": "The first screen is the tool. A new group needs three things from you, and it hands back the join code and invite link your members use — plus a day counter that starts at Day 1 the moment the cycle opens. Every member can keep several plan entries at once — a running round and a reading round can live side by side in one cycle of the group habit tracker.",
+      "body": "The first screen is the tool. A new group needs three things from you.\n\nIt hands back the join code and invite link your members use — plus a day counter that starts at Day 1 the moment the cycle opens.\n\nEvery member can keep several plan entries at once — a running round and a reading round can live side by side in one cycle of the group habit tracker.",
       "items": [
         {
           "title": "A name",
