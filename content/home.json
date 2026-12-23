@@ -128,6 +128,25 @@
       "id": "faq",
       "title": "Questions before you start",
       "body": "The four things people ask before they create their first group."
+    },
+    {
+      "id": "faq-variants",
+      "title": "Free, with friends, and built for accountability",
+      "body": "Three quick answers to what people search for before they land here."
+    }
+  ],
+  "faqVariants": [
+    {
+      "question": "Is this a free group habit tracker?",
+      "answer": "Yes. One group and one full cycle are free — no card and no trial countdown. Members join and check in for free too, and everything runs in the browser with nothing to install."
+    },
+    {
+      "question": "How does habit tracking with friends work?",
+      "answer": "You create a group, then share the invite link or join code. Everyone who joins sees the shared board: each member's plans and daily check-in progress, streaks included."
+    },
+    {
+      "question": "Is this an accountability group app?",
+      "answer": "Yes — in the browser rather than an app to install. It gives your group daily check-ins, a cycle archive you can look back on, and a leader who manages members while everyone edits only their own plans."
     }
   ],
   "faq": [
@@ -189,6 +208,30 @@
             "acceptedAnswer": {
               "@type": "Answer",
               "text": "The cycle closes into a read-only archive with each member's completion rate, and the leader starts the next round."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Is this a free group habit tracker?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes. One group and one full cycle are free — no card required, and members join and check in for free too."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How does habit tracking with friends work?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Create a group, share the invite link or join code, and everyone sees the shared board and each other's daily check-in progress."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Is this an accountability group app?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes — daily check-ins, a cycle archive you can look back on, and a leader who manages members, all in the browser."
             }
           }
         ]
