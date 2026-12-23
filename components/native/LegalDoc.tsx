@@ -50,7 +50,7 @@ export function LegalDoc({ content, related }: { content: LegalContent; related?
     <>
       <main id="main" className="ght-doc">
         <div className="ss-container ght-doc-head">
-          <h1>{content.h1}</h1>
+          <h1 className="text-display">{content.h1}</h1>
           {content.heroText ? <p className="ght-doc-intro">{inline(content.heroText)}</p> : null}
           {content.lastUpdated ? (
             <p className="ght-updated">

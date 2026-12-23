@@ -160,7 +160,21 @@
     {
       "id": "archive-past-cycles",
       "title": "Review the whole group's record in the archive",
-      "body": "When a cycle closes it is archived read-only, and the archive keeps everyone's records: each member's plans, their full check-in record and the rewards and forfeits that unlocked, filterable by month and by cycle length so any past round can be opened again. That record is the part most groups never use.\n\nSpend ten minutes in it together after each round — who held the longest streak, where the streaks broke, which rule nobody needed — and carry the conclusions into the next round's rules before the group starts it. Reviewing the whole group's history is what makes the second cycle better than the first, and it is why the archive is worth keeping rather than wiping. This is also where habit accountability pays interest: a rule that survived one round untouched is a rule the next round can keep without a debate.",
+      "body": "When a cycle closes it is archived read-only, and the archive keeps everyone's records: each member's plans, their full check-in record and the rewards and forfeits that unlocked, filterable by month and by cycle length so any past round can be opened again. That record is the part most groups never use.\n\nSpend ten minutes in it together after each round:",
+      "items": [
+        {
+          "title": "The streaks",
+          "body": "Who held the longest one, where the streaks broke, and which rule nobody needed."
+        },
+        {
+          "title": "The next round's rules",
+          "body": "Carry the conclusions into them before the group starts it. This is also where habit accountability pays interest: a rule that survived one round untouched is a rule the next round can keep without a debate."
+        },
+        {
+          "title": "Why it is worth keeping",
+          "body": "Reviewing the whole group's history is what makes the second cycle better than the first — and it is why the archive is worth keeping rather than wiping."
+        }
+      ],
       "table": {
         "head": [
           "The archive keeps",
