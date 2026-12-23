@@ -26,7 +26,7 @@ export function GuideDocBody({ doc, related, closingId }: { doc: LegalContent; r
   return (
     <main id="main">
       <div className="ss-container ght-doc-head">
-        <h1>{doc.h1}</h1>
+        <h1 className="text-display">{doc.h1}</h1>
         {doc.heroText ? <p className="ght-doc-intro">{inline(doc.heroText)}</p> : null}
         {doc.ctas?.length ? (
           <p className="ght-doc-ctas">
