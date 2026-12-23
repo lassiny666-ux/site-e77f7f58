@@ -19,6 +19,7 @@ type HomeContent = {
   heroText?: string;
   sections?: HomeSection[];
   faq?: Array<{ question: string; answer: string }>;
+  faqVariants?: Array<{ question: string; answer: string }>;
 };
 
 // A month of the wall as an illustration of the check-in loop: 7 days across,
@@ -133,6 +134,13 @@ export default function HomePage({ route, content }: NativeRouteProps) {
                     Last updated: <time dateTime={home.lastUpdated}>{formatUpdated(home.lastUpdated)}</time>
                   </p>
                 ) : null}
+              </Section>
+            );
+          }
+          if (section.id === "faq-variants") {
+            return (
+              <Section key={section.id} id="faq-variants" title={section.title} lead={inline(section.body)}>
+                <Faq items={home.faqVariants ?? []} />
               </Section>
             );
           }
