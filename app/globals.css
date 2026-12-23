@@ -70,6 +70,21 @@ h1, h2, h3, h4 {
   text-wrap: balance;
 }
 
+/* One heading measure site-wide: every heading in reading flow ends at the
+   kit's lead edge (--ss-lead, 880px), the same one the section heads already
+   use. :where keeps it below any layout rule that sets its own width. */
+main :where(h2, h3, h4) { max-inline-size: var(--ss-lead); }
+
+/* The kit's under-tool explanation column (frame.css) widens its container to
+   64rem and its h2 to 100% on purpose, outside the layer. Its children still
+   have to end on the site's two measures (headings 880, prose 620), so re-cap
+   them with the kit's own selectors plus always-true [class]/:not([hidden])
+   boosters, one notch higher than the kit's rules, so they win whatever the
+   import order (verified in the browser: the under-tool h2 drops to --ss-lead). */
+main > .ss-hero[class]:has(.ss-tool) ~ .ss-section[class]:not([hidden]) > .ss-container[class]:not([hidden]) > .ss-head[class] > :where(h2):not([hidden]) { max-inline-size: var(--ss-lead); }
+main > .ss-hero[class]:has(.ss-tool) ~ .ss-section[class]:not([hidden]) > .ss-container[class]:not([hidden]) > .ss-head[class] > .ss-lead:not([hidden]) { max-inline-size: min(var(--ss-measure), 620px); }
+main > .ss-hero[class]:has(.ss-tool) ~ .ss-section[class]:not([hidden]) > .ss-container[class]:not([hidden]) > .ss-body[class] > .ss-flow[class] > p:not([hidden]) { max-inline-size: min(var(--ss-measure), 620px); }
+
 p { text-wrap: pretty; }
 
 /* Post-launch review (2026-12): reading rhythm and scannable structure.
@@ -89,6 +104,9 @@ p { text-wrap: pretty; }
    and one for headings, at 45–75 characters a line at every text size. */
 .ss-lead,
 .ss-hero-intro > *,
+.pricing-lede,
+.ght-updated,
+.ght-doc-ctas,
 :where(.ss-faq-item, main details:not([class], .ss-tool details)) > :not(summary) { max-inline-size: min(var(--ss-measure), 620px); }
 .ss-lead, .lead { text-wrap: balance; }
 li { text-wrap: pretty; }
