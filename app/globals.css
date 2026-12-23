@@ -500,7 +500,7 @@ input[type="checkbox"], input[type="radio"] { accent-color: var(--accent); width
 /* The legal and guide documents read at the site's one prose measure, and their head line runs as wide as every page's heading block, left-aligned with the sections below. */
 .ght-doc { --ss-measure: 620px; }
 .ght-doc-head { padding-top: 2.4rem; max-width: var(--ss-lead); margin-inline: 0; }
-.ght-doc-head h1 { font-size: var(--step-4); margin: 0 0 0.7rem; }
+.ght-doc-head h1 { margin: 0 0 0.7rem; } /* size comes from the h1's own text-display class */
 .ght-doc-intro { color: var(--text-muted); font-size: var(--step-1); margin: 0; max-inline-size: 620px; }
 .ght-doc-ctas { display: flex; gap: 1.1rem; flex-wrap: wrap; margin: 1rem 0 0; }
 .ght-doc-list { margin: 0.7rem 0 0; padding: 0; list-style: none; display: grid; gap: 0.55rem; }
@@ -509,10 +509,10 @@ input[type="checkbox"], input[type="radio"] { accent-color: var(--accent); width
   background: var(--surface-alt);
   border-radius: var(--radius);
 }
-/* Title and body run as one paragraph (uniform line boxes) so the reading
-   rhythm stays tight; a word-space gap separates the bold lead-in. */
-.ght-doc-list strong { font-weight: 600; margin-right: 0.3em; }
-.ght-doc-list span { color: var(--text-muted); }
+/* Each item scans in two lines: the bold lead-in stands on its own line, the
+   body runs under it in the muted colour — no flowing title-plus-paragraph. */
+.ght-doc-list strong { display: block; font-weight: 600; margin-right: 0; }
+.ght-doc-list span { display: block; color: var(--text-muted); margin-top: 0.3rem; }
 /* A guide's closing pricing note: one short paragraph at the head's reading measure.
    Its wrapper is a bare container in main, not inside a .ss-lines Section, so the
    kit's centring .ss-container rule leaves it a gutter in from the edge every
