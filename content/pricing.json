@@ -162,6 +162,18 @@
     {
       "question": "Do members pay anything?",
       "answer": "No. Joining, daily check-ins and seeing the group board are free on every plan. A subscription covers the organizer's extra groups, longer cycles, history and exports."
+    },
+    {
+      "question": "How much does a group habit tracker cost?",
+      "answer": "Nothing for your first challenge: the free plan covers 1 group with up to 10 members, week and month cycles, and keeps the latest finished cycle in the archive. Paid plans start only where the free plan stops — running more groups at once, longer cycles, full history and export. Whatever the plan, only the organizer's account is ever billed."
+    },
+    {
+      "question": "Is there a free group habit tracker for multiple groups?",
+      "answer": "The free plan covers one active group, and a group can hold its full membership for free. Running up to 5 groups at the same time needs Pro ($7/mo), which also unlocks quarter and year cycles, the full archive history and CSV export."
+    },
+    {
+      "question": "Do group members have to pay?",
+      "answer": "No. Members join free through the organizer's invite link or join code, write their plans, check in daily and follow the board at no cost. Only the organizer's plan is billed — a group never charges the people in it."
     }
   ],
   "schema": {
