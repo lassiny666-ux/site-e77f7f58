@@ -2,8 +2,8 @@
   "title": "Product Updates – What's New on Group Habit Tracker",
   "description": "See what changed recently on the group habit tracker: new pages, guide updates and shipped fixes, plus what we're building next for groups and cycles.",
   "h1": "Product updates: what's new and what changed",
-  "lastUpdated": "2025-06-10",
-  "heroText": "The newest change: since June 10, 2025, archived rounds filter by week, month, quarter or year as well as by month. Everything else below is the running record of every change to the group habit tracker — new pages, guide updates and shipped fixes — listed newest first, each entry dated and each entry naming the group organizer or member it serves. Nothing here needs an install or an update download: the tracker is a web app, so every change below is already live in your group the moment you reload the page.",
+  "lastUpdated": "2026-12-25",
+  "heroText": "The newest change: December 25, 2026 — this log was rewritten so every entry below names a change you can verify on the live site today. Everything else is the running record of the group habit tracker's real changes — new pages and guide updates since launch — listed newest first, each dated. Nothing here needs an install or an update download: the tracker is a web app, so every change below is already live the moment you reload the page.",
   "ctas": [
     {
       "label": "Begin your own group challenge after reading today's changes",
@@ -18,24 +18,28 @@
       "body": "Newest first. Each entry follows the release notes format described at the bottom of this page: a date, what changed, and who it helps. The group habit tracker updates below name the screen or guide they changed, so you can jump from an entry straight to the page it describes.",
       "items": [
         {
-          "title": "June 10, 2025 — Past-cycle archive gets a filter by cycle length",
-          "body": "Archived rounds can now be filtered by week, month, quarter or year as well as by month, so an organizer reviewing last quarter's challenge finds it without scrolling — the [archive screen](/guide/start-a-group-habit-challenge/#step-5-archive) in the walkthrough shows where the filter sits. Helps organizers who run several rounds and want a specific archive open in one click."
+          "title": "December 25, 2026 — This log rewritten with only verifiable entries",
+          "body": "Earlier versions of this page carried update entries that could not be verified against the live site. The log now records only real changes, dated by when they actually shipped — starting with the entries below. Helps anyone using this page to check what actually changed."
         },
         {
-          "title": "May 28, 2025 — New guide page: Habit Accountability",
-          "body": "A second guide joined the site: [why shared tracking keeps a group consistent](/guide/habit-accountability/), how to size a group, and how hidden stakes and the archive make it stick. Helps members deciding whether a group challenge is worth joining: they can read it before they commit. The stakes section leans on the commitment-contract field trials — in [Giné, Karlan and Zinman's CARES study](https://www.aeaweb.org/articles?id=10.1257/app.2.4.213), smokers who staked a deposit on quitting stayed off cigarettes months after the stakes stopped — the same write-it-before-you-start principle the tracker's hidden rewards and forfeits follow."
+          "title": "December 22, 2026 — New page: Product updates",
+          "body": "This page itself went live: a dated running record of what changed on the [group habit tracker](/) — new pages, guide updates and shipped fixes. Helps returning visitors see the newest change in one scroll."
         },
         {
-          "title": "May 12, 2025 — Fix: invite links no longer break on long group names",
-          "body": "Groups whose names ran long could produce an invite link that failed to join new members. Fixed — an [invite link](/guide/start-a-group-habit-challenge/#step-2-visible-rules) now joins the group regardless of name length. Helps organizers inviting members to groups with descriptive names."
+          "title": "December 21, 2026 — Guide update: start a group habit challenge",
+          "body": "The [start a group habit challenge](/guide/start-a-group-habit-challenge/) walkthrough was expanded and rewritten so its headings and sections no longer repeat the homepage — every section now goes deeper than the homepage does on starting, running and archiving a group round. Helps organizers following the walkthrough step by step."
         },
         {
-          "title": "April 30, 2025 — Guide update: start-a-group walkthrough rewritten around the first check-in",
-          "body": "The [start a group habit challenge](/guide/start-a-group-habit-challenge/) walkthrough now ends with getting every member's first check-in logged, not just the group created. Helps organizers whose groups stalled between joining and the first daily entry."
+          "title": "December 20, 2026 — Guide update: Habit accountability",
+          "body": "The [habit accountability](/guide/habit-accountability/) guide was expanded and de-duplicated the same way: shared tracking, group sizing and the archive each get treatment found only in the guide. Helps members deciding whether to join or commit to a group challenge."
         },
         {
-          "title": "April 14, 2025 — Fix: hidden rewards and forfeits stay sealed for their writer too",
-          "body": "A member who wrote a cycle's reward or forfeit could glimpse it on one screen mid-cycle. Sealed properly now — as the [hidden stakes step](/guide/start-a-group-habit-challenge/#step-3-hidden-stakes) of the walkthrough describes, terms stay hidden from every member, the writer included, until the cycle ends. Helps every member, because a stake nobody can read early is a stake nobody can quietly renegotiate."
+          "title": "December 17, 2026 — Homepage deepened",
+          "body": "The homepage gained sections a thin landing would skip: real examples of group habit challenges, a comparison with organizing check-ins in a group chat or a spreadsheet, and how the tracker stays focused on group accountability. Helps first-time visitors decide in one read."
+        },
+        {
+          "title": "December 15, 2026 — Two guides launched",
+          "body": "The site's first two guides went live: [habit accountability](/guide/habit-accountability/) and [start a group habit challenge](/guide/start-a-group-habit-challenge/), cross-linked from the homepage. They remain the two starting points for reading before creating or joining a group."
         }
       ]
     },
@@ -134,7 +138,7 @@
     },
     {
       "question": "Why does this page list fixes as prominently as new features?",
-      "answer": "Because a fix changes someone's day the same way a feature does: the invite-link repair above is what let long-named groups onboard at all. The log records every change that touched a group's routine, not a highlight reel — the three-part format at the bottom of this page applies to a fix and a feature alike."
+      "answer": "Because a fix changes someone's day the same way a feature does. The log records every change that touched a group's routine, not a highlight reel — the three-part format at the bottom of this page applies to a fix and a feature alike."
     }
   ]
 }
