@@ -18,12 +18,12 @@ import type { NativeRouteProps } from "./registry";
 
 const strings = STRINGS_EN;
 
-/** A table shares a row with the prose only while the whole section is short: three table rows or fewer, no long cell, and a prose paragraph no longer than the table is tall. A taller one beside a short paragraph strands the prose in a half-empty row, so it leads above the table instead. */
+/** A table shares a row with the prose whenever the table is compact (three rows or fewer, no long cell) and the prose beside it is at least a few lines tall — long prose beside a compact table fills the row; a one-line paragraph beside a table strands in a half-empty row, so there the table leads below the prose instead. Either way no section is left as a narrow column with an empty half beside it. */
 function tableFitsAside(table: LegalTable, bodyLength = 0): boolean {
   return (
     table.rows.length <= 3 &&
     table.rows.every((row) => row.every((cell) => cell.length <= 60)) &&
-    bodyLength <= 280
+    bodyLength >= 140
   );
 }
 
