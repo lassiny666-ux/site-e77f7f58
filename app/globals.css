@@ -133,8 +133,15 @@ ul.contact-topics > li > p { margin: 0.35em 0 0; }
 /* Reading text beside an aside keeps the page's reading measure: the aside
    column takes the width its list actually needs, so its paragraphs do not
    fall under 45 characters a line (post-launch re-check, /contact/ and the
-   legal pages' asides). */
+   legal pages' asides). On wide desktops the column grows to the 504px that
+   leaves the prose its kit minimum of 55% (1200px container, 36px gap), so
+   each aside item wraps in at most two-to-three lines with distinct widths —
+   a first and a last line never render at the same width and read as one
+   drifting gap (post-launch re-check, the /refund/ terms item measured at 2.8). */
 .ss-body[data-aside] > aside.ss-flow { flex-basis: 30rem; }
+@media (min-width: 1360px) {
+  .ss-body[data-aside] > aside.ss-flow { flex-basis: 31.5rem; }
+}
 
 /* The home lead's fact list: the long lead ships as a scannable structure —
    one lead line, then one item per fact — at the same measure as flow prose. */
@@ -503,7 +510,10 @@ input[type="checkbox"], input[type="radio"] { accent-color: var(--accent); width
 .ght-doc-head h1 { margin: 0 0 0.7rem; } /* size comes from the h1's own text-display class */
 .ght-doc-intro { color: var(--text-muted); font-size: var(--step-1); margin: 0; max-inline-size: 620px; }
 .ght-doc-ctas { display: flex; gap: 1.1rem; flex-wrap: wrap; margin: 1rem 0 0; }
-.ght-doc-list { margin: 0.7rem 0 0; padding: 0; list-style: none; display: grid; gap: 0.25rem; }
+/* The list reads a step under the prose it supports: at 16px each item keeps
+   its lead-in and body on longer lines, so no item stacks same-width lines
+   that read apart (post-launch re-check, the /refund/ terms item at 2.8). */
+.ght-doc-list { margin: 0.7rem 0 0; padding: 0; list-style: none; display: grid; gap: 0.25rem; font-size: 16px; }
 .ght-doc-list li {
   padding: 0.2rem 0.8rem;
   line-height: 1.4;
