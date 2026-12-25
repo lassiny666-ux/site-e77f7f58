@@ -510,12 +510,11 @@ input[type="checkbox"], input[type="radio"] { accent-color: var(--accent); width
   background: var(--surface-alt);
   border-radius: var(--radius);
 }
-/* Each item scans in two lines: the bold lead-in stands on its own line, the
-   body runs under it in the muted colour — no flowing title-plus-paragraph.
-   Line pitch stays uniform (no extra margin between lead-in and body): a loose
-   or irregular pitch reads as drifting lines, not one item. */
-.ght-doc-list strong { display: block; font-weight: 600; margin-right: 0; }
-.ght-doc-list span { display: block; color: var(--text-muted); margin-top: 0; }
+/* Each item reads as one paragraph: the bold lead-in flows straight into the
+   body in the muted colour — no stacked blocks between them, so line pitch
+   stays uniform at the li's own 1.4 and the item never reads as drifting lines. */
+.ght-doc-list strong { font-weight: 600; margin-right: 0.35rem; }
+.ght-doc-list span { color: var(--text-muted); }
 /* A guide's closing pricing note: one short paragraph at the head's reading measure.
    Its wrapper is a bare container in main, not inside a .ss-lines Section, so the
    kit's centring .ss-container rule leaves it a gutter in from the edge every
