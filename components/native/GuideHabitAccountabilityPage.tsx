@@ -10,6 +10,7 @@
 import { SiteHeader, SiteFooter } from "@/components/site/SiteChrome";
 import { Section, Faq, Closing, inline } from "@/components/Layout";
 import { STRINGS_EN } from "@/lib/ui-strings";
+import { formatUpdated } from "@/lib/format-date";
 import { siteConfig } from "@/lib/site-config";
 import type { ReactNode } from "react";
 import type { LegalContent, LegalTable } from "./LegalDoc";
@@ -17,9 +18,13 @@ import type { NativeRouteProps } from "./registry";
 
 const strings = STRINGS_EN;
 
-/** A table shares a row with the prose only while it is short: three rows or fewer and no long cell. A taller one beside a short paragraph strands the prose in a half-empty row, so it leads above the table instead. */
-function tableFitsAside(table: LegalTable): boolean {
-  return table.rows.length <= 3 && table.rows.every((row) => row.every((cell) => cell.length <= 60));
+/** A table shares a row with the prose only while the whole section is short: three table rows or fewer, no long cell, and a prose paragraph no longer than the table is tall. A taller one beside a short paragraph strands the prose in a half-empty row, so it leads above the table instead. */
+function tableFitsAside(table: LegalTable, bodyLength = 0): boolean {
+  return (
+    table.rows.length <= 3 &&
+    table.rows.every((row) => row.every((cell) => cell.length <= 60)) &&
+    bodyLength <= 280
+  );
 }
 
 export function GuideDocBody({ doc, related, closingId }: { doc: LegalContent; related?: ReactNode; closingId?: string }) {
@@ -28,6 +33,11 @@ export function GuideDocBody({ doc, related, closingId }: { doc: LegalContent; r
       <div className="ss-container ght-doc-head">
         <h1 className="text-display">{doc.h1}</h1>
         {doc.heroText ? <p className="ght-doc-intro">{inline(doc.heroText)}</p> : null}
+        {doc.lastUpdated ? (
+          <p className="ght-updated">
+            Last updated: <time dateTime={doc.lastUpdated}>{formatUpdated(doc.lastUpdated)}</time>
+          </p>
+        ) : null}
         {doc.ctas?.length ? (
           <p className="ght-doc-ctas">
             {doc.ctas.map((cta) => (
@@ -60,7 +70,7 @@ export function GuideDocBody({ doc, related, closingId }: { doc: LegalContent; r
             </table>
           </div>
         ) : null;
-        const aside = section.table && tableFitsAside(section.table) ? table : undefined;
+        const aside = section.table && tableFitsAside(section.table, section.body?.length ?? 0) ? table : undefined;
         return (
           <Section
             key={section.id ?? index}
