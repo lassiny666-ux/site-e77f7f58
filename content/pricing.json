@@ -137,6 +137,50 @@
       }
     },
     {
+      "id": "per-person",
+      "title": "What it costs per person",
+      "body": "Members never pay. Only the organizer's account is billed, and one payment covers the whole roster — there are no per-member fees. On real rosters, the monthly bill works out to cents per person:",
+      "table": {
+        "caption": "The monthly bill divided across the roster",
+        "columns": [
+          "Roster",
+          "Members",
+          "Plan",
+          "Monthly bill",
+          "Per member"
+        ],
+        "rows": [
+          {
+            "cells": [
+              "1 group of 10",
+              "10",
+              "Free",
+              "$0",
+              "$0"
+            ]
+          },
+          {
+            "cells": [
+              "5 groups × 25 members",
+              "250",
+              "Pro",
+              "$7",
+              "Under 3¢ (7 ÷ 250)"
+            ]
+          },
+          {
+            "cells": [
+              "20 groups × 100 members",
+              "2000",
+              "Team",
+              "$19",
+              "Under 1¢ (19 ÷ 2000)"
+            ]
+          }
+        ]
+      }
+    },
+    {
       "id": "cta",
       "title": "Start with one group",
       "body": "Create a group now — free, no card needed."

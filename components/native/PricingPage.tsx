@@ -24,7 +24,7 @@ type PricingSection = {
   title?: string;
   body?: string;
   items?: PricingItem[];
-  table?: { columns?: string[]; rows?: PricingRow[] };
+  table?: { caption?: string; columns?: string[]; rows?: PricingRow[] };
 };
 type PricingContent = {
   h1?: string;
@@ -56,6 +56,7 @@ export default function PricingPage({ route, content }: NativeRouteProps) {
   const byId = new Map((copy.sections ?? []).map((section) => [section.id, section]));
   const plans = byId.get("plans");
   const comparison = byId.get("comparison");
+  const perPerson = byId.get("per-person");
   const cta = byId.get("cta");
   const rows = comparison?.table?.rows ?? [];
   const columns = comparison?.table?.columns ?? [];
@@ -206,6 +207,37 @@ export default function PricingPage({ route, content }: NativeRouteProps) {
                 Plan limits recorded <time dateTime={observedAt}>{observedDate}</time>.
               </p>
             ) : null}
+          </Section>
+        ) : null}
+
+        {perPerson ? (
+          <Section id="per-person" title={perPerson.title} lead={inline(perPerson.body ?? "")}>
+            <div className="ss-scroll">
+              <table className="ss-table pricing-table">
+                <caption className="ss-table-note">{perPerson.table?.caption}</caption>
+                <thead>
+                  <tr>
+                    {(perPerson.table?.columns ?? []).map((column) => (
+                      <th key={column} scope="col">{column}</th>
+                    ))}
+                  </tr>
+                </thead>
+                <tbody>
+                  {(perPerson.table?.rows ?? []).map((row) => {
+                    const cells = row.cells ?? [];
+                    const [roster, ...rest] = cells;
+                    return (
+                      <tr key={roster}>
+                        <th scope="row">{roster}</th>
+                        {rest.map((cell) => (
+                          <td key={cell}>{cell}</td>
+                        ))}
+                      </tr>
+                    );
+                  })}
+                </tbody>
+              </table>
+            </div>
           </Section>
         ) : null}
 
