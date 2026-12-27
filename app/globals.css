@@ -673,6 +673,25 @@ main > .ss-section:not(.ss-band) + .ss-section:not(.ss-band) { padding-block-sta
 .gw-limit { margin: 0; padding: 0.6rem 0.8rem; font-size: var(--step--1, 0.9rem); background: var(--amber-tint, #faf3e3); border: 1px solid var(--amber, #e8a21a); border-radius: var(--radius-md, 10px); color: var(--ink, #15322b); }
 .gw-limit a { color: inherit; font-weight: 650; }
 
+/* Phones: the brand name wraps instead of clipping (QA rendered-layout:phone-320).
+   Below 480px the header row is brand + the one action, the nav links already
+   live in the drawer menu (frame.css collapses the nav under 60rem), so the
+   brand no longer needs its 30% cap: let it take the row and wrap to two lines. */
+@media (max-width: 480px) {
+  .ss-header-row > .ss-brand { max-inline-size: none; }
+  .ss-brand { white-space: normal; }
+  /* The kit caps actions at 65% of the row and lets the brand shrink to
+     min-content; on a phone that squeezes the name to one word per line.
+     Give actions less and the name room to wrap to two lines. */
+  .ss-header-row > a:first-child > span.ss-brand-name { min-inline-size: 0; overflow: visible; text-overflow: clip; white-space: normal; }
+  /* "Create a group" (159px at one line) cannot sit beside the brand's
+     min-content in a 288px row, so let it wrap between words — each word
+     stays intact (the kit's overflow-wrap: anywhere breaks "Create"
+     mid-word) — and let the actions box shrink with the brand. */
+  .ss-header-row > .ss-header-actions { flex: 0 1 auto; max-inline-size: none; white-space: normal; overflow-wrap: normal; }
+  .ss-header-cta { white-space: normal; overflow-wrap: normal; padding-inline: 12px; }
+}
+
 @media (max-width: 640px) {
   .gw-page { padding: 0 0 3rem; }
   .gw-shell { padding-top: 1.25rem; }

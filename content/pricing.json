@@ -218,6 +218,18 @@
     {
       "question": "Do group members have to pay?",
       "answer": "No. Members join free through the organizer's invite link or join code, write their plans, check in daily and follow the board at no cost. Only the organizer's plan is billed — a group never charges the people in it."
+    },
+    {
+      "question": "How much does a group habit tracker cost per person?",
+      "answer": "The organizer's monthly bill divided by everyone in the group works out to cents: 250 members on Pro at $7/mo is under 3 cents per member, and 2000 members on Team at $19/mo is under 1 cent. On the Free plan the bill is $0 — members always join free."
+    },
+    {
+      "question": "Is there a yearly discount for a group habit tracker?",
+      "answer": "Yes — yearly billing saves 17% on both paid plans: Pro is $5.83/mo billed $70 a year (instead of $84), and Team is $15.83/mo billed $190 a year (instead of $228). Nothing extra is due during the year."
+    },
+    {
+      "question": "What is included free in a group habit tracker?",
+      "answer": "One group of up to 10 members with a weekly or monthly cycle, daily check-in, the invite link and join code, the full group progress board, and the latest finished cycle kept in the archive. It stays free for as long as you run it — no trial clock."
     }
   ],
   "schema": {
@@ -261,6 +273,30 @@
             "acceptedAnswer": {
               "@type": "Answer",
               "text": "Card, Apple Pay, Google Pay and Link, through Stripe's hosted checkout."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How much does a group habit tracker cost per person?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The organizer's monthly bill divided by everyone in the group works out to cents: 250 members on Pro at $7/mo is under 3 cents per member, and 2000 members on Team at $19/mo is under 1 cent. On the Free plan the bill is $0 — members always join free."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Is there a yearly discount for a group habit tracker?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes — yearly billing saves 17% on both paid plans: Pro is $5.83/mo billed $70 a year (instead of $84), and Team is $15.83/mo billed $190 a year (instead of $228). Nothing extra is due during the year."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What is included free in a group habit tracker?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "One group of up to 10 members with a weekly or monthly cycle, daily check-in, the invite link and join code, the full group progress board, and the latest finished cycle kept in the archive. It stays free for as long as you run it — no trial clock."
             }
           }
         ]
