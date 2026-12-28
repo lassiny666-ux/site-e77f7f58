@@ -150,6 +150,21 @@
       "answer": "Members join through your invite link and check in for free — everything runs in the browser, nothing to install for anyone."
     }
   ],
+  "startFaqTitle": "Questions before you start your challenge",
+  "startFaq": [
+    {
+      "question": "Which cycle length should a first challenge use?",
+      "answer": "Run the first round as a week — the finish line stays in sight the whole time — and move to a month for round two once the weekly rhythm has held. The [habit accountability](/guide/habit-accountability/) guide explains the cadence rules in full."
+    },
+    {
+      "question": "What does a group challenge cost?",
+      "answer": "Members join free: everyone comes in through the invite link and checks in from the browser, nothing to install. Only the organizer's plan is billed — the [pricing page](/pricing/) lays out what the free plan covers and what the paid tiers add."
+    },
+    {
+      "question": "What happens when the cycle ends?",
+      "answer": "The leader archives the round: it turns read-only, every sealed reward and forfeit unlocks at once, and the round joins the archive where past rounds stay searchable by month and cycle type. The [product updates](/updates/) page records what changed and what ships next."
+    }
+  ],
   "pricingNote": "If you're weighing plans, the [pricing page](/pricing/) breaks down what the free plan covers and what the paid tiers unlock.",
   "dateModified": "2026-12-15"
 }

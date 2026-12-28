@@ -33,6 +33,9 @@ export type LegalContent = {
   sections?: LegalSection[];
   faqTitle?: string;
   faq?: Array<{ question: string; answer: string }>;
+  /** A guide's short second FAQ at the very end, for readers one step from starting; answers carry in-text links. */
+  startFaqTitle?: string;
+  startFaq?: Array<{ question: string; answer: string }>;
   /** A document's own closing action, replacing the shared closing strings when set. */
   closingTitle?: string;
   closingLine?: string;
