@@ -113,7 +113,7 @@
     {
       "id": "step-5-archive",
       "title": "Step 5: Close the round read-only, then reopen it any time to re-read what actually happened",
-      "body": "When the cycle closes, the leader archives the round — read-only from then on, no more check-ins or edits — and every sealed reward and forfeit unlocks at once. From the archive to the check-in board itself, the [product updates](/updates/) page records what changed and what ships next.",
+      "body": "When the cycle closes, the leader archives the round — read-only from then on, no more check-ins or edits — and every sealed reward and forfeit unlocks at once.",
       "items": [
         {
           "title": "What the archive keeps",
@@ -144,10 +144,6 @@
     {
       "question": "How long should the first challenge run?",
       "answer": "One week. A weekly cycle proves the routine on a small round; groups that finish one usually run a month next, and a quarter or year once the routine holds."
-    },
-    {
-      "question": "What does joining cost?",
-      "answer": "Members join through your invite link and check in for free — everything runs in the browser, nothing to install for anyone."
     }
   ],
   "startFaqTitle": "Questions before you start your challenge",
