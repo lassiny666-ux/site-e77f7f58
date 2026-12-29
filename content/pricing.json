@@ -1,6 +1,6 @@
 {
-  "title": "Pricing – Group Habit Tracker",
-  "description": "Free for one group and one full cycle. Pro at $7 a month for five groups and long cycles; Team at $19 for up to 20 groups and 100 members.",
+  "title": "Group Habit Tracker Pricing – Free, Pro & Team Plans",
+  "description": "Group habit tracker pricing: free for one group, Pro at $7/mo for five groups and all four cycle lengths, Team at $19/mo for up to 20 groups. Members never pay.",
   "h1": "Group Habit Tracker pricing",
   "heroText": "Plans for the organizer who starts group challenges: a class leader, a friend-group initiator, a community manager. Members never pay; only the organizer's account is billed.",
   "ctas": [
@@ -225,7 +225,7 @@
     },
     {
       "question": "Is there a yearly discount for a group habit tracker?",
-      "answer": "Yes — yearly billing saves 17% on both paid plans: Pro is $5.83/mo billed $70 a year (instead of $84), and Team is $15.83/mo billed $190 a year (instead of $228). Nothing extra is due during the year."
+      "answer": "Yes — yearly billing saves 17% on both paid plans, against paying month by month. The yearly amount for each plan is on its own card above, and nothing extra is due during the year."
     },
     {
       "question": "What is included free in a group habit tracker?",
@@ -288,7 +288,7 @@
             "name": "Is there a yearly discount for a group habit tracker?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "Yes — yearly billing saves 17% on both paid plans: Pro is $5.83/mo billed $70 a year (instead of $84), and Team is $15.83/mo billed $190 a year (instead of $228). Nothing extra is due during the year."
+              "text": "Yes — yearly billing saves 17% on both paid plans, against paying month by month. The yearly amount for each plan is on its own card above, and nothing extra is due during the year."
             }
           },
           {
