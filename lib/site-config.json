@@ -61,8 +61,8 @@
     {
       "path": "/pricing/",
       "contentKey": "pricing",
-      "title": "Pricing – Group Habit Tracker",
-      "description": "Free for one group and one full cycle. Pro at $7 a month for five groups and long cycles; Team at $19 for up to 20 groups and 100 members.",
+      "title": "Group Habit Tracker Pricing – Free, Pro & Team Plans",
+      "description": "Group habit tracker pricing: free for one group, Pro at $7/mo for five groups and all four cycle lengths, Team at $19/mo for up to 20 groups. Members never pay.",
       "index": true,
       "canonical": "/pricing/",
       "navLabel": "Pricing",
