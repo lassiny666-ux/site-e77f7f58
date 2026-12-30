@@ -161,6 +161,21 @@
       "answer": "The leader archives the round: it turns read-only, every sealed reward and forfeit unlocks at once, and the round joins the archive where past rounds stay searchable by month and cycle type. The [product updates](/updates/) page records what changed and what ships next."
     }
   ],
+  "rulesFaqTitle": "Group habit challenge rules and length",
+  "rulesFaq": [
+    {
+      "question": "What are the rules of a group habit challenge?",
+      "answer": "A group keeps the rules to four. The challenge runs one shared habit — the group picks a single theme, like a daily walk or twenty pages of reading. It runs one cycle length, chosen from a week, a month, a quarter or a year. Each member writes their own plan entries under that theme, and every plan and every daily check-in is visible to everyone in the group. And when the cycle ends, the leader archives the round: it turns read-only, the sealed rewards and forfeits unlock, and the record stays in the archive to look back on."
+    },
+    {
+      "question": "How long should a group habit challenge last?",
+      "answer": "However long your group will actually finish: the tool offers four cycle lengths — week, month, quarter or year — and works out the end date from the one you pick. A first round holds best as a week, because the finish line stays in sight the whole time. A month suits the usual habit round once the weekly rhythm has held, and a quarter or a year fits slower skills like a language or strength. If a round starts to feel too long to finish, open a shorter one rather than rescuing the long one."
+    },
+    {
+      "question": "Do members have to pay to take part?",
+      "answer": "No. Members join free through the invite link or join code the organizer shares, then check in from the browser — nothing to install and no account charge for anyone but the organizer, whose plan is the only one billed."
+    }
+  ],
   "pricingNote": "If you're weighing plans, the [pricing page](/pricing/) breaks down what the free plan covers and what the paid tiers unlock.",
   "dateModified": "2026-12-15"
 }

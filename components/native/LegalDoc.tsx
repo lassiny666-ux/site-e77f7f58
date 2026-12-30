@@ -36,6 +36,9 @@ export type LegalContent = {
   /** A guide's short second FAQ at the very end, for readers one step from starting; answers carry in-text links. */
   startFaqTitle?: string;
   startFaq?: Array<{ question: string; answer: string }>;
+  /** A guide's optional third FAQ at the end, for a topic its earlier FAQs only touch (rules, length); answers carry in-text links. */
+  rulesFaqTitle?: string;
+  rulesFaq?: Array<{ question: string; answer: string }>;
   /** A document's own closing action, replacing the shared closing strings when set. */
   closingTitle?: string;
   closingLine?: string;
