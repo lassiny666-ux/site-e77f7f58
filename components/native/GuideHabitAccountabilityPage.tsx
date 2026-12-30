@@ -107,6 +107,11 @@ export function GuideDocBody({ doc, related, closingId }: { doc: LegalContent; r
           <Faq items={doc.startFaq} />
         </Section>
       ) : null}
+      {doc.rulesFaq?.length ? (
+        <Section id="rules-faq" title={doc.rulesFaqTitle ?? "Group habit challenge rules and length"}>
+          <Faq items={doc.rulesFaq} />
+        </Section>
+      ) : null}
       {related ? <p className="ght-doc-ctas">{related}</p> : null}
       {doc.pricingNote ? (
         <div className="ss-container">
