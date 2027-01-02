@@ -184,6 +184,147 @@
       "id": "cta",
       "title": "Start with one group",
       "body": "Create a group now — free, no card needed."
+    },
+    {
+      "id": "after-a-cycle",
+      "title": "What happens after a cycle ends",
+      "body": "A finished cycle is not the end of a group. When the last day of the round passes, the leader archives it and the group rolls straight on — same members, same invite link, nothing to set up twice. This is also where the archive line in habit tracker pricing starts to matter.",
+      "items": [
+        {
+          "title": "The archive unlocks",
+          "body": "At cycle end the leader closes the round into a read-only archive. Every member's check-ins stay exactly as they were logged, so the finished week or month becomes a record the whole group can look back on."
+        },
+        {
+          "title": "Hidden rewards and forfeits unlock at once",
+          "body": "If the round was played with a preset reward or forfeit, the seal comes off at cycle end: every hidden reward and forfeit unlocks in front of the whole group at the same moment, the leader included."
+        },
+        {
+          "title": "The next round keeps the same members",
+          "body": "The leader opens the next cycle without re-inviting anyone. What differs by plan is the record: on the Free plan the archive keeps the latest finished cycle, while Pro and Team keep the full history of every round the group has run."
+        }
+      ]
+    },
+    {
+      "id": "sealed-stakes",
+      "title": "Sealed rewards and forfeits, from setup to unlock",
+      "body": "Hidden stakes are set when you create the group, and the tracker seals them from every member until the cycle ends. This is also where group habit tracker pricing stays simple: sealed stakes are available on the Free plan, at no cost, on every tier.",
+      "items": [
+        {
+          "title": "Sealed when the group is created",
+          "body": "When you create a group you can preset a reward or a forfeit for the round. The tool seals it from every member — you included — so nobody can preview the stakes, not even the person who wrote them."
+        },
+        {
+          "title": "Sealed on individual plan entries",
+          "body": "Alongside the group-level stakes, each member can attach an optional hidden reward and forfeit to their own plan entries. Those stay sealed the same way: visible to nobody else in the group."
+        },
+        {
+          "title": "Unlocked only at cycle end",
+          "body": "The seal comes off when the cycle ends and the leader archives the round. Until then the stakes do their work by simply existing — everyone checks in daily knowing a consequence, good or bad, waits at the finish."
+        }
+      ]
+    },
+    {
+      "id": "what-members-do",
+      "title": "What members can do in a group",
+      "body": "Members never pay. Joining, daily check-ins and reading the group board are free on every plan — that is what makes this a free habit tracker with a real group format, where the organizer's account is the only one ever billed.",
+      "items": [
+        {
+          "title": "Join free through the invite link or join code",
+          "body": "Members join in the browser through the organizer's invite link or join code — nothing to install and no card, on the Free, Pro or Team plan alike. A group never charges the people in it."
+        },
+        {
+          "title": "Write plans and check in daily",
+          "body": "Each member writes their own plan entries, then taps to check in each day, a progress note included. Streaks and the day grid fill the group wall, so an accountability partner sees a missed day the same morning."
+        },
+        {
+          "title": "See the whole board, edit only their own",
+          "body": "Everyone in the group sees every plan and every check-in. Each person edits only their own entries — the leader included, whose job is managing members and archiving finished rounds, not touching anyone's content."
+        }
+      ]
+    },
+    {
+      "id": "review-history",
+      "title": "Looking back at past cycles",
+      "body": "What the archive keeps is one of the real lines between the tiers, and it is worth reading habit tracker pricing with that row in mind before you pick a plan.",
+      "items": [
+        {
+          "title": "On Free: the latest cycle",
+          "body": "The Free plan keeps the most recent finished cycle in the archive. For a first challenge with one group, one finished round is usually exactly the record you want."
+        },
+        {
+          "title": "On Pro and Team: full history",
+          "body": "Paid plans keep full archive history. When this month's round ends, last month's does not disappear — every past cycle stays, so a habit can be compared across rounds instead of restarting the record each time."
+        },
+        {
+          "title": "CSV export over the archive",
+          "body": "Pro and Team add CSV export. A class leader who needs numbers for a report, or a club that wants its season on a spreadsheet, takes the finished cycles out of the archive in one file."
+        }
+      ]
+    },
+    {
+      "id": "leader-tools",
+      "title": "The organizer's tools for running a group",
+      "body": "Everything in this section is organizer-side. Members see the board and check in; the leader creates the group, invites people and keeps the round moving. How many groups those tools cover, and which cycle lengths they reach, is the practical core of habit tracker plans.",
+      "items": [
+        {
+          "title": "Create a group and invite your people",
+          "body": "The leader creates a group and the tool hands back an invite link and a join code. Either one goes out through the chat the group already uses, and everyone who arrives through it joins free."
+        },
+        {
+          "title": "Choose the cycle length",
+          "body": "Free covers week and month cycles. Pro and Team unlock all four cycle lengths — week, month, quarter and year — so a round can match the habit instead of the other way round."
+        },
+        {
+          "title": "Email check-in reminders",
+          "body": "Pro and Team include check-in reminder emails for the whole group, so the leader does not have to chase missing days by hand."
+        },
+        {
+          "title": "The leader console on Team",
+          "body": "Team adds a leader console for batch member management, plus per-member stats report export — the shape a community manager with several organizers underneath needs across 20 groups."
+        }
+      ]
+    },
+    {
+      "id": "free-loop",
+      "title": "The full loop the Free plan covers",
+      "body": "The Free plan is not a demo of the tool; it runs the entire loop end to end for one group of up to 10 members. When a group habit tracker pricing table shows a $0 row, this is the loop that row refers to — and if you are evaluating a free habit tracker, this is the whole circuit you can complete without paying.",
+      "items": [
+        {
+          "title": "Create a group",
+          "body": "Name it, write the rules in plain words and — if you want stakes — preset a sealed reward or forfeit. One active group on Free, 10 members per group."
+        },
+        {
+          "title": "Invite and check in",
+          "body": "Share the invite link or the join code; everyone joins free and taps a daily check-in. The group wall fills with streaks and each member's progress for the whole cycle."
+        },
+        {
+          "title": "Close the cycle and start again",
+          "body": "When the cycle ends the leader archives the round, hidden rewards and forfeits unlock, and the next round opens with the same members. The finished cycle stays in the archive, and the bill for all of it stays $0."
+        }
+      ]
+    },
+    {
+      "id": "upgrade-moments",
+      "title": "When organizers move from Free to a paid plan",
+      "body": "Habit tracker plans only start where Free stops, so the moment to upgrade is easy to recognise. One note on timing: nothing is on sale today, so start free now and keep this group habit tracker pricing page in mind for when one of these happens.",
+      "items": [
+        {
+          "title": "A second group",
+          "body": "One active group is the Free limit. The day you run a class and a friend group at the same time is the day Pro's 5 active groups stop being a luxury."
+        },
+        {
+          "title": "A longer cycle",
+          "body": "Free covers week and month cycles. When the habit needs a quarter or a full year to stick, the paid cycle lengths unlock it — the usual ceiling of a free habit tracker."
+        },
+        {
+          "title": "History that survives past rounds",
+          "body": "Latest-cycle-only is enough until 'what did we do in October' becomes a real question. Pro and Team keep full archive history with CSV export, so the record compounds instead of resetting."
+        },
+        {
+          "title": "The first-month offer",
+          "body": "Pro's recorded offer is $1 for your first month, then $7/mo — the regular $7 struck through at checkout for new customers — and yearly billing saves 17%. Prices, plan limits and members never paying stay exactly as listed on this page."
+        }
+      ]
     }
   ],
   "faq": [
