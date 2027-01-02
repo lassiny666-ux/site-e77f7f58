@@ -58,6 +58,12 @@ export default function PricingPage({ route, content }: NativeRouteProps) {
   const comparison = byId.get("comparison");
   const perPerson = byId.get("per-person");
   const cta = byId.get("cta");
+  // Sections the page does not render specially (anything added after the
+  // built-in plans, comparison, per-person and cta sections) render here in
+  // content order, between the closing CTA and the FAQ.
+  const extraSections = (copy.sections ?? []).filter(
+    (section) => !["plans", "comparison", "per-person", "cta"].includes(section.id),
+  );
   const rows = comparison?.table?.rows ?? [];
   const columns = comparison?.table?.columns ?? [];
   const observedAt = rows.map((row) => row.observedAt).find(Boolean);
@@ -248,6 +254,19 @@ export default function PricingPage({ route, content }: NativeRouteProps) {
             </div>
           </Section>
         ) : null}
+
+        {extraSections.map((section) => (
+          <Section key={section.id} id={section.id} title={section.title} lead={inline(section.body ?? "")}>
+            <div>
+              {(section.items ?? []).map((item) => (
+                <div key={item.title}>
+                  <h3>{item.title}</h3>
+                  <p>{inline(item.body)}</p>
+                </div>
+              ))}
+            </div>
+          </Section>
+        ))}
 
         {copy.faq?.length ? <Section id="faq" title="Questions about billing"><Faq items={copy.faq} /></Section> : null}
       </main>
